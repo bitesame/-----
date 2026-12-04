@@ -308,7 +308,6 @@ if __name__ == "__main__":
     except Exception as e:
         # GitHub 의 공개 주석(annotation)으로 이유를 남김 (로그는 로그인해야 보임)
         msg = "%s: %s" % (type(e).__name__, e)
-        print("::error title=업데이트 실패::" + msg.replace("
-", " ")[:900], flush=True)
+        print("::error title=업데이트 실패::" + " ".join(msg.split())[:900], flush=True)
         traceback.print_exc()
         sys.exit(1)
