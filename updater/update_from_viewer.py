@@ -229,6 +229,30 @@ def import_model(m, now):
     return e
 
 
+def check_token():
+    """토큰이 유효한지, 설정한 계정에 접근 가능한지 Cloudflare 에 물어봄 (토큰 값은 출력하지 않음)."""
+    tok = (os.environ.get("CLOUDFLARE_API_TOKEN") or "").strip()
+    acc = (os.environ.get("CLOUDFLARE_ACCOUNT_ID") or "").strip()
+    os.environ["CLOUDFLARE_API_TOKEN"], os.environ["CLOUDFLARE_ACCOUNT_ID"] = tok, acc
+    def api(path):
+        req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path, headers={"Authorization": "Bearer " + tok})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            return json.loads(e.read() or b"{}")
+    info = []
+    info.append("토큰 길이 %d, 계정ID 길이 %d" % (len(tok), len(acc)))
+    v = api("/user/tokens/verify")
+    info.append("토큰 확인: %s" % ((v.get("result") or {}).get("status") or v.get("errors")))
+    a = api("/accounts?per_page=50")
+    ids = [x.get("id") for x in (a.get("result") or [])]
+    info.append("접근 가능한 계정 %d개, 설정한 계정 포함: %s" % (len(ids), acc in ids))
+    p = api("/accounts/%s/pages/projects/%s" % (acc, PROJECT))
+    info.append("Pages 프로젝트 조회: %s" % ("성공" if p.get("success") else p.get("errors")))
+    print("::notice title=Cloudflare 토큰 점검::" + " / ".join(str(x) for x in info), flush=True)
+
+
 # ------------------------------------------------------------------ main
 def main():
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
@@ -288,6 +312,7 @@ def main():
         "/assets/*.gz\n  Content-Type: application/octet-stream\n/manifest.json\n  Cache-Control: no-cache\n")
     open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8").write(
         "/ {0} 302\n/index.html {0} 302\n/index {0} 302\n/compose.html {0}compose.html 302\n/compose {0}compose.html 302\n".format(GH_PAGES))
+    check_token()
     log("Cloudflare 에 배포 (새로 추가 %d, '볼 수 없음'에서 바뀜 %d)" % (len(new) - len(failed), replaced))
     r = subprocess.run(["npx", "--yes", "wrangler@4", "pages", "deploy", SITE, "--project-name", PROJECT,
                         "--branch", "main", "--commit-dirty=true"], capture_output=True, text=True)
