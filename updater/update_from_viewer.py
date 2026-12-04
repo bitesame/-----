@@ -11,6 +11,7 @@
 환경변수: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (GitHub 저장소 Secrets)
 옵션: FORCE=1 이면 버전이 같아도 검사
 필요한 Cloudflare 토큰 권한: "Edit Cloudflare Workers" 템플릿 (Account / Cloudflare Pages / Edit 포함)
+토큰이 틀리면 실행 결과의 "Cloudflare 토큰 점검" 메모에 이유가 나옴
 """
 import gzip, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
