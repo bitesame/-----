@@ -1,0 +1,266 @@
+{
+"items": [
+{
+"cat": "standing/cannaskin3",
+"name": "cannaskin3",
+"group": "apostle",
+"sub": "",
+"label": "이웃집 밴드 리더 (칸나)",
+"version": "4.1.08",
+"pngs": [
+"CannaSkin3.png"
+],
+"missing": [],
+"sig": "d166a318c8",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "d166a318c8-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"CannaSkin3.png"
+],
+"char": "canna",
+"skinNo": 3,
+"skin": "이웃집 밴드 리더",
+"charLabel": "칸나"
+},
+{
+"cat": "standing/guinskin3",
+"name": "guinskin3",
+"group": "apostle",
+"sub": "",
+"label": "설원의 라이더 (그윈)",
+"version": "4.1.08",
+"pngs": [
+"GuinSkin3.png"
+],
+"missing": [],
+"sig": "dea7f40ba6",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "dea7f40ba6-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"GuinSkin3.png"
+],
+"char": "guin",
+"skinNo": 3,
+"skin": "설원의 라이더",
+"charLabel": "그윈"
+},
+{
+"cat": "standing/kommyswimskin3",
+"name": "kommyswimskin3",
+"group": "apostle",
+"sub": "",
+"label": "나른한 고양이 바이올리니스트 (코미(수영복))",
+"version": "4.1.08",
+"pngs": [
+"KommySwimSkin3.png"
+],
+"missing": [],
+"sig": "b8632901d9",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "b8632901d9-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"KommySwimSkin3.png"
+],
+"char": "kommyswim",
+"skinNo": 3,
+"skin": "나른한 고양이 바이올리니스트",
+"charLabel": "코미(수영복)"
+},
+{
+"cat": "standing/momoskin3",
+"name": "momoskin3",
+"group": "apostle",
+"sub": "",
+"label": "힙합 가득한 인법 (모모)",
+"version": "4.1.08",
+"pngs": [
+"MomoSkin3.png"
+],
+"missing": [],
+"sig": "75701f5b68",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "75701f5b68-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"MomoSkin3.png"
+],
+"char": "momo",
+"skinNo": 3,
+"skin": "힙합 가득한 인법",
+"charLabel": "모모"
+},
+{
+"cat": "standing/rohneskin2",
+"name": "rohneskin2",
+"group": "apostle",
+"sub": "",
+"label": "모나티엄의 러브레터 (로네)",
+"version": "4.1.08",
+"pngs": [
+"RohneSkin2.png"
+],
+"missing": [],
+"sig": "473228423a",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "473228423a-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"RohneSkin2.png"
+],
+"char": "rohne",
+"skinNo": 2,
+"skin": "모나티엄의 러브레터",
+"charLabel": "로네"
+},
+{
+"cat": "standing/rollettskin2",
+"name": "rollettskin2",
+"group": "apostle",
+"sub": "",
+"label": "복슬복슬 팀장 (롤렛)",
+"version": "4.1.08",
+"pngs": [
+"RollettSkin2.png"
+],
+"missing": [],
+"sig": "9d8250e562",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "9d8250e562-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"RollettSkin2.png"
+],
+"char": "rollett",
+"skinNo": 2,
+"skin": "복슬복슬 팀장",
+"charLabel": "롤렛"
+},
+{
+"cat": "standing/dragonextra4",
+"name": "dragonextra4",
+"group": "npc",
+"sub": "",
+"label": "Dragon Extra 4",
+"version": "4.1.08",
+"pngs": [
+"DragonExtra4.png"
+],
+"missing": [],
+"sig": "c24823b01b",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "c24823b01b-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"DragonExtra4.png"
+]
+},
+{
+"cat": "standing/fairyextra4",
+"name": "fairyextra4",
+"group": "npc",
+"sub": "",
+"label": "Fairy Extra 4",
+"version": "4.1.08",
+"pngs": [
+"FairyExtra4.png"
+],
+"missing": [],
+"sig": "32ff6ee616",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "32ff6ee616-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"FairyExtra4.png"
+]
+},
+{
+"cat": "standing/storycarobject",
+"name": "storycarobject",
+"group": "npc",
+"sub": "",
+"label": "Story Car Object",
+"version": "4.1.08",
+"pngs": [
+"StoryCarObject.png"
+],
+"missing": [],
+"sig": "329813f84d",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "329813f84d-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StoryCarObject.png"
+]
+},
+{
+"cat": "outgame/pet/pet_volcanospirit",
+"name": "pet_volcanospirit",
+"group": "pet",
+"sub": "",
+"label": "라바링",
+"version": "4.1.24",
+"pngs": [
+"Pet_VolcanoSpirit.png"
+],
+"missing": [],
+"sig": "a950659421",
+"gz": true,
+"thumb": true,
+"added": 1796393873,
+"v": "a950659421-6b12cb91",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Pet_VolcanoSpirit.png"
+]
+},
+{
+"cat": "standing/kidianskin3",
+"name": "kidianskin3",
+"group": "apostle",
+"sub": "",
+"label": "준비 완료, 별빛 탐험대 (키디언)",
+"version": "4.1.08",
+"pngs": [
+"KidianSkin3.png"
+],
+"missing": [],
+"sig": "0c354278db",
+"gz": true,
+"thumb": true,
+"added": 1796393938,
+"v": "0c354278db-6b12cbd2",
+"source": "trickcalrevive-viewer",
+"wl": [
+"KidianSkin3.png"
+],
+"char": "kidian",
+"skinNo": 3,
+"skin": "준비 완료, 별빛 탐험대",
+"charLabel": "키디언"
+}
+],
+"generated": 1796393938,
+"count": 11,
+"version": "42ad22089543"
+}

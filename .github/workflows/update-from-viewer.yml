@@ -31,42 +31,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
       - name: 준비
         run: pip install --quiet pillow
 
-      # 사이트 파일(약 2.6GB)을 실행 사이에 보관 → 매번 다시 받지 않음
-      - name: 사이트 파일 캐시 불러오기
-        uses: actions/cache/restore@v4
-        with:
-          path: site
-          key: site-${{ github.run_id }}
-          restore-keys: site-
-
-      - name: 새 모델 확인 및 배포
+      # 새 모델은 저장소의 extra/ 에 저장 → 커밋하면 GitHub Pages 로 바로 공개 (Cloudflare 토큰 필요 없음)
+      - name: 새 모델 확인 및 가져오기
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           FORCE: ${{ (inputs.force || github.event_name == 'push') && '1' || '' }}
-          SITE_DIR: site
         run: python updater/update_from_viewer.py
 
-      - name: 사이트 파일 캐시 저장
-        if: always() && hashFiles('site/manifest.json') != ''
-        uses: actions/cache/save@v4
-        with:
-          path: site
-          key: site-${{ github.run_id }}
-
-      - name: 상태 기록
+      - name: 커밋
         run: |
-          if ! git diff --quiet -- updater/state.json; then
+          git add -A extra updater/state.json
+          if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add updater/state.json
-            git commit -m "뷰어 반영 상태 갱신"
+            git commit -m "뷰어에서 새 모델 가져옴"
             git push
           fi

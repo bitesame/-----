@@ -1466,7 +1466,8 @@ const encPath = p => p.split('/').map(encodeURIComponent).join('/');
 const AB = (window.ASSET_BASE || '').replace(/\/?$/, (window.ASSET_BASE || '') ? '/' : '');   // 파일 서버 주소
 // 이 PC 의 서버(로컬 주소나 ngrok)로 열었을 때만 '게임 업데이트 가져오기' 등 서버 기능 사용
 const isLocalServer = !AB && /^(127\.0\.0\.1|localhost)$|ngrok/.test(location.hostname);
-const itemBase = it => AB + (it.group === 'background' ? 'assets/bg/' + encPath(it.cat) + '/' : 'assets/spine/' + encPath(it.cat) + '/' + encodeURIComponent(it.name) + '/');
+const baseOf = it => it.base != null ? it.base : AB;   // GitHub 저장소(extra/)에 들어간 새 모델은 그쪽에서 받음
+const itemBase = it => baseOf(it) + (it.group === 'background' ? 'assets/bg/' + encPath(it.cat) + '/' : 'assets/spine/' + encPath(it.cat) + '/' + encodeURIComponent(it.name) + '/');
 const libSet = t => { $('#libMsg').textContent = t || ''; };
 try { LIB.seen = +localStorage.getItem('libSeen') || 0; } catch (e) {}
 
@@ -1475,6 +1476,16 @@ async function libLoad(){
     const r = await fetch(AB + 'manifest.json?t=' + Date.now(), {cache:'no-store'});
     if (!r.ok) throw new Error(r.status);
     const m = await r.json();
+    // 뷰어에서 자동으로 가져온 새 모델 (GitHub 저장소 extra/manifest.json) 을 합침
+    try {
+      const xr = await fetch('extra/manifest.json?t=' + Date.now(), {cache:'no-store'});
+      if (xr.ok){
+        const x = await xr.json(), key = i => i.cat + '|' + i.name;
+        const xs = new Map((x.items || []).map(i => [key(i), Object.assign({}, i, {base: 'extra/'})]));
+        m.items = m.items.filter(i => !xs.has(key(i))).concat([...xs.values()]);
+        m.version = m.version + '+' + (x.version || ''); m.generated = Math.max(m.generated || 0, x.generated || 0);
+      }
+    } catch (e) {}
     const changed = LIB.ver && LIB.ver !== m.version;
     if (LIB.ver === m.version && LIB.gen === m.generated && LIB.items.length) return false;   // 바뀐 게 없으면 목록을 다시 그리지 않음
     LIB.items = m.items; LIB.ver = m.version; LIB.gen = m.generated;
@@ -1702,7 +1713,7 @@ function renderOnScreen(){
 }
 /* ---------- 목록 썸네일 (모델을 작게 렌더해 서버에 저장) ---------- */
 const THUMB_REV = 'idle1n';   // 썸네일 만드는 방식이 바뀌면 이 값을 바꿔 브라우저 캐시를 새로 받게 함
-const spThumb = it => AB + 'assets/thumbs/spine/' + encPath(it.cat) + '/' + encodeURIComponent(it.name + '.png') + '?v=' + (it.v || 0) + '_' + THUMB_REV + (it.tv ? '_' + it.tv : '');
+const spThumb = it => baseOf(it) + 'assets/thumbs/spine/' + encPath(it.cat) + '/' + encodeURIComponent(it.name + '.png') + '?v=' + (it.v || 0) + '_' + THUMB_REV + (it.tv ? '_' + it.tv : '');
 // 썸네일 <img>: 아직 없으면 빈 칸으로 두었다가, 만들어지면(또는 주기적으로) 다시 시도
 const NA_MSG = '게임 업데이트로 이 모델의 atlas 가 암호화되어 아직 볼 수 없습니다. 게임 쪽에서 풀리면 자동으로 들어옵니다.';
 // 볼 수 없는 이유 문구

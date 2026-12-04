@@ -2,16 +2,14 @@
 """GitHub Actions 에서 실행: trickcalrevive-viewer 에 새 모델이 올라오면 받아서 우리 사이트(Cloudflare Pages)에 추가.
 
 1) 뷰어의 characters.json 버전이 바뀌었는지 확인 (안 바뀌었으면 끝)
-2) 우리 사이트의 현재 파일들을 site/ 에 준비 (Actions 캐시 → 없으면 우리 Cloudflare 에서 내려받기)
+2) 우리 사이트(Cloudflare)의 manifest.json + 저장소 extra/manifest.json 으로 이미 있는 모델 확인
 3) 뷰어에만 있는 모델(또는 우리 쪽에서 '볼 수 없음'인 모델)을 받아
    - skel → skel.gz (풀었을 때 바이트 동일 확인), 텍스처 → 무손실 WebP (픽셀 동일 확인, 더 작을 때만)
    - 썸네일은 뷰어의 초상 이미지를 줄여서 사용
-4) manifest.json 갱신 후 wrangler 로 Cloudflare Pages 에 배포 (바뀐 파일만 올라감)
+4) 저장소의 extra/ 에 파일과 extra/manifest.json 을 쓰고, 워크플로가 커밋 → GitHub Pages 로 바로 공개
+   (사이트는 Cloudflare 의 manifest.json 과 extra/manifest.json 을 합쳐서 보여줌. 토큰 필요 없음)
 
-환경변수: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (GitHub 저장소 Secrets)
-옵션: FORCE=1 이면 버전이 같아도 검사
-필요한 Cloudflare 토큰 권한: "Edit Cloudflare Workers" 템플릿 (Account / Cloudflare Pages / Edit 포함)
-토큰이 틀리면 실행 결과의 "Cloudflare 토큰 점검" 메모에 이유가 나옴
+옵션: FORCE=1 이면 버전이 같아도 검사, DRY_RUN=1 이면 목록만 출력
 """
 import gzip, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -23,7 +21,7 @@ PROJECT = os.environ.get("CF_PROJECT", "trickcal-spine-studio")
 GH_PAGES = os.environ.get("GH_PAGES", "https://bitesame.github.io/-----/")
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state.json")
-SITE = os.path.abspath(os.environ.get("SITE_DIR", "site"))
+SITE = os.path.abspath(os.environ.get("SITE_DIR", os.path.join(HERE, "..", "extra")))   # GitHub 저장소의 extra/ (GitHub Pages 로 바로 공개)
 UA = {"User-Agent": "Mozilla/5.0 (TrickcalSpineSite updater; github actions)"}
 PAGE_RE = re.compile(r"^(\S+?\.png)(\?v=\S*)?$", re.I | re.M)
 
@@ -118,7 +116,7 @@ def ko(names_obj, fallback):
     v = (names_obj or {}).get("ko")
     if v and not v.startswith("(EN)"):
         return v
-    return fallback
+    return None if (fallback or "").startswith("(EN)") else fallback
 
 
 def viewer_models(chars):
@@ -135,7 +133,7 @@ def viewer_models(chars):
             m = re.fullmatch(r"skin(\d+)", sid)
             skin_no = int(m.group(1)) if m else 0
             sname = NAMES.get("skins", {}).get(base0, {}).get("Skin%d" % skin_no) or NAMES.get("names", {}).get(stem) \
-                or ko(s.get("names"), s.get("name"))
+                or ko(s.get("names"), s.get("name")) or "스킨 %d" % skin_no
             skin_label = sname if skin_no else "기본"
             if cat_kind == "apostle":
                 base_stem = (c.get("skins")[0]["skelFile"][:-5]).lower()
@@ -191,7 +189,7 @@ def import_model(m, now):
     ver = skel[9:9 + skel[8] - 1].decode("ascii", "replace") if len(skel) > 9 else "?"
     if not ver.startswith("4.1"):
         raise RuntimeError("Spine %s" % ver)
-    atlas = PAGE_RE.sub(lambda x: x.group(1), atlas_b.decode("utf-8"))
+    atlas = PAGE_RE.sub(lambda x: x.group(1), atlas_b.decode("utf-8-sig").replace("\r\n", "\n").replace("\r", "\n"))
     pages = [x.group(1) for x in PAGE_RE.finditer(atlas)]
     if not pages:
         raise RuntimeError("atlas 페이지 없음")
@@ -269,68 +267,60 @@ def main():
         log("바뀐 것 없음")
         return
     man = json.loads(get(SITE_BASE + "manifest.json?t=%d" % time.time()).decode("utf-8"))
-    items = man["items"]
+    xpath = os.path.join(SITE, "manifest.json")
+    extra = json.load(open(xpath, encoding="utf-8")) if os.path.exists(xpath) else {"items": []}
+    xitems = extra["items"]
     have = {}
-    for it in items:
+    for it in man["items"] + xitems:      # extra 가 뒤 → 같은 모델이면 extra 쪽이 우선
         if it["group"] == "background":
             continue
         have[(kind_of_cat(it["cat"]), it["name"])] = it
-    names_any = {it["name"] for it in items if it["group"] != "background" and not it.get("unavailable")}
+    names_any = {it["name"] for it in man["items"] + xitems if it["group"] != "background" and not it.get("unavailable")}
     now = int(time.time())
-    new, replaced, failed = [], 0, []
+    new, failed = [], []
     for m in viewer_models(vj["characters"]):
         cur = have.get((m["kind"], m["stem"]))
         if cur and not cur.get("unavailable"):
             continue
         if m["kind"] == "ot" and m["stem"] in names_any:   # 몬스터 등은 이름으로만 중복 확인
             continue
-        new.append((m, cur))
+        new.append(m)
     log("새로 넣을 모델 %d개" % len(new))
-    print("::notice title=새 모델::%d개 — %s" % (len(new), ", ".join(m["cat"] for m, _ in new)[:800]), flush=True)
+    print("::notice title=새 모델::%d개 — %s" % (len(new), ", ".join(m["cat"] for m in new)[:800]), flush=True)
     if os.environ.get("DRY_RUN"):
-        for m, cur in new:
-            log("  [dry] %s | %s | %s%s" % (m["group"], m["label"], m["cat"], " (볼 수 없음 → 교체)" if cur else ""))
+        for m in new:
+            log("  [dry] %s | %s | %s" % (m["group"], m["label"], m["cat"]))
         return
-    if not new:
-        state["viewer_version"] = vver
-        json.dump(state, open(STATE, "w", encoding="utf-8"), indent=1)
-        return
-    ensure_site(items)
-    for m, cur in new:
+    added = []
+    for m in new:
         try:
             e = import_model(m, now)
-            if cur:
-                items.remove(cur); replaced += 1
-            items.append(e)
+            xitems[:] = [x for x in xitems if (x["cat"], x["name"]) != (e["cat"], e["name"])] + [e]
+            added.append(e["cat"])
             log("  + %s (%s)" % (e["label"], e["cat"]))
         except Exception as ex:
             failed.append("%s: %s" % (m["cat"], ex))
+            # 못 받은 모델도 목록에는 '볼 수 없음'으로 남김 (다음 뷰어 업데이트 때 다시 시도)
+            e = {"cat": m["cat"], "name": m["stem"], "group": m["group"], "sub": m["sub"], "label": m["label"],
+                 "pngs": [], "missing": [], "unavailable": True, "reason": "뷰어에서 받기 실패: %s" % ex, "added": now}
+            for k in ("char", "skinNo", "skin", "charLabel"):
+                if k in m:
+                    e[k] = m[k]
+            if (m["cat"], m["stem"]) not in {(x["cat"], x["name"]) for x in xitems}:
+                xitems.append(e); added.append(m["cat"] + " (볼 수 없음)")
     if failed:
-        log("받지 못한 모델 %d개: %s" % (len(failed), failed[:10]))
-    man["items"] = items
-    man["generated"] = now
-    man["count"] = len(items)
-    man["version"] = hashlib.md5(json.dumps([(i["cat"], i["name"], i.get("sig", "")) for i in items]).encode()).hexdigest()[:12]
-    os.makedirs(SITE, exist_ok=True)
-    json.dump(man, open(os.path.join(SITE, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
-    open(os.path.join(SITE, "_headers"), "w", encoding="utf-8").write(
-        "/*\n  Access-Control-Allow-Origin: *\n/assets/*\n  Cache-Control: public, max-age=604800\n"
-        "/assets/*.gz\n  Content-Type: application/octet-stream\n/manifest.json\n  Cache-Control: no-cache\n")
-    open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8").write(
-        "/ {0} 302\n/index.html {0} 302\n/index {0} 302\n/compose.html {0}compose.html 302\n/compose {0}compose.html 302\n".format(GH_PAGES))
-    check_token()
-    log("Cloudflare 에 배포 (새로 추가 %d, '볼 수 없음'에서 바뀜 %d)" % (len(new) - len(failed), replaced))
-    r = subprocess.run(["npx", "--yes", "wrangler@4", "pages", "deploy", SITE, "--project-name", PROJECT,
-                        "--branch", "main", "--commit-dirty=true"], capture_output=True, text=True)
-    out = (r.stdout or "") + (r.stderr or "")
-    print(out[-4000:], flush=True)
-    if r.returncode != 0:
-        errs = [l for l in out.splitlines() if "ERROR" in l or "error" in l.lower()][-3:]
-        raise RuntimeError("wrangler 배포 실패: " + " | ".join(errs or out.splitlines()[-3:]))
+        print("::warning title=받지 못한 모델::%d개 — %s" % (len(failed), "; ".join(failed)[:800]), flush=True)
+    if added or not os.path.exists(xpath):
+        extra["generated"] = now
+        extra["count"] = len(xitems)
+        extra["version"] = hashlib.md5(json.dumps([(i["cat"], i["name"], i.get("sig", "")) for i in xitems]).encode()).hexdigest()[:12]
+        os.makedirs(SITE, exist_ok=True)
+        json.dump(extra, open(xpath, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     state["viewer_version"] = vver
     state["last_run"] = time.strftime("%Y-%m-%d %H:%M", time.gmtime())
-    state["last_added"] = [e for e in (m["cat"] for m, _ in new)][:50]
+    state["last_added"] = added[:50]
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log("완료: 새로 추가 %d, 실패 %d" % (len(added), len(failed)))
 
 
 if __name__ == "__main__":
