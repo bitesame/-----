@@ -244,8 +244,13 @@ def check_token():
             return json.loads(e.read() or b"{}")
     info = []
     info.append("토큰 길이 %d, 계정ID 길이 %d" % (len(tok), len(acc)))
+    import string
+    ok_chars = set(string.ascii_letters + string.digits + "_-")
+    info.append("글자 구성: %s" % ("정상(영문/숫자/_-)" if tok and set(tok) <= ok_chars else "공백이나 다른 문자 포함"))
     v = api("/user/tokens/verify")
-    info.append("토큰 확인: %s" % ((v.get("result") or {}).get("status") or v.get("errors")))
+    info.append("사용자 토큰 확인: %s" % ((v.get("result") or {}).get("status") or v.get("errors")))
+    va = api("/accounts/%s/tokens/verify" % acc)
+    info.append("계정 토큰 확인: %s" % ((va.get("result") or {}).get("status") or va.get("errors")))
     a = api("/accounts?per_page=50")
     ids = [x.get("id") for x in (a.get("result") or [])]
     info.append("접근 가능한 계정 %d개, 설정한 계정 포함: %s" % (len(ids), acc in ids))
