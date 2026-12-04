@@ -1,0 +1,69 @@
+name: 뷰어에서 새 모델 가져오기
+
+on:
+  schedule:
+    - cron: "17 21 * * *"     # 매일 한국 시간 06:17
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "버전이 같아도 다시 검사"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-from-viewer
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 준비
+        run: pip install --quiet pillow
+
+      # 사이트 파일(약 2.6GB)을 실행 사이에 보관 → 매번 다시 받지 않음
+      - name: 사이트 파일 캐시 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: site
+          key: site-${{ github.run_id }}
+          restore-keys: site-
+
+      - name: 새 모델 확인 및 배포
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+          SITE_DIR: site
+        run: python updater/update_from_viewer.py
+
+      - name: 사이트 파일 캐시 저장
+        if: always() && hashFiles('site/manifest.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: site
+          key: site-${{ github.run_id }}
+
+      - name: 상태 기록
+        run: |
+          if ! git diff --quiet -- updater/state.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add updater/state.json
+            git commit -m "뷰어 반영 상태 갱신"
+            git push
+          fi
