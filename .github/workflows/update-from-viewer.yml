@@ -46,6 +46,11 @@ jobs:
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "뷰어에서 새 모델 가져옴"
-            git push
+            git commit -q -m "뷰어에서 새 모델 가져옴" > git.log 2>&1 || { echo "::error title=커밋 실패::$(tail -c 600 git.log | tr '
+' ' ')"; exit 1; }
+            git push > git.log 2>&1 || { echo "::error title=푸시 실패::$(tail -c 600 git.log | tr '
+' ' ')"; exit 1; }
+            echo "::notice title=커밋 완료::$(git log -1 --stat --format=%h | tail -1)"
+          else
+            echo "::notice title=커밋::바뀐 파일 없음"
           fi
