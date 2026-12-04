@@ -255,6 +255,7 @@ def main():
             continue
         new.append((m, cur))
     log("새로 넣을 모델 %d개" % len(new))
+    print("::notice title=새 모델::%d개 — %s" % (len(new), ", ".join(m["cat"] for m, _ in new)[:800]), flush=True)
     if os.environ.get("DRY_RUN"):
         for m, cur in new:
             log("  [dry] %s | %s | %s%s" % (m["group"], m["label"], m["cat"], " (볼 수 없음 → 교체)" if cur else ""))
@@ -287,8 +288,13 @@ def main():
     open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8").write(
         "/ {0} 302\n/index.html {0} 302\n/index {0} 302\n/compose.html {0}compose.html 302\n/compose {0}compose.html 302\n".format(GH_PAGES))
     log("Cloudflare 에 배포 (새로 추가 %d, '볼 수 없음'에서 바뀜 %d)" % (len(new) - len(failed), replaced))
-    subprocess.run(["npx", "--yes", "wrangler@4", "pages", "deploy", SITE, "--project-name", PROJECT,
-                    "--branch", "main", "--commit-dirty=true"], check=True)
+    r = subprocess.run(["npx", "--yes", "wrangler@4", "pages", "deploy", SITE, "--project-name", PROJECT,
+                        "--branch", "main", "--commit-dirty=true"], capture_output=True, text=True)
+    out = (r.stdout or "") + (r.stderr or "")
+    print(out[-4000:], flush=True)
+    if r.returncode != 0:
+        errs = [l for l in out.splitlines() if "ERROR" in l or "error" in l.lower()][-3:]
+        raise RuntimeError("wrangler 배포 실패: " + " | ".join(errs or out.splitlines()[-3:]))
     state["viewer_version"] = vver
     state["last_run"] = time.strftime("%Y-%m-%d %H:%M", time.gmtime())
     state["last_added"] = [e for e in (m["cat"] for m, _ in new)][:50]
@@ -296,4 +302,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import traceback
+    try:
+        main()
+    except Exception as e:
+        # GitHub 의 공개 주석(annotation)으로 이유를 남김 (로그는 로그인해야 보임)
+        msg = "%s: %s" % (type(e).__name__, e)
+        print("::error title=업데이트 실패::" + msg.replace("
+", " ")[:900], flush=True)
+        traceback.print_exc()
+        sys.exit(1)
