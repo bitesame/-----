@@ -260,8 +260,10 @@ def check_token():
 # ------------------------------------------------------------------ main
 def main():
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
-    vj = json.loads(get(VIEWER + "characters.json").decode("utf-8"))
-    vver = vj.get("version")
+    raw = get(VIEWER + "characters.json?t=%d" % time.time())
+    vj = json.loads(raw.decode("utf-8"))
+    # 뷰어가 버전 번호를 안 올리고 목록만 바꾸는 경우가 있어 내용 해시도 함께 비교
+    vver = "%s/%s" % (vj.get("version"), hashlib.md5(raw).hexdigest()[:10])
     log("뷰어 목록 버전:", vver, "/ 마지막으로 반영한 버전:", state.get("viewer_version"))
     if vver == state.get("viewer_version") and not os.environ.get("FORCE"):
         log("바뀐 것 없음")

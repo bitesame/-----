@@ -1,5 +1,10 @@
 {
- "viewer_version": "10698",
- "last_run": "2026-12-04 14:20",
- "last_added": []
+ "viewer_version": "10698/a82b1d9a2c",
+ "last_run": "2026-12-10 15:56",
+ "last_added": [
+  "standing/lionskin3",
+  "ingame/hero/lionskin3",
+  "standing/polanskin4",
+  "ingame/hero/polanskin4"
+ ]
 }

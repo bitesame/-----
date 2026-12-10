@@ -258,9 +258,109 @@
 "skinNo": 3,
 "skin": "준비 완료, 별빛 탐험대",
 "charLabel": "키디언"
+},
+{
+"cat": "standing/lionskin3",
+"name": "lionskin3",
+"group": "apostle",
+"sub": "",
+"label": "어엿한 베테랑 히어로 (리온)",
+"version": "4.1.08",
+"pngs": [
+"LionSkin3.png"
+],
+"missing": [],
+"sig": "578b854f1e",
+"gz": true,
+"thumb": true,
+"added": 1796918151,
+"v": "578b854f1e-6b1acb87",
+"source": "trickcalrevive-viewer",
+"wl": [
+"LionSkin3.png"
+],
+"char": "lion",
+"skinNo": 3,
+"skin": "어엿한 베테랑 히어로",
+"charLabel": "리온"
+},
+{
+"cat": "ingame/hero/lionskin3",
+"name": "lionskin3",
+"group": "battle",
+"sub": "",
+"label": "어엿한 베테랑 히어로 (리온)",
+"version": "4.1.08",
+"pngs": [
+"LionSkin3.png"
+],
+"missing": [],
+"sig": "a9db30381d",
+"gz": true,
+"thumb": true,
+"added": 1796918151,
+"v": "a9db30381d-6b1acb87",
+"source": "trickcalrevive-viewer",
+"wl": [
+"LionSkin3.png"
+],
+"char": "lion",
+"skinNo": 3,
+"skin": "어엿한 베테랑 히어로",
+"charLabel": "리온"
+},
+{
+"cat": "standing/polanskin4",
+"name": "polanskin4",
+"group": "apostle",
+"sub": "",
+"label": "미드나잇 스나이퍼 (폴랑)",
+"version": "4.1.08",
+"pngs": [
+"PolanSkin4.png"
+],
+"missing": [],
+"sig": "6adc901b0c",
+"gz": true,
+"thumb": true,
+"added": 1796918151,
+"v": "6adc901b0c-6b1acb87",
+"source": "trickcalrevive-viewer",
+"wl": [
+"PolanSkin4.png"
+],
+"char": "polan",
+"skinNo": 4,
+"skin": "미드나잇 스나이퍼",
+"charLabel": "폴랑"
+},
+{
+"cat": "ingame/hero/polanskin4",
+"name": "polanskin4",
+"group": "battle",
+"sub": "",
+"label": "미드나잇 스나이퍼 (폴랑)",
+"version": "4.1.08",
+"pngs": [
+"PolanSkin4.png"
+],
+"missing": [],
+"sig": "a13b91a820",
+"gz": true,
+"thumb": true,
+"added": 1796918151,
+"v": "a13b91a820-6b1acb87",
+"source": "trickcalrevive-viewer",
+"wl": [
+"PolanSkin4.png"
+],
+"char": "polan",
+"skinNo": 4,
+"skin": "미드나잇 스나이퍼",
+"charLabel": "폴랑"
 }
 ],
-"generated": 1796393938,
-"count": 11,
-"version": "42ad22089543"
+"generated": 1796918151,
+"count": 15,
+"version": "8038a28d227a"
 }
