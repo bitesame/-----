@@ -358,9 +358,80 @@
 "skinNo": 4,
 "skin": "미드나잇 스나이퍼",
 "charLabel": "폴랑"
+},
+{
+"cat": "standing/ricotaskin3",
+"name": "ricotaskin3",
+"group": "apostle",
+"sub": "",
+"label": "Skin 3 (리코타)",
+"version": "4.1.08",
+"pngs": [
+"RicotaSkin3.png"
+],
+"missing": [],
+"sig": "2b907ffa38",
+"gz": true,
+"thumb": true,
+"added": 1796986509,
+"v": "2b907ffa38-6b1bd68d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"RicotaSkin3.png"
+],
+"char": "ricota",
+"skinNo": 3,
+"skin": "Skin 3",
+"charLabel": "리코타"
+},
+{
+"cat": "ingame/hero/ricotaskin3",
+"name": "ricotaskin3",
+"group": "battle",
+"sub": "",
+"label": "Skin 3 (리코타)",
+"version": "4.1.08",
+"pngs": [
+"RicotaSkin3.png"
+],
+"missing": [],
+"sig": "550a4c884e",
+"gz": true,
+"thumb": true,
+"added": 1796986509,
+"v": "550a4c884e-6b1bd68d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"RicotaSkin3.png"
+],
+"char": "ricota",
+"skinNo": 3,
+"skin": "Skin 3",
+"charLabel": "리코타"
+},
+{
+"cat": "standing/arel",
+"name": "arel",
+"group": "npc",
+"sub": "",
+"label": "Arel",
+"version": "4.1.08",
+"pngs": [
+"Arel.png"
+],
+"missing": [],
+"sig": "76a42b88b8",
+"gz": true,
+"thumb": true,
+"added": 1796986509,
+"v": "76a42b88b8-6b1bd68d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Arel.png"
+]
 }
 ],
-"generated": 1796918151,
-"count": 15,
-"version": "8038a28d227a"
+"generated": 1796986509,
+"count": 18,
+"version": "a0844fa42a10"
 }
