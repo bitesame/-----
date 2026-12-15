@@ -429,9 +429,114 @@
 "wl": [
 "Arel.png"
 ]
+},
+{
+"cat": "outgame/viewer/anchor",
+"name": "anchor",
+"group": "other",
+"sub": "새로 추가됨",
+"label": "앵커",
+"version": "4.1.24",
+"pngs": [
+"Anchor.png"
+],
+"missing": [],
+"sig": "2b452a2bcc",
+"gz": true,
+"thumb": true,
+"added": 1797348446,
+"v": "2b452a2bcc-6b215c5e",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Anchor.png"
+]
+},
+{
+"cat": "outgame/viewer/cannoa",
+"name": "cannoa",
+"group": "other",
+"sub": "새로 추가됨",
+"label": "카노아",
+"version": "4.1.24",
+"pngs": [
+"Cannoa.png"
+],
+"missing": [],
+"sig": "7221baca73",
+"gz": true,
+"thumb": true,
+"added": 1797348446,
+"v": "7221baca73-6b215c5e",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Cannoa.png"
+]
+},
+{
+"cat": "outgame/viewer/gurape",
+"name": "gurape",
+"group": "other",
+"sub": "새로 추가됨",
+"label": "구라페",
+"version": "4.1.24",
+"pngs": [
+"Gurape.png"
+],
+"missing": [],
+"sig": "3f4d10089a",
+"gz": true,
+"thumb": true,
+"added": 1797348446,
+"v": "3f4d10089a-6b215c5e",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Gurape.png"
+]
+},
+{
+"cat": "outgame/viewer/snatchy",
+"name": "snatchy",
+"group": "other",
+"sub": "새로 추가됨",
+"label": "스내치",
+"version": "4.1.24",
+"pngs": [
+"Snatchy.png"
+],
+"missing": [],
+"sig": "9792a9e99d",
+"gz": true,
+"thumb": true,
+"added": 1797348446,
+"v": "9792a9e99d-6b215c5e",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Snatchy.png"
+]
+},
+{
+"cat": "outgame/viewer/oricaskin1",
+"name": "oricaskin1",
+"group": "other",
+"sub": "새로 추가됨",
+"label": "오리카 (스킨 1)",
+"version": "4.1.08",
+"pngs": [
+"OricaSkin1.png"
+],
+"missing": [],
+"sig": "b82a1a16bc",
+"gz": true,
+"thumb": true,
+"added": 1797348446,
+"v": "b82a1a16bc-6b215c5e",
+"source": "trickcalrevive-viewer",
+"wl": [
+"OricaSkin1.png"
+]
 }
 ],
-"generated": 1796986509,
-"count": 18,
-"version": "a0844fa42a10"
+"generated": 1797348446,
+"count": 23,
+"version": "a377dcb702d9"
 }
