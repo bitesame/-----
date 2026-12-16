@@ -874,18 +874,6 @@
 ]
 },
 {
-"cat": "outgame/collections/figurel16",
-"name": "figurel16",
-"group": "furniture",
-"sub": "",
-"label": "신중한 리츠 피규어",
-"pngs": [],
-"missing": [],
-"unavailable": true,
-"reason": "받기 실패: json 형식 skel",
-"added": 1797417030
-},
-{
 "cat": "outgame/collections/figurel75",
 "name": "figurel75",
 "group": "furniture",
@@ -947,9 +935,3933 @@
 "wl": [
 "FigureXL62.png"
 ]
+},
+{
+"cat": "outgame/collections/figurel16",
+"name": "figurel16",
+"group": "furniture",
+"sub": "",
+"label": "신중한 리츠 피규어",
+"pngs": [],
+"missing": [],
+"unavailable": true,
+"reason": "받기 실패: json 형식 skel",
+"added": 1797418323
+},
+{
+"cat": "outgame/garden",
+"name": "garden_pot_big_19",
+"group": "other",
+"sub": "정원 부품",
+"label": "정원 화분(대) 19",
+"version": "4.1.08",
+"pngs": [
+"Garden_Pot_Big_19.png"
+],
+"missing": [],
+"sig": "86876a8c20",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "86876a8c20-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Garden_Pot_Big_19.png"
+]
+},
+{
+"cat": "outgame/garden",
+"name": "garden_pot_small_25",
+"group": "other",
+"sub": "정원 부품",
+"label": "정원 화분(소) 25",
+"version": "4.1.08",
+"pngs": [
+"Garden_Pot_Small_25.png"
+],
+"missing": [],
+"sig": "49e22c7c21",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "49e22c7c21-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Garden_Pot_Small_25.png"
+]
+},
+{
+"cat": "outgame/theme_theater/dialoguecut",
+"name": "cg_chap11-b",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "cg_chap11-b",
+"version": "4.1.08",
+"pngs": [
+"CG_Chap11-B.png",
+"CG_Chap11-B_2.png"
+],
+"missing": [],
+"sig": "a97b76036b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a97b76036b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Chap11-B.png",
+"CG_Chap11-B_2.png"
+]
+},
+{
+"cat": "outgame/journey/cg_event70_memorypiece_04",
+"name": "cg_event70_memorypiece_04",
+"group": "other",
+"sub": "이벤트 CG",
+"label": "CG Event70 MemoryPiece 04",
+"version": "4.1.08",
+"pngs": [
+"CG_Event70_MemoryPiece_04.png"
+],
+"missing": [],
+"sig": "b18c0ea1d8",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "b18c0ea1d8-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Event70_MemoryPiece_04.png"
+]
+},
+{
+"cat": "outgame/theme_theater/dialoguecut",
+"name": "cg_event81",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "cg_event81",
+"version": "4.1.08",
+"pngs": [
+"CG_Event81.png"
+],
+"missing": [],
+"sig": "c7bb9a0b3c",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "c7bb9a0b3c-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Event81.png"
+]
+},
+{
+"cat": "outgame/theme_theater/dialoguecut",
+"name": "cg_s3_chap09-b",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "시즌3 09장 CG B",
+"version": "4.1.24",
+"pngs": [
+"CG_S3_Chap09-B.png"
+],
+"missing": [],
+"sig": "06ae82ec09",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "06ae82ec09-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_S3_Chap09-B.png"
+]
+},
+{
+"cat": "outgame/theme_theater/dialoguecut",
+"name": "cg_s4_chap01-a",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "시즌4 01장 CG A",
+"version": "4.1.24",
+"pngs": [
+"CG_S4_Chap01-A.png",
+"CG_S4_Chap01-A_2.png",
+"CG_S4_Chap01-A_3.png",
+"CG_S4_Chap01-A_4.png"
+],
+"missing": [],
+"sig": "b7e93b0f86",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "b7e93b0f86-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_S4_Chap01-A.png",
+"CG_S4_Chap01-A_2.png",
+"CG_S4_Chap01-A_3.png",
+"CG_S4_Chap01-A_4.png"
+]
+},
+{
+"cat": "outgame/journey/cg_2026foolday",
+"name": "cg_2026foolday",
+"group": "other",
+"sub": "이벤트 CG / 글로벌",
+"label": "CG 2026FoolDay",
+"version": "4.1.08",
+"pngs": [
+"CG_2026FoolDay.png"
+],
+"missing": [],
+"sig": "a8a4b33690",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a8a4b33690-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_2026FoolDay.png"
+]
+},
+{
+"cat": "outgame/journey/cg_event06",
+"name": "cg_event06",
+"group": "other",
+"sub": "이벤트 CG / 글로벌",
+"label": "CG Event06",
+"version": "4.1.08",
+"pngs": [
+"CG_Event06.png",
+"CG_Event06_2.png",
+"CG_Event06_3.png"
+],
+"missing": [],
+"sig": "e87078b3c4",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e87078b3c4-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Event06.png",
+"CG_Event06_2.png",
+"CG_Event06_3.png"
+]
+},
+{
+"cat": "outgame/journey/cg_event11",
+"name": "cg_event11",
+"group": "other",
+"sub": "이벤트 CG / 글로벌",
+"label": "CG Event11",
+"version": "4.1.08",
+"pngs": [
+"CG_Event11.png",
+"CG_Event11_2.png"
+],
+"missing": [],
+"sig": "0b6f18bf98",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0b6f18bf98-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Event11.png",
+"CG_Event11_2.png"
+]
+},
+{
+"cat": "outgame/journey/cg_event28",
+"name": "cg_event28",
+"group": "other",
+"sub": "이벤트 CG / 글로벌",
+"label": "CG Event28",
+"version": "4.1.08",
+"pngs": [
+"CG_Event28.png",
+"CG_Event28_2.png",
+"CG_Event28_3.png",
+"CG_Event28_4.png"
+],
+"missing": [],
+"sig": "1720e40c04",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "1720e40c04-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Event28.png",
+"CG_Event28_2.png",
+"CG_Event28_3.png",
+"CG_Event28_4.png"
+]
+},
+{
+"cat": "outgame/journey/cg_s2_chap06_a",
+"name": "cg_s2_chap06_a",
+"group": "other",
+"sub": "이벤트 CG / 글로벌",
+"label": "CG S2 Chap06 A",
+"version": "4.1.08",
+"pngs": [
+"CG_S2_Chap06_A.png",
+"CG_S2_Chap06_A_2.png",
+"CG_S2_Chap06_A_3.png",
+"CG_S2_Chap06_A_4.png"
+],
+"missing": [],
+"sig": "4467a1713e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4467a1713e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_S2_Chap06_A.png",
+"CG_S2_Chap06_A_2.png",
+"CG_S2_Chap06_A_3.png",
+"CG_S2_Chap06_A_4.png"
+]
+},
+{
+"cat": "outgame/journey/cg_themeevent_ed",
+"name": "cg_themeevent_ed",
+"group": "other",
+"sub": "이벤트 CG / 글로벌",
+"label": "CG ThemeEvent Ed",
+"version": "4.1.08",
+"pngs": [
+"CG_ThemeEvent_Ed.png"
+],
+"missing": [],
+"sig": "8943f3863e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "8943f3863e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_ThemeEvent_Ed.png"
+]
+},
+{
+"cat": "outgame/journey/alya_lobby",
+"name": "alya_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Alya Lobby",
+"version": "4.1.08",
+"pngs": [
+"Alya_Lobby.png"
+],
+"missing": [],
+"sig": "ee49add65f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "ee49add65f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Alya_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/ameliar41_lobby",
+"name": "ameliar41_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "AmeliaR41 Lobby",
+"version": "4.1.08",
+"pngs": [
+"AmeliaR41_Lobby.png"
+],
+"missing": [],
+"sig": "f5d4b73854",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f5d4b73854-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"AmeliaR41_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/asana_event_lobby",
+"name": "asana_event_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Asana Event Lobby",
+"version": "4.1.08",
+"pngs": [
+"Asana_Event_Lobby.png"
+],
+"missing": [],
+"sig": "2e7983592e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "2e7983592e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Asana_Event_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/ashurmagi_dailylotteryrewardresult",
+"name": "ashurmagi_dailylotteryrewardresult",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "AshurMagi DailyLotteryRewardResult",
+"version": "4.1.08",
+"pngs": [
+"AshurMagi_DailyLotteryRewardResult.png"
+],
+"missing": [],
+"sig": "25ebfdf365",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "25ebfdf365-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"AshurMagi_DailyLotteryRewardResult.png"
+]
+},
+{
+"cat": "outgame/journey/benibeni_lobby",
+"name": "benibeni_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "BeniBeni Lobby",
+"version": "4.1.08",
+"pngs": [
+"BeniBeni_Lobby.png",
+"BeniBeni_Lobby_2.png",
+"BeniBeni_Lobby_3.png"
+],
+"missing": [],
+"sig": "e43ea866c7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e43ea866c7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BeniBeni_Lobby.png",
+"BeniBeni_Lobby_2.png",
+"BeniBeni_Lobby_3.png"
+]
+},
+{
+"cat": "outgame/journey/benibeni_lobby_beni",
+"name": "benibeni_lobby_beni",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "BeniBeni Lobby Beni",
+"version": "4.1.08",
+"pngs": [
+"BeniBeni_Lobby_Beni.png"
+],
+"missing": [],
+"sig": "eb248cb20a",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "eb248cb20a-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BeniBeni_Lobby_Beni.png"
+]
+},
+{
+"cat": "outgame/journey/benibeni_lobby_honey",
+"name": "benibeni_lobby_honey",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "BeniBeni Lobby Honey",
+"version": "4.1.08",
+"pngs": [
+"BeniBeni_Lobby_Honey.png"
+],
+"missing": [],
+"sig": "47f62823df",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "47f62823df-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BeniBeni_Lobby_Honey.png"
+]
+},
+{
+"cat": "outgame/journey/benibeni_lobby_jubee",
+"name": "benibeni_lobby_jubee",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "BeniBeni Lobby Jubee",
+"version": "4.1.08",
+"pngs": [
+"BeniBeni_Lobby_Jubee.png"
+],
+"missing": [],
+"sig": "e906cb3b0d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e906cb3b0d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BeniBeni_Lobby_Jubee.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_1",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 1",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_1.png"
+],
+"missing": [],
+"sig": "462f5a944d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "462f5a944d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_1.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_battle_lobby_sashimicove",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 battle 로비 sashimicove",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Battle_Lobby_SashimiCove.png"
+],
+"missing": [],
+"sig": "cee85df5cc",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "cee85df5cc-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Battle_Lobby_SashimiCove.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_battle_lobby_shiveringisles",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 battle 로비 shiveringisles",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Battle_Lobby_ShiveringIsles.png"
+],
+"missing": [],
+"sig": "29936d3164",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "29936d3164-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Battle_Lobby_ShiveringIsles.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_cartoon",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 cartoon",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Cartoon.png"
+],
+"missing": [],
+"sig": "30f2687258",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "30f2687258-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Cartoon.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_entry_sashimicove",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 entry sashimicove",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Entry_SashimiCove.png"
+],
+"missing": [],
+"sig": "03166bd7cb",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "03166bd7cb-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Entry_SashimiCove.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_entry_shiveringisles",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 entry shiveringisles",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Entry_ShiveringIsles.png"
+],
+"missing": [],
+"sig": "28afa36e60",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "28afa36e60-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Entry_ShiveringIsles.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_lobby_sashimicove",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 로비 sashimicove",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Lobby_SashimiCove.png"
+],
+"missing": [],
+"sig": "750495e49a",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "750495e49a-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Lobby_SashimiCove.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "breadcrumb_lobby_shiveringisles",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "빵부스러기 이벤트 로비 로비 shiveringisles",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Lobby_ShiveringIsles.png",
+"BreadCrumb_Lobby_ShiveringIsles_2.png"
+],
+"missing": [],
+"sig": "e6def2f021",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e6def2f021-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Lobby_ShiveringIsles.png",
+"BreadCrumb_Lobby_ShiveringIsles_2.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "cg_murphy_subevent",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "cg_murphy_subevent",
+"version": "4.1.24",
+"pngs": [
+"CG_Murphy_SubEvent.png"
+],
+"missing": [],
+"sig": "3a6a6c1c16",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3a6a6c1c16-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Murphy_SubEvent.png"
+]
+},
+{
+"cat": "outgame/journey/delia_lobby",
+"name": "delia_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Delia Lobby",
+"version": "4.1.08",
+"pngs": [
+"Delia_Lobby.png"
+],
+"missing": [],
+"sig": "06f02fb46e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "06f02fb46e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Delia_Lobby.png"
+]
+},
+{
+"cat": "outgame/theme_theater/event_lobby",
+"name": "dollhouse_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "dollhouse_lobby",
+"version": "4.1.08",
+"pngs": [
+"DollHouse_Lobby.png"
+],
+"missing": [],
+"sig": "5ff4252f3d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "5ff4252f3d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"DollHouse_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/edrehab_lobby",
+"name": "edrehab_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "EdRehab Lobby",
+"version": "4.1.08",
+"pngs": [
+"EdRehab_Lobby.png"
+],
+"missing": [],
+"sig": "33621576d4",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "33621576d4-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"EdRehab_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/edrehab_lobby_character",
+"name": "edrehab_lobby_character",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "EdRehab Lobby Character",
+"version": "4.1.08",
+"pngs": [
+"EdRehab_Lobby_Character.png"
+],
+"missing": [],
+"sig": "0a0875ddc8",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0a0875ddc8-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"EdRehab_Lobby_Character.png"
+]
+},
+{
+"cat": "outgame/journey/erpinroyale_queencoronation2",
+"name": "erpinroyale_queencoronation2",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "ErpinRoyale QueenCoronation2",
+"version": "4.1.08",
+"pngs": [
+"ErpinRoyale_QueenCoronation2.png"
+],
+"missing": [],
+"sig": "46d89b2504",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "46d89b2504-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"ErpinRoyale_QueenCoronation2.png"
+]
+},
+{
+"cat": "outgame/journey/erpinroyale_queencoronation3",
+"name": "erpinroyale_queencoronation3",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "ErpinRoyale QueenCoronation3",
+"version": "4.1.08",
+"pngs": [
+"ErpinRoyale_QueenCoronation3.png",
+"ErpinRoyale_QueenCoronation3_2.png"
+],
+"missing": [],
+"sig": "14f5ff13d1",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "14f5ff13d1-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"ErpinRoyale_QueenCoronation3.png",
+"ErpinRoyale_QueenCoronation3_2.png"
+]
+},
+{
+"cat": "outgame/journey/erpinroyale_queencoronation4",
+"name": "erpinroyale_queencoronation4",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "ErpinRoyale QueenCoronation4",
+"version": "4.1.08",
+"pngs": [
+"ErpinRoyale_QueenCoronation4.png",
+"ErpinRoyale_QueenCoronation4_2.png"
+],
+"missing": [],
+"sig": "e2bb864269",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e2bb864269-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"ErpinRoyale_QueenCoronation4.png",
+"ErpinRoyale_QueenCoronation4_2.png"
+]
+},
+{
+"cat": "outgame/journey/flashbackview",
+"name": "flashbackview",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "FlashBackView",
+"version": "4.1.08",
+"pngs": [
+"FlashBackView.png"
+],
+"missing": [],
+"sig": "addc99a46d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "addc99a46d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"FlashBackView.png"
+]
+},
+{
+"cat": "outgame/journey/haleysanemainlobby",
+"name": "haleysanemainlobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "HaleySaneMainLobby",
+"version": "4.1.08",
+"pngs": [
+"HaleySaneMainLobby.png",
+"HaleySaneMainLobby_2.png",
+"HaleySaneMainLobby_3.png",
+"HaleySaneMainLobby_4.png",
+"HaleySaneMainLobby_5.png"
+],
+"missing": [],
+"sig": "887701886a",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "887701886a-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"HaleySaneMainLobby.png",
+"HaleySaneMainLobby_2.png",
+"HaleySaneMainLobby_3.png",
+"HaleySaneMainLobby_4.png",
+"HaleySaneMainLobby_5.png"
+]
+},
+{
+"cat": "outgame/journey/heidi_lobby",
+"name": "heidi_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Heidi Lobby",
+"version": "4.1.08",
+"pngs": [
+"Heidi_Lobby.png"
+],
+"missing": [],
+"sig": "7d243ae115",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "7d243ae115-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Heidi_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/hilde_lobby",
+"name": "hilde_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Hilde Lobby",
+"version": "4.1.08",
+"pngs": [
+"Hilde_Lobby.png"
+],
+"missing": [],
+"sig": "87a169b528",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "87a169b528-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Hilde_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/kishya_stage_arco",
+"name": "kishya_stage_arco",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Kishya Stage Arco",
+"version": "4.1.08",
+"pngs": [
+"Kishya_Stage_Arco.png"
+],
+"missing": [],
+"sig": "0ff3e5293b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0ff3e5293b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kishya_Stage_Arco.png"
+]
+},
+{
+"cat": "outgame/journey/kishya_stage_espi",
+"name": "kishya_stage_espi",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Kishya Stage Espi",
+"version": "4.1.08",
+"pngs": [
+"Kishya_Stage_Espi.png"
+],
+"missing": [],
+"sig": "2b8996298e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "2b8996298e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kishya_Stage_Espi.png"
+]
+},
+{
+"cat": "outgame/journey/kishya_stage_gabia",
+"name": "kishya_stage_gabia",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Kishya Stage Gabia",
+"version": "4.1.08",
+"pngs": [
+"Kishya_Stage_Gabia.png"
+],
+"missing": [],
+"sig": "5a829548fb",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "5a829548fb-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kishya_Stage_Gabia.png"
+]
+},
+{
+"cat": "outgame/journey/kishya_stage_kishya",
+"name": "kishya_stage_kishya",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Kishya Stage Kishya",
+"version": "4.1.08",
+"pngs": [
+"Kishya_Stage_Kishya.png"
+],
+"missing": [],
+"sig": "7371e6e102",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "7371e6e102-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kishya_Stage_Kishya.png"
+]
+},
+{
+"cat": "outgame/journey/kishya_stage_pira",
+"name": "kishya_stage_pira",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Kishya Stage Pira",
+"version": "4.1.08",
+"pngs": [
+"Kishya_Stage_Pira.png"
+],
+"missing": [],
+"sig": "5294cb54e2",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "5294cb54e2-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kishya_Stage_Pira.png"
+]
+},
+{
+"cat": "outgame/journey/kishya_stage_rohne",
+"name": "kishya_stage_rohne",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Kishya Stage Rohne",
+"version": "4.1.08",
+"pngs": [
+"Kishya_Stage_Rohne.png"
+],
+"missing": [],
+"sig": "48f1a5f6c7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "48f1a5f6c7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kishya_Stage_Rohne.png"
+]
+},
+{
+"cat": "outgame/journey/levigraduate_lobby",
+"name": "levigraduate_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "LeviGraduate Lobby",
+"version": "4.1.08",
+"pngs": [
+"LeviGraduate_Lobby.png"
+],
+"missing": [],
+"sig": "387b5aec1b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "387b5aec1b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"LeviGraduate_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/levigraduatechecklistevent",
+"name": "levigraduatechecklistevent",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "LeviGraduateCheckListEvent",
+"version": "4.1.08",
+"pngs": [
+"LeviGraduateCheckListEvent.png"
+],
+"missing": [],
+"sig": "3563864745",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3563864745-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"LeviGraduateCheckListEvent.png"
+]
+},
+{
+"cat": "outgame/journey/lobby_kishya",
+"name": "lobby_kishya",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Lobby Kishya",
+"version": "4.1.08",
+"pngs": [
+"Lobby_Kishya.png"
+],
+"missing": [],
+"sig": "c3e640b971",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "c3e640b971-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby_Kishya.png"
+]
+},
+{
+"cat": "outgame/journey/lobby_kishya_front",
+"name": "lobby_kishya_front",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Lobby Kishya Front",
+"version": "4.1.08",
+"pngs": [
+"Lobby_Kishya_Front.png"
+],
+"missing": [],
+"sig": "a5db522cc9",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a5db522cc9-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby_Kishya_Front.png"
+]
+},
+{
+"cat": "outgame/theme_theater/dialoguecut",
+"name": "murphy_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "murphy_lobby",
+"version": "4.1.08",
+"pngs": [
+"Murphy_Lobby.png"
+],
+"missing": [],
+"sig": "74118eb662",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "74118eb662-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Murphy_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/mute_lobby",
+"name": "mute_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Mute Lobby",
+"version": "4.1.08",
+"pngs": [
+"Mute_Lobby.png"
+],
+"missing": [],
+"sig": "d4795561fa",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d4795561fa-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Mute_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/mute_lobby_character",
+"name": "mute_lobby_character",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Mute Lobby Character",
+"version": "4.1.08",
+"pngs": [
+"Mute_Lobby_Character.png"
+],
+"missing": [],
+"sig": "aa1cecc1ed",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "aa1cecc1ed-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Mute_Lobby_Character.png"
+]
+},
+{
+"cat": "outgame/journey/nicole_lobby_1",
+"name": "nicole_lobby_1",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Nicole Lobby 1",
+"version": "4.1.08",
+"pngs": [
+"Nicole_Lobby_1.png"
+],
+"missing": [],
+"sig": "eb3323d8a7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "eb3323d8a7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Nicole_Lobby_1.png"
+]
+},
+{
+"cat": "outgame/journey/nicole_lobby_2",
+"name": "nicole_lobby_2",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Nicole Lobby 2",
+"version": "4.1.08",
+"pngs": [
+"Nicole_Lobby_2.png"
+],
+"missing": [],
+"sig": "0dea6a0e98",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0dea6a0e98-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Nicole_Lobby_2.png"
+]
+},
+{
+"cat": "outgame/journey/puzzlesceneevent_delia",
+"name": "puzzlesceneevent_delia",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "PuzzleSceneEvent Delia",
+"version": "4.1.08",
+"pngs": [
+"PuzzleSceneEvent_Delia.png",
+"PuzzleSceneEvent_Delia_2.png",
+"PuzzleSceneEvent_Delia_3.png",
+"PuzzleSceneEvent_Delia_4.png"
+],
+"missing": [],
+"sig": "42a9ba52c9",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "42a9ba52c9-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"PuzzleSceneEvent_Delia.png",
+"PuzzleSceneEvent_Delia_2.png",
+"PuzzleSceneEvent_Delia_3.png",
+"PuzzleSceneEvent_Delia_4.png"
+]
+},
+{
+"cat": "outgame/journey/scizor_lobby",
+"name": "scizor_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Scizor Lobby",
+"version": "4.1.08",
+"pngs": [
+"Scizor_Lobby.png",
+"Scizor_Lobby_2.png"
+],
+"missing": [],
+"sig": "60f099a0fd",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "60f099a0fd-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Scizor_Lobby.png",
+"Scizor_Lobby_2.png"
+]
+},
+{
+"cat": "outgame/journey/scizor_lobby_image",
+"name": "scizor_lobby_image",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Scizor Lobby Image",
+"version": "4.1.08",
+"pngs": [
+"Scizor_Lobby_Image.png"
+],
+"missing": [],
+"sig": "38a7acd5b3",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "38a7acd5b3-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Scizor_Lobby_Image.png"
+]
+},
+{
+"cat": "outgame/journey/shadytwisted_punchevent_1",
+"name": "shadytwisted_punchevent_1",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "ShadyTwisted PunchEvent 1",
+"version": "4.1.08",
+"pngs": [
+"ShadyTwisted_PunchEvent_1.png",
+"ShadyTwisted_PunchEvent_1_2.png"
+],
+"missing": [],
+"sig": "0835a337cd",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0835a337cd-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"ShadyTwisted_PunchEvent_1.png",
+"ShadyTwisted_PunchEvent_1_2.png"
+]
+},
+{
+"cat": "outgame/journey/shadytwisted_punchevent_2",
+"name": "shadytwisted_punchevent_2",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "ShadyTwisted PunchEvent 2",
+"version": "4.1.08",
+"pngs": [
+"ShadyTwisted_PunchEvent_2.png",
+"ShadyTwisted_PunchEvent_2_2.png"
+],
+"missing": [],
+"sig": "4e0349f030",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4e0349f030-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"ShadyTwisted_PunchEvent_2.png",
+"ShadyTwisted_PunchEvent_2_2.png"
+]
+},
+{
+"cat": "outgame/journey/silvia_bridge",
+"name": "silvia_bridge",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Silvia Bridge",
+"version": "4.1.08",
+"pngs": [
+"Silvia_Bridge.png"
+],
+"missing": [],
+"sig": "6e9b2046a5",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "6e9b2046a5-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Silvia_Bridge.png"
+]
+},
+{
+"cat": "outgame/journey/silvia_mini_lobby",
+"name": "silvia_mini_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Silvia Mini Lobby",
+"version": "4.1.08",
+"pngs": [
+"Silvia_Mini_Lobby.png"
+],
+"missing": [],
+"sig": "089e7da942",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "089e7da942-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Silvia_Mini_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/silvia_mini_velvet",
+"name": "silvia_mini_velvet",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Silvia Mini Velvet",
+"version": "4.1.08",
+"pngs": [
+"Silvia_Mini_Velvet.png"
+],
+"missing": [],
+"sig": "dcfde44faa",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "dcfde44faa-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Silvia_Mini_Velvet.png"
+]
+},
+{
+"cat": "outgame/journey/skea_lobby",
+"name": "skea_lobby",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Skea Lobby",
+"version": "4.1.08",
+"pngs": [
+"Skea_Lobby.png"
+],
+"missing": [],
+"sig": "0bb03bd0fd",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0bb03bd0fd-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Skea_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/skea_lobby_quiz",
+"name": "skea_lobby_quiz",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Skea Lobby Quiz",
+"version": "4.1.08",
+"pngs": [
+"Skea_Lobby_Quiz.png"
+],
+"missing": [],
+"sig": "baf032944d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "baf032944d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Skea_Lobby_Quiz.png"
+]
+},
+{
+"cat": "outgame/journey/skea_lobby_unit",
+"name": "skea_lobby_unit",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Skea Lobby Unit",
+"version": "4.1.08",
+"pngs": [
+"Skea_Lobby_Unit.png"
+],
+"missing": [],
+"sig": "97de940ee9",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "97de940ee9-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Skea_Lobby_Unit.png"
+]
+},
+{
+"cat": "outgame/journey/slivia_mini_hand",
+"name": "slivia_mini_hand",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Slivia Mini Hand",
+"version": "4.1.08",
+"pngs": [
+"Slivia_Mini_Hand.png"
+],
+"missing": [],
+"sig": "e98bb02f3b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e98bb02f3b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Slivia_Mini_Hand.png"
+]
+},
+{
+"cat": "outgame/journey/sparrot_lobby_bg",
+"name": "sparrot_lobby_bg",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Sparrot Lobby BG",
+"version": "4.1.08",
+"pngs": [
+"Sparrot_Lobby_BG.png"
+],
+"missing": [],
+"sig": "688f4ad79d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "688f4ad79d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Sparrot_Lobby_BG.png"
+]
+},
+{
+"cat": "outgame/journey/sparrot_lobby_handle",
+"name": "sparrot_lobby_handle",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Sparrot Lobby Handle",
+"version": "4.1.08",
+"pngs": [
+"Sparrot_Lobby_Handle.png"
+],
+"missing": [],
+"sig": "bf1383e0d2",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "bf1383e0d2-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Sparrot_Lobby_Handle.png"
+]
+},
+{
+"cat": "outgame/journey/sparrot_lobby_interaction",
+"name": "sparrot_lobby_interaction",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Sparrot Lobby Interaction",
+"version": "4.1.08",
+"pngs": [
+"Sparrot_Lobby_Interaction.png"
+],
+"missing": [],
+"sig": "0ea6c26b4d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0ea6c26b4d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Sparrot_Lobby_Interaction.png"
+]
+},
+{
+"cat": "outgame/journey/sparrot_lobby_wave",
+"name": "sparrot_lobby_wave",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Sparrot Lobby Wave",
+"version": "4.1.08",
+"pngs": [
+"Sparrot_Lobby_Wave.png"
+],
+"missing": [],
+"sig": "a9a9315f91",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a9a9315f91-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Sparrot_Lobby_Wave.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_firstlobbybackground",
+"name": "theme_silvia_firstlobbybackground",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia FirstLobbyBackground",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_FirstLobbyBackground.png",
+"Theme_Silvia_FirstLobbyBackground_2.png"
+],
+"missing": [],
+"sig": "4a2410f139",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4a2410f139-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_FirstLobbyBackground.png",
+"Theme_Silvia_FirstLobbyBackground_2.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_firstlobbydecoration",
+"name": "theme_silvia_firstlobbydecoration",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia FirstLobbyDecoration",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_FirstLobbyDecoration.png",
+"Theme_Silvia_FirstLobbyDecoration_2.png"
+],
+"missing": [],
+"sig": "a9e6c1af86",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a9e6c1af86-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_FirstLobbyDecoration.png",
+"Theme_Silvia_FirstLobbyDecoration_2.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_firstlobbyobject",
+"name": "theme_silvia_firstlobbyobject",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia FirstLobbyObject",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_FirstLobbyObject.png"
+],
+"missing": [],
+"sig": "0490c1e5bf",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0490c1e5bf-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_FirstLobbyObject.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_mainlobbybackground",
+"name": "theme_silvia_mainlobbybackground",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia MainLobbyBackground",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_MainLobbyBackground.png",
+"Theme_Silvia_MainLobbyBackground_2.png"
+],
+"missing": [],
+"sig": "84163e142e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "84163e142e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_MainLobbyBackground.png",
+"Theme_Silvia_MainLobbyBackground_2.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_mainlobbybackground_curtain",
+"name": "theme_silvia_mainlobbybackground_curtain",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia MainLobbyBackground Curtain",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_MainLobbyBackground_Curtain.png"
+],
+"missing": [],
+"sig": "11687e2ce3",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "11687e2ce3-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_MainLobbyBackground_Curtain.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_mainlobbybackground_mobile",
+"name": "theme_silvia_mainlobbybackground_mobile",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia MainLobbyBackground Mobile",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_MainLobbyBackground_Mobile.png"
+],
+"missing": [],
+"sig": "f024ea478e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f024ea478e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_MainLobbyBackground_Mobile.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_mainlobbybackground_silvia",
+"name": "theme_silvia_mainlobbybackground_silvia",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia MainLobbyBackground Silvia",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_MainLobbyBackground_Silvia.png"
+],
+"missing": [],
+"sig": "826665e032",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "826665e032-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_MainLobbyBackground_Silvia.png"
+]
+},
+{
+"cat": "outgame/journey/theme_silvia_mainlobbysilviaegg",
+"name": "theme_silvia_mainlobbysilviaegg",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Theme Silvia MainLobbySilviaEgg",
+"version": "4.1.08",
+"pngs": [
+"Theme_Silvia_MainLobbySilviaEgg.png"
+],
+"missing": [],
+"sig": "29b6e95960",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "29b6e95960-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Theme_Silvia_MainLobbySilviaEgg.png"
+]
+},
+{
+"cat": "outgame/journey/workshop_full",
+"name": "workshop_full",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop Full",
+"version": "4.1.08",
+"pngs": [
+"Workshop_Full.png"
+],
+"missing": [],
+"sig": "533991f21f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "533991f21f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop_Full.png"
+]
+},
+{
+"cat": "outgame/journey/workshop1",
+"name": "workshop1",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop1",
+"version": "4.1.08",
+"pngs": [
+"Workshop1.png",
+"Workshop1_2.png",
+"Workshop1_3.png"
+],
+"missing": [],
+"sig": "23b99dde1c",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "23b99dde1c-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop1.png",
+"Workshop1_2.png",
+"Workshop1_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop2",
+"name": "workshop2",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop2",
+"version": "4.1.08",
+"pngs": [
+"Workshop2.png",
+"Workshop2_2.png",
+"Workshop2_3.png"
+],
+"missing": [],
+"sig": "77048bf1cb",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "77048bf1cb-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop2.png",
+"Workshop2_2.png",
+"Workshop2_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop3",
+"name": "workshop3",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop3",
+"version": "4.1.08",
+"pngs": [
+"Workshop3.png",
+"Workshop3_2.png",
+"Workshop3_3.png"
+],
+"missing": [],
+"sig": "f084a24c09",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f084a24c09-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop3.png",
+"Workshop3_2.png",
+"Workshop3_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop4",
+"name": "workshop4",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop4",
+"version": "4.1.08",
+"pngs": [
+"Workshop4.png",
+"Workshop4_2.png",
+"Workshop4_3.png"
+],
+"missing": [],
+"sig": "da8916eede",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "da8916eede-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop4.png",
+"Workshop4_2.png",
+"Workshop4_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop5",
+"name": "workshop5",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop5",
+"version": "4.1.08",
+"pngs": [
+"Workshop5.png",
+"Workshop5_2.png",
+"Workshop5_3.png"
+],
+"missing": [],
+"sig": "3e623dd1c5",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3e623dd1c5-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop5.png",
+"Workshop5_2.png",
+"Workshop5_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop6",
+"name": "workshop6",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop6",
+"version": "4.1.08",
+"pngs": [
+"Workshop6.png",
+"Workshop6_2.png",
+"Workshop6_3.png"
+],
+"missing": [],
+"sig": "7dc24d1f96",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "7dc24d1f96-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop6.png",
+"Workshop6_2.png",
+"Workshop6_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop7",
+"name": "workshop7",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop7",
+"version": "4.1.08",
+"pngs": [
+"Workshop7.png",
+"Workshop7_2.png",
+"Workshop7_3.png"
+],
+"missing": [],
+"sig": "97bec06865",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "97bec06865-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop7.png",
+"Workshop7_2.png",
+"Workshop7_3.png"
+]
+},
+{
+"cat": "outgame/journey/workshop9",
+"name": "workshop9",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Workshop9",
+"version": "4.1.08",
+"pngs": [
+"Workshop9.png",
+"Workshop9_2.png",
+"Workshop9_3.png"
+],
+"missing": [],
+"sig": "29e36f47d7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "29e36f47d7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Workshop9.png",
+"Workshop9_2.png",
+"Workshop9_3.png"
+]
+},
+{
+"cat": "outgame/journey/yomi_bridge_flower",
+"name": "yomi_bridge_flower",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Yomi Bridge Flower",
+"version": "4.1.08",
+"pngs": [
+"Yomi_Bridge_Flower.png",
+"Yomi_Bridge_Flower_2.png"
+],
+"missing": [],
+"sig": "3b2ba897d6",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3b2ba897d6-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Yomi_Bridge_Flower.png",
+"Yomi_Bridge_Flower_2.png"
+]
+},
+{
+"cat": "outgame/journey/yomi_bridge_meteor",
+"name": "yomi_bridge_meteor",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Yomi Bridge Meteor",
+"version": "4.1.08",
+"pngs": [
+"Yomi_Bridge_Meteor.png"
+],
+"missing": [],
+"sig": "40da445195",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "40da445195-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Yomi_Bridge_Meteor.png"
+]
+},
+{
+"cat": "outgame/journey/yomi_lobby_0",
+"name": "yomi_lobby_0",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Yomi Lobby 0",
+"version": "4.1.08",
+"pngs": [
+"Yomi_Lobby_0.png"
+],
+"missing": [],
+"sig": "253bdd9bc2",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "253bdd9bc2-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Yomi_Lobby_0.png"
+]
+},
+{
+"cat": "outgame/journey/yomi_lobby_1",
+"name": "yomi_lobby_1",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Yomi Lobby 1",
+"version": "4.1.08",
+"pngs": [
+"Yomi_Lobby_1.png"
+],
+"missing": [],
+"sig": "c2a6b925a6",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "c2a6b925a6-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Yomi_Lobby_1.png"
+]
+},
+{
+"cat": "outgame/journey/yomi_lobby_2",
+"name": "yomi_lobby_2",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Yomi Lobby 2",
+"version": "4.1.08",
+"pngs": [
+"Yomi_Lobby_2.png"
+],
+"missing": [],
+"sig": "3bf9c89528",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3bf9c89528-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Yomi_Lobby_2.png"
+]
+},
+{
+"cat": "outgame/journey/yomi_lobby_3",
+"name": "yomi_lobby_3",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "Yomi Lobby 3",
+"version": "4.1.08",
+"pngs": [
+"Yomi_Lobby_3.png"
+],
+"missing": [],
+"sig": "1221de4601",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "1221de4601-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Yomi_Lobby_3.png"
+]
+},
+{
+"cat": "outgame/journey/alice_battle_eastereggs",
+"name": "alice_battle_eastereggs",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Alice Battle EasterEggs",
+"version": "4.1.08",
+"pngs": [
+"Alice_Battle_EasterEggs.png"
+],
+"missing": [],
+"sig": "a3598eba84",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a3598eba84-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Alice_Battle_EasterEggs.png"
+]
+},
+{
+"cat": "outgame/journey/alice_lobby_1",
+"name": "alice_lobby_1",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Alice Lobby 1",
+"version": "4.1.08",
+"pngs": [
+"Alice_Lobby_1.png"
+],
+"missing": [],
+"sig": "db25651c37",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "db25651c37-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Alice_Lobby_1.png"
+]
+},
+{
+"cat": "outgame/journey/alice_lobby_2",
+"name": "alice_lobby_2",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Alice Lobby 2",
+"version": "4.1.08",
+"pngs": [
+"Alice_Lobby_2.png"
+],
+"missing": [],
+"sig": "9984fd8adc",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "9984fd8adc-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Alice_Lobby_2.png"
+]
+},
+{
+"cat": "outgame/journey/barong_lobby",
+"name": "barong_lobby",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Barong Lobby",
+"version": "4.1.08",
+"pngs": [
+"Barong_Lobby.png"
+],
+"missing": [],
+"sig": "307b66c702",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "307b66c702-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Barong_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/blanchet_background",
+"name": "blanchet_background",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Blanchet Background",
+"version": "4.1.08",
+"pngs": [
+"Blanchet_Background.png",
+"Blanchet_Background_2.png"
+],
+"missing": [],
+"sig": "a3509961ea",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a3509961ea-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Blanchet_Background.png",
+"Blanchet_Background_2.png"
+]
+},
+{
+"cat": "outgame/journey/epica_lobby_gl",
+"name": "epica_lobby_gl",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Epica Lobby GL",
+"version": "4.1.08",
+"pngs": [
+"Epica_Lobby_GL.png"
+],
+"missing": [],
+"sig": "a8be6f8284",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a8be6f8284-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Epica_Lobby_GL.png"
+]
+},
+{
+"cat": "outgame/journey/firstanniversary_lobby",
+"name": "firstanniversary_lobby",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "FirstAnniversary Lobby",
+"version": "4.1.08",
+"pngs": [
+"FirstAnniversary_Lobby.png"
+],
+"missing": [],
+"sig": "8355ab1f8e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "8355ab1f8e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"FirstAnniversary_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/globaled_easter",
+"name": "globaled_easter",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "GlobalED Easter",
+"version": "4.1.08",
+"pngs": [
+"GlobalED_Easter.png"
+],
+"missing": [],
+"sig": "caa131180e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "caa131180e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"GlobalED_Easter.png"
+]
+},
+{
+"cat": "outgame/journey/haley_lobby_global",
+"name": "haley_lobby_global",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Haley Lobby Global",
+"version": "4.1.08",
+"pngs": [
+"Haley_Lobby_Global.png"
+],
+"missing": [],
+"sig": "f364a9827f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f364a9827f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Haley_Lobby_Global.png"
+]
+},
+{
+"cat": "outgame/journey/haley_toonevent_ep01",
+"name": "haley_toonevent_ep01",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Haley ToonEvent EP01",
+"version": "4.1.08",
+"pngs": [
+"Haley_ToonEvent_EP01.png"
+],
+"missing": [],
+"sig": "6c33afddd3",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "6c33afddd3-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Haley_ToonEvent_EP01.png"
+]
+},
+{
+"cat": "outgame/journey/haley_toonevent_ep02",
+"name": "haley_toonevent_ep02",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Haley ToonEvent EP02",
+"version": "4.1.08",
+"pngs": [
+"Haley_ToonEvent_EP02.png"
+],
+"missing": [],
+"sig": "c3fa616285",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "c3fa616285-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Haley_ToonEvent_EP02.png"
+]
+},
+{
+"cat": "outgame/journey/haley_toonevent_ep03",
+"name": "haley_toonevent_ep03",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Haley ToonEvent EP03",
+"version": "4.1.08",
+"pngs": [
+"Haley_ToonEvent_EP03.png"
+],
+"missing": [],
+"sig": "7608bf6ac0",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "7608bf6ac0-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Haley_ToonEvent_EP03.png"
+]
+},
+{
+"cat": "outgame/journey/haley_toonevent_ep04",
+"name": "haley_toonevent_ep04",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Haley ToonEvent EP04",
+"version": "4.1.08",
+"pngs": [
+"Haley_ToonEvent_EP04.png"
+],
+"missing": [],
+"sig": "43f25da4f1",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "43f25da4f1-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Haley_ToonEvent_EP04.png"
+]
+},
+{
+"cat": "outgame/journey/haley_toonevent_ep05",
+"name": "haley_toonevent_ep05",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Haley ToonEvent EP05",
+"version": "4.1.08",
+"pngs": [
+"Haley_ToonEvent_EP05.png"
+],
+"missing": [],
+"sig": "44d365f799",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "44d365f799-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Haley_ToonEvent_EP05.png"
+]
+},
+{
+"cat": "outgame/journey/joanne_battle",
+"name": "joanne_battle",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Joanne Battle",
+"version": "4.1.08",
+"pngs": [
+"Joanne_Battle.png"
+],
+"missing": [],
+"sig": "833fbfd497",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "833fbfd497-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Joanne_Battle.png"
+]
+},
+{
+"cat": "outgame/journey/joanne_battle1",
+"name": "joanne_battle1",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Joanne Battle1",
+"version": "4.1.08",
+"pngs": [
+"Joanne_Battle1.png"
+],
+"missing": [],
+"sig": "ca29d51660",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "ca29d51660-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Joanne_Battle1.png"
+]
+},
+{
+"cat": "outgame/journey/joanne_battle2",
+"name": "joanne_battle2",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Joanne Battle2",
+"version": "4.1.08",
+"pngs": [
+"Joanne_Battle2.png"
+],
+"missing": [],
+"sig": "f5e1c21aa1",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f5e1c21aa1-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Joanne_Battle2.png"
+]
+},
+{
+"cat": "outgame/journey/joanne_lobby",
+"name": "joanne_lobby",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Joanne Lobby",
+"version": "4.1.08",
+"pngs": [
+"Joanne_Lobby.png"
+],
+"missing": [],
+"sig": "23691b86af",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "23691b86af-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Joanne_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/kyarot_lobby_character",
+"name": "kyarot_lobby_character",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Kyarot Lobby Character",
+"version": "4.1.08",
+"pngs": [
+"Kyarot_Lobby_Character.png"
+],
+"missing": [],
+"sig": "9a705f3cd4",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "9a705f3cd4-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kyarot_Lobby_Character.png"
+]
+},
+{
+"cat": "outgame/journey/kyarot_lobby_crop",
+"name": "kyarot_lobby_crop",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Kyarot Lobby Crop",
+"version": "4.1.08",
+"pngs": [
+"Kyarot_Lobby_Crop.png",
+"Kyarot_Lobby_Crop_2.png"
+],
+"missing": [],
+"sig": "e503672778",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e503672778-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Kyarot_Lobby_Crop.png",
+"Kyarot_Lobby_Crop_2.png"
+]
+},
+{
+"cat": "outgame/journey/lobby_ed",
+"name": "lobby_ed",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Lobby Ed",
+"version": "4.1.08",
+"pngs": [
+"Lobby_Ed.png",
+"Lobby_Ed_2.png"
+],
+"missing": [],
+"sig": "d00bdb6a9d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d00bdb6a9d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby_Ed.png",
+"Lobby_Ed_2.png"
+]
+},
+{
+"cat": "outgame/journey/lobby_edinthedreamland",
+"name": "lobby_edinthedreamland",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Lobby EdIntheDreamland",
+"version": "4.1.08",
+"pngs": [
+"Lobby_EdIntheDreamland.png"
+],
+"missing": [],
+"sig": "52b1cec9cd",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "52b1cec9cd-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby_EdIntheDreamland.png"
+]
+},
+{
+"cat": "outgame/journey/lobby_worldafterprayer",
+"name": "lobby_worldafterprayer",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Lobby WorldAfterPrayer",
+"version": "4.1.08",
+"pngs": [
+"Lobby_WorldAfterPrayer.png"
+],
+"missing": [],
+"sig": "3e81acec97",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3e81acec97-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby_WorldAfterPrayer.png"
+]
+},
+{
+"cat": "outgame/journey/lobby2_naia",
+"name": "lobby2_naia",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Lobby2 Naia",
+"version": "4.1.08",
+"pngs": [
+"Lobby2_Naia.png"
+],
+"missing": [],
+"sig": "7b63f457d4",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "7b63f457d4-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby2_Naia.png"
+]
+},
+{
+"cat": "outgame/journey/pira_battle",
+"name": "pira_battle",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Pira Battle",
+"version": "4.1.08",
+"pngs": [
+"Pira_Battle.png"
+],
+"missing": [],
+"sig": "11d5297e1e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "11d5297e1e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Pira_Battle.png"
+]
+},
+{
+"cat": "outgame/journey/piraevent_clean",
+"name": "piraevent_clean",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "PiraEvent Clean",
+"version": "4.1.08",
+"pngs": [
+"PiraEvent_Clean.png"
+],
+"missing": [],
+"sig": "d37f025da1",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d37f025da1-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"PiraEvent_Clean.png"
+]
+},
+{
+"cat": "outgame/journey/piraevent_intro",
+"name": "piraevent_intro",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "PiraEvent Intro",
+"version": "4.1.08",
+"pngs": [
+"PiraEvent_Intro.png"
+],
+"missing": [],
+"sig": "c088785c71",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "c088785c71-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"PiraEvent_Intro.png"
+]
+},
+{
+"cat": "outgame/journey/piraevent_lobby",
+"name": "piraevent_lobby",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "PiraEvent Lobby",
+"version": "4.1.08",
+"pngs": [
+"PiraEvent_Lobby.png"
+],
+"missing": [],
+"sig": "15e1ed2829",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "15e1ed2829-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"PiraEvent_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/renewawelcome",
+"name": "renewawelcome",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "RenewaWelcome",
+"version": "4.1.08",
+"pngs": [
+"RenewaWelcome.png"
+],
+"missing": [],
+"sig": "3d6eceee79",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3d6eceee79-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"RenewaWelcome.png"
+]
+},
+{
+"cat": "outgame/journey/risty_lobby_2",
+"name": "risty_lobby_2",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Risty Lobby 2",
+"version": "4.1.08",
+"pngs": [
+"Risty_Lobby_2.png",
+"Risty_Lobby_2_2.png",
+"Risty_Lobby_2_3.png",
+"Risty_Lobby_2_4.png"
+],
+"missing": [],
+"sig": "47feaa8a7d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "47feaa8a7d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Risty_Lobby_2.png",
+"Risty_Lobby_2_2.png",
+"Risty_Lobby_2_3.png",
+"Risty_Lobby_2_4.png"
+]
+},
+{
+"cat": "outgame/journey/rollett_magicbackground",
+"name": "rollett_magicbackground",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Rollett MagicBackground",
+"version": "4.1.08",
+"pngs": [
+"Rollett_MagicBackground.png"
+],
+"missing": [],
+"sig": "65e0bd4cf6",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "65e0bd4cf6-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Rollett_MagicBackground.png"
+]
+},
+{
+"cat": "outgame/journey/rollett_magicdesk",
+"name": "rollett_magicdesk",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Rollett MagicDesk",
+"version": "4.1.08",
+"pngs": [
+"Rollett_MagicDesk.png"
+],
+"missing": [],
+"sig": "d416a433bd",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d416a433bd-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Rollett_MagicDesk.png"
+]
+},
+{
+"cat": "outgame/journey/rollett_magicdesk_back",
+"name": "rollett_magicdesk_back",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Rollett MagicDesk Back",
+"version": "4.1.08",
+"pngs": [
+"Rollett_MagicDesk_Back.png"
+],
+"missing": [],
+"sig": "4a042cfcfa",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4a042cfcfa-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Rollett_MagicDesk_Back.png"
+]
+},
+{
+"cat": "outgame/journey/rollett_magicdesk_front",
+"name": "rollett_magicdesk_front",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Rollett MagicDesk Front",
+"version": "4.1.08",
+"pngs": [
+"Rollett_MagicDesk_Front.png"
+],
+"missing": [],
+"sig": "587c5d67c1",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "587c5d67c1-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Rollett_MagicDesk_Front.png"
+]
+},
+{
+"cat": "outgame/journey/rollett_magictransition",
+"name": "rollett_magictransition",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Rollett MagicTransition",
+"version": "4.1.08",
+"pngs": [
+"Rollett_MagicTransition.png"
+],
+"missing": [],
+"sig": "46d6e2e00f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "46d6e2e00f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Rollett_MagicTransition.png"
+]
+},
+{
+"cat": "outgame/journey/selline_global_lobby",
+"name": "selline_global_lobby",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Selline Global Lobby",
+"version": "4.1.08",
+"pngs": [
+"Selline_Global_Lobby.png"
+],
+"missing": [],
+"sig": "2ea3d0d6e7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "2ea3d0d6e7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Selline_Global_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/sherum_battle",
+"name": "sherum_battle",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Sherum Battle",
+"version": "4.1.08",
+"pngs": [
+"Sherum_Battle.png"
+],
+"missing": [],
+"sig": "d0b821b8f6",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d0b821b8f6-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Sherum_Battle.png"
+]
+},
+{
+"cat": "outgame/journey/sherum_lobby",
+"name": "sherum_lobby",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Sherum Lobby",
+"version": "4.1.08",
+"pngs": [
+"Sherum_Lobby.png"
+],
+"missing": [],
+"sig": "54f63f61ea",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "54f63f61ea-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Sherum_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/shoupan_lobby_2",
+"name": "shoupan_lobby_2",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Shoupan Lobby 2",
+"version": "4.1.08",
+"pngs": [
+"Shoupan_Lobby_2.png"
+],
+"missing": [],
+"sig": "abb72977e2",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "abb72977e2-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Shoupan_Lobby_2.png"
+]
+},
+{
+"cat": "outgame/journey/vivi_lobby_1",
+"name": "vivi_lobby_1",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "Vivi Lobby 1",
+"version": "4.1.08",
+"pngs": [
+"Vivi_Lobby_1.png"
+],
+"missing": [],
+"sig": "25f035e183",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "25f035e183-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Vivi_Lobby_1.png"
+]
+},
+{
+"cat": "outgame/journey/votingstate",
+"name": "votingstate",
+"group": "other",
+"sub": "이벤트 로비 / 글로벌",
+"label": "VotingState",
+"version": "4.1.08",
+"pngs": [
+"VotingState.png"
+],
+"missing": [],
+"sig": "86b64c1683",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "86b64c1683-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"VotingState.png"
+]
+},
+{
+"cat": "breadcrumb",
+"name": "breadcrumb_ruins_background_sashimicove",
+"group": "other",
+"sub": "브레드크럼 이벤트",
+"label": "빵부스러기 이벤트 로비 ruins 배경 sashimicove",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Ruins_Background_SashimiCove.png"
+],
+"missing": [],
+"sig": "6043734644",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "6043734644-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Ruins_Background_SashimiCove.png"
+]
+},
+{
+"cat": "breadcrumb",
+"name": "breadcrumb_ruins_background_shiveringisles",
+"group": "other",
+"sub": "브레드크럼 이벤트",
+"label": "빵부스러기 이벤트 로비 ruins 배경 shiveringisles",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Ruins_Background_ShiveringIsles.png"
+],
+"missing": [],
+"sig": "a734f6b2c4",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a734f6b2c4-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Ruins_Background_ShiveringIsles.png"
+]
+},
+{
+"cat": "breadcrumb",
+"name": "breadcrumb_ruins_machine_sashimicove",
+"group": "other",
+"sub": "브레드크럼 이벤트",
+"label": "빵부스러기 이벤트 로비 ruins machine sashimicove",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Ruins_Machine_SashimiCove.png"
+],
+"missing": [],
+"sig": "428a1d5a8e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "428a1d5a8e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Ruins_Machine_SashimiCove.png"
+]
+},
+{
+"cat": "breadcrumb",
+"name": "breadcrumb_ruins_machine_shiveringisles",
+"group": "other",
+"sub": "브레드크럼 이벤트",
+"label": "빵부스러기 이벤트 로비 ruins machine shiveringisles",
+"version": "4.1.24",
+"pngs": [
+"BreadCrumb_Ruins_Machine_ShiveringIsles.png"
+],
+"missing": [],
+"sig": "487e8dd9d6",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "487e8dd9d6-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Ruins_Machine_ShiveringIsles.png"
+]
+},
+{
+"cat": "breadcrumb",
+"name": "breadcrumb_ruins_neti_sashimicove",
+"group": "other",
+"sub": "브레드크럼 이벤트",
+"label": "빵부스러기 이벤트 로비 ruins neti sashimicove",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumb_Ruins_Neti_SashimiCove.png"
+],
+"missing": [],
+"sig": "43462280c3",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "43462280c3-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Ruins_Neti_SashimiCove.png"
+]
+},
+{
+"cat": "breadcrumb",
+"name": "breadcrumb_ruins_neti_shiveringisles",
+"group": "other",
+"sub": "브레드크럼 이벤트",
+"label": "빵부스러기 이벤트 로비 ruins neti shiveringisles",
+"version": "4.1.24",
+"pngs": [
+"BreadCrumb_Ruins_Neti_ShiveringIsles.png"
+],
+"missing": [],
+"sig": "43ac80b3a7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "43ac80b3a7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumb_Ruins_Neti_ShiveringIsles.png"
+]
+},
+{
+"cat": "outgame/journey/asana_lobby",
+"name": "asana_lobby",
+"group": "other",
+"sub": "이벤트 하이라이트",
+"label": "Asana Lobby",
+"version": "4.1.08",
+"pngs": [
+"Asana_Lobby.png"
+],
+"missing": [],
+"sig": "a4bc4af309",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a4bc4af309-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Asana_Lobby.png"
+]
+},
+{
+"cat": "outgame/journey/asana_lobby_table_fx",
+"name": "asana_lobby_table_fx",
+"group": "other",
+"sub": "이벤트 하이라이트",
+"label": "Asana Lobby Table Fx",
+"version": "4.1.08",
+"pngs": [
+"Asana_Lobby_Table_Fx.png"
+],
+"missing": [],
+"sig": "6edd0d2653",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "6edd0d2653-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Asana_Lobby_Table_Fx.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_murphy_bg",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "highlight_murphy_bg",
+"version": "4.1.08",
+"pngs": [
+"Highlight_Murphy_BG.png"
+],
+"missing": [],
+"sig": "ea7fd5bd6f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "ea7fd5bd6f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_Murphy_BG.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_murphy_f",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "highlight_murphy_f",
+"version": "4.1.08",
+"pngs": [
+"Highlight_Murphy_F.png"
+],
+"missing": [],
+"sig": "4111e3a8a1",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4111e3a8a1-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_Murphy_F.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_murphy_m",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "highlight_murphy_m",
+"version": "4.1.08",
+"pngs": [
+"Highlight_Murphy_M.png"
+],
+"missing": [],
+"sig": "3bc26f0746",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3bc26f0746-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_Murphy_M.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_renewaskin3",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "리뉴아 하이라이트",
+"version": "4.1.08",
+"pngs": [
+"Highlight_RenewaSkin3.png",
+"Highlight_RenewaSkin3_2.png"
+],
+"missing": [],
+"sig": "34a3e01a50",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "34a3e01a50-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_RenewaSkin3.png",
+"Highlight_RenewaSkin3_2.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_renewaskin3_background",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "리뉴아 하이라이트 배경",
+"version": "4.1.08",
+"pngs": [
+"Highlight_RenewaSkin3_Background.png"
+],
+"missing": [],
+"sig": "3718ca6026",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3718ca6026-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_RenewaSkin3_Background.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_renewaskin3_character",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "리뉴아 하이라이트 character",
+"version": "4.1.08",
+"pngs": [
+"Highlight_RenewaSkin3_Character.png"
+],
+"missing": [],
+"sig": "479ee9e68b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "479ee9e68b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_RenewaSkin3_Character.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_s4_chapter01-a_01",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "highlight_s4_chapter01-a_01",
+"version": "4.1.08",
+"pngs": [
+"Highlight_S4_Chapter01-A_01.png"
+],
+"missing": [],
+"sig": "f2cdea2879",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f2cdea2879-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_S4_Chapter01-A_01.png"
+]
+},
+{
+"cat": "outgame/theme_theater/highlight",
+"name": "highlight_s4_chapter01-a_02",
+"group": "other",
+"sub": "이벤트 로비",
+"label": "highlight_s4_chapter01-a_02",
+"version": "4.1.08",
+"pngs": [
+"Highlight_S4_Chapter01-A_02.png"
+],
+"missing": [],
+"sig": "40e5f5dacb",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "40e5f5dacb-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Highlight_S4_Chapter01-A_02.png"
+]
+},
+{
+"cat": "outgame/journey/hilight_dayapureshine_2",
+"name": "hilight_dayapureshine_2",
+"group": "other",
+"sub": "이벤트 하이라이트",
+"label": "Hilight DayaPureShine 2",
+"version": "4.1.08",
+"pngs": [
+"Hilight_DayaPureShine_2.png",
+"Hilight_DayaPureShine_2_2.png"
+],
+"missing": [],
+"sig": "4cde3d5a03",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4cde3d5a03-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Hilight_DayaPureShine_2.png",
+"Hilight_DayaPureShine_2_2.png"
+]
+},
+{
+"cat": "outgame/journey/lobby_haley",
+"name": "lobby_haley",
+"group": "other",
+"sub": "이벤트 하이라이트",
+"label": "Lobby Haley",
+"version": "4.1.08",
+"pngs": [
+"Lobby_Haley.png"
+],
+"missing": [],
+"sig": "9544867387",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "9544867387-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Lobby_Haley.png"
+]
+},
+{
+"cat": "outgame/journey/makasha_lobby",
+"name": "makasha_lobby",
+"group": "other",
+"sub": "이벤트 하이라이트",
+"label": "Makasha Lobby",
+"version": "4.1.08",
+"pngs": [
+"Makasha_Lobby.png"
+],
+"missing": [],
+"sig": "a16cbf718b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a16cbf718b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Makasha_Lobby.png"
+]
+},
+{
+"cat": "outgame/myhome/idol",
+"name": "myhomelobby_altar_murphy",
+"group": "other",
+"sub": "마이홈",
+"label": "myhomelobby_altar_murphy",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar_Murphy.png"
+],
+"missing": [],
+"sig": "4b77cc01d2",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "4b77cc01d2-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar_Murphy.png"
+]
+},
+{
+"cat": "outgame/journey/myhomelobby_altar_polan",
+"name": "myhomelobby_altar_polan",
+"group": "other",
+"sub": "제단",
+"label": "폴랑 제단",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar_Polan.png"
+],
+"missing": [],
+"sig": "54fecd9365",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "54fecd9365-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar_Polan.png"
+]
+},
+{
+"cat": "outgame/journey/myhomelobby_altar_guin",
+"name": "myhomelobby_altar_guin",
+"group": "other",
+"sub": "제단 / 글로벌",
+"label": "그윈 제단",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar_Guin.png"
+],
+"missing": [],
+"sig": "e27eba5d3d",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e27eba5d3d-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar_Guin.png"
+]
+},
+{
+"cat": "outgame/journey/myhomelobby_altar_haley",
+"name": "myhomelobby_altar_haley",
+"group": "other",
+"sub": "제단 / 글로벌",
+"label": "헤일리 제단",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar_Haley.png"
+],
+"missing": [],
+"sig": "520ade033c",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "520ade033c-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar_Haley.png"
+]
+},
+{
+"cat": "outgame/journey/myhomelobby_altar_joanne",
+"name": "myhomelobby_altar_joanne",
+"group": "other",
+"sub": "제단 / 글로벌",
+"label": "죠안 제단",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar_Joanne.png"
+],
+"missing": [],
+"sig": "d3f26dfbb7",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d3f26dfbb7-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar_Joanne.png"
+]
+},
+{
+"cat": "outgame/journey/myhomelobby_altar",
+"name": "myhomelobby_altar",
+"group": "other",
+"sub": "제단 / 글로벌",
+"label": "제단",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar.png"
+],
+"missing": [],
+"sig": "946ae718d5",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "946ae718d5-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar.png"
+]
+},
+{
+"cat": "outgame/journey/myhomelobby_altar_lion",
+"name": "myhomelobby_altar_lion",
+"group": "other",
+"sub": "제단 / 글로벌",
+"label": "리온 제단",
+"version": "4.1.08",
+"pngs": [
+"MyHomeLobby_Altar_Lion.png"
+],
+"missing": [],
+"sig": "064ab34e7e",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "064ab34e7e-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"MyHomeLobby_Altar_Lion.png"
+]
+},
+{
+"cat": "outgame/decobag/decobadgespine_skin1",
+"name": "decobadgespine_skin1",
+"group": "other",
+"sub": "decobag",
+"label": "decobadgespine_skin1",
+"version": "4.1.24",
+"pngs": [
+"DecoBadgeSpine_Skin1.png"
+],
+"missing": [],
+"sig": "d6667030f2",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d6667030f2-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"DecoBadgeSpine_Skin1.png"
+]
+},
+{
+"cat": "outgame/decobag/decobadgespine2",
+"name": "decobadgespine2",
+"group": "other",
+"sub": "decobag",
+"label": "decobadgespine2",
+"version": "4.1.08",
+"pngs": [
+"DecoBadgeSpine2.png"
+],
+"missing": [],
+"sig": "b6f6161606",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "b6f6161606-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"DecoBadgeSpine2.png"
+]
+},
+{
+"cat": "outgame/journey/minigame_tig_curseddoll01",
+"name": "minigame_tig_curseddoll01",
+"group": "other",
+"sub": "미니게임 / 글로벌",
+"label": "Minigame Tig CursedDoll01",
+"version": "4.1.08",
+"pngs": [
+"Minigame_Tig_CursedDoll01.png"
+],
+"missing": [],
+"sig": "e255eecf50",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e255eecf50-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Minigame_Tig_CursedDoll01.png"
+]
+},
+{
+"cat": "outgame/borderline/skinpassborderline_21",
+"name": "skinpassborderline_21",
+"group": "other",
+"sub": "패스 테두리",
+"label": "skinpassborderline_21",
+"version": "4.1.08",
+"pngs": [
+"SkinPassBorderline_21.png"
+],
+"missing": [],
+"sig": "f3a3327a02",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "f3a3327a02-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SkinPassBorderline_21.png"
+]
+},
+{
+"cat": "outgame/borderline/skinpassborderline_22",
+"name": "skinpassborderline_22",
+"group": "other",
+"sub": "패스 테두리",
+"label": "skinpassborderline_22",
+"version": "4.1.08",
+"pngs": [
+"SkinPassBorderline_22.png"
+],
+"missing": [],
+"sig": "0b2e5dc0ae",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "0b2e5dc0ae-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SkinPassBorderline_22.png"
+]
+},
+{
+"cat": "outgame/journey/skinpassborderline_06",
+"name": "skinpassborderline_06",
+"group": "other",
+"sub": "패스 테두리 / 글로벌",
+"label": "패스 테두리 06",
+"version": "4.1.08",
+"pngs": [
+"SkinPassBorderline_06.png"
+],
+"missing": [],
+"sig": "04dbee3043",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "04dbee3043-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SkinPassBorderline_06.png"
+]
+},
+{
+"cat": "outgame/journey/skinpassborderline_09",
+"name": "skinpassborderline_09",
+"group": "other",
+"sub": "패스 테두리 / 글로벌",
+"label": "패스 테두리 09",
+"version": "4.1.08",
+"pngs": [
+"SkinPassBorderline_09.png"
+],
+"missing": [],
+"sig": "61162ca69f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "61162ca69f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SkinPassBorderline_09.png"
+]
+},
+{
+"cat": "outgame/journey/skinpassborderline_11",
+"name": "skinpassborderline_11",
+"group": "other",
+"sub": "패스 테두리 / 글로벌",
+"label": "패스 테두리 11",
+"version": "4.1.08",
+"pngs": [
+"SkinPassBorderline_11.png"
+],
+"missing": [],
+"sig": "24dd86fc7b",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "24dd86fc7b-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SkinPassBorderline_11.png"
+]
+},
+{
+"cat": "outgame/journey/skinpassborderline_12",
+"name": "skinpassborderline_12",
+"group": "other",
+"sub": "패스 테두리 / 글로벌",
+"label": "패스 테두리 12",
+"version": "4.1.08",
+"pngs": [
+"SkinPassBorderline_12.png"
+],
+"missing": [],
+"sig": "53c340cba6",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "53c340cba6-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SkinPassBorderline_12.png"
+]
+},
+{
+"cat": "outgame/pet/pet_minispeakimaid",
+"name": "pet_minispeakimaid",
+"group": "pet",
+"sub": "",
+"label": "Pet MiniSpeakiMaid",
+"version": "4.1.08",
+"pngs": [
+"Pet_MiniSpeakiMaid.png"
+],
+"missing": [],
+"sig": "c889596178",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "c889596178-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Pet_MiniSpeakiMaid.png"
+]
+},
+{
+"cat": "ingame/monster/curseddoll_barong",
+"name": "curseddoll_barong",
+"group": "monster",
+"sub": "",
+"label": "누루링(광기)",
+"version": "4.1.08",
+"pngs": [
+"CursedDoll_Barong.png"
+],
+"missing": [],
+"sig": "6d3de173ce",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "6d3de173ce-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"CursedDoll_Barong.png"
+]
+},
+{
+"cat": "ingame/monster/orange",
+"name": "orange",
+"group": "monster",
+"sub": "",
+"label": "오렌지",
+"version": "4.1.08",
+"pngs": [
+"Orange.png"
+],
+"missing": [],
+"sig": "3ad8d9b49f",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "3ad8d9b49f-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Orange.png"
+]
+},
+{
+"cat": "ingame/monster/sandbagtree",
+"name": "sandbagtree",
+"group": "monster",
+"sub": "",
+"label": "샌드백 나무",
+"version": "4.1.08",
+"pngs": [
+"SandbagTree.png"
+],
+"missing": [],
+"sig": "e8046c3de4",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e8046c3de4-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SandbagTree.png"
+]
+},
+{
+"cat": "ingame/hero/dianayester_skin1",
+"name": "dianayester_skin1",
+"group": "battle",
+"sub": "",
+"label": "교단 군기반장 (디아나(왕년))",
+"char": "dianayester",
+"skinNo": 1,
+"skin": "교단 군기반장",
+"charLabel": "디아나(왕년)",
+"version": "4.1.08",
+"pngs": [
+"DianaYester_Skin1.png"
+],
+"missing": [],
+"sig": "e3b4bbdd06",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "e3b4bbdd06-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"DianaYester_Skin1.png"
+]
+},
+{
+"cat": "ingame/hero/dianayester_skin2",
+"name": "dianayester_skin2",
+"group": "battle",
+"sub": "",
+"label": "거친 해변의 서퍼 (디아나(왕년))",
+"char": "dianayester",
+"skinNo": 2,
+"skin": "거친 해변의 서퍼",
+"charLabel": "디아나(왕년)",
+"version": "4.1.08",
+"pngs": [
+"DianaYester_Skin2.png"
+],
+"missing": [],
+"sig": "71a8f428d0",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "71a8f428d0-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"DianaYester_Skin2.png"
+]
+},
+{
+"cat": "ingame/hero/elena_drone",
+"name": "elena_drone",
+"group": "battle",
+"sub": "",
+"label": "Elena_Drone",
+"char": "elena_drone",
+"skinNo": 0,
+"skin": "기본",
+"charLabel": "Elena_Drone",
+"version": "4.1.08",
+"pngs": [
+"Elena_Drone.png"
+],
+"missing": [],
+"sig": "9f856cf5a9",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "9f856cf5a9-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Elena_Drone.png"
+]
+},
+{
+"cat": "ingame/hero/neti2",
+"name": "neti2",
+"group": "battle",
+"sub": "",
+"label": "Neti2",
+"char": "neti2",
+"skinNo": 0,
+"skin": "기본",
+"charLabel": "Neti2",
+"version": "4.1.08",
+"pngs": [
+"Neti2.png"
+],
+"missing": [],
+"sig": "d7404751a9",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "d7404751a9-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"Neti2.png"
+]
+},
+{
+"cat": "ingame/hero/sistskin2",
+"name": "sistskin2",
+"group": "battle",
+"sub": "",
+"label": "배달의 용족 (시스트)",
+"char": "sist",
+"skinNo": 2,
+"skin": "배달의 용족",
+"charLabel": "시스트",
+"version": "4.1.08",
+"pngs": [
+"SistSkin2.png"
+],
+"missing": [],
+"sig": "a961043d86",
+"gz": true,
+"thumb": false,
+"added": 1797418323,
+"v": "a961043d86-6b226d53",
+"source": "journey.927927927.xyz",
+"wl": [
+"SistSkin2.png"
+]
 }
 ],
-"generated": 1797417111,
-"count": 43,
-"version": "1e05630f67a8"
+"generated": 1797418325,
+"count": 223,
+"version": "74e5a18e91ec"
 }

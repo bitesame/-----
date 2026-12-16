@@ -1,0 +1,8 @@
+BeniBeni_Lobby_Beni.png
+size:1024,512
+filter:Linear,Linear
+pma:true
+BI_Body
+bounds:290,2,286,433
+BS_Body
+bounds:2,2,286,433

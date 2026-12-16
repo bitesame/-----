@@ -1,0 +1,10 @@
+Rollett_MagicDesk_Front.png
+size:256,256
+filter:Linear,Linear
+pma:true
+Coin
+bounds:2,55,129,129
+Coin_Side
+bounds:132,2,182,28
+offsets:0,2,182,31
+rotate:90

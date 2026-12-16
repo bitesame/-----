@@ -1,0 +1,15 @@
+Nicole_Lobby_2.png
+size:4096,512
+filter:Linear,Linear
+pma:true
+00_Top_light_1
+bounds:1344,38,292,498
+rotate:90
+00_trophy4
+bounds:2728,45,472,285
+01_Chair
+bounds:2286,2,440,328
+03_Trash1
+bounds:2,134,1340,196
+04_Chair
+bounds:1844,2,440,328

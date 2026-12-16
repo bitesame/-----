@@ -1,0 +1,21 @@
+ShadyTwisted_PunchEvent_1.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	pma: true
+Alice_1
+	bounds: 747, 66, 507, 730
+	rotate: 90
+Alice_1_2
+	bounds: 2, 80, 493, 744
+	rotate: 90
+Ghost_dimension_afternoon
+	bounds: 2, 575, 1593, 1020
+
+ShadyTwisted_PunchEvent_1_2.png
+	size: 2048, 2048
+	filter: Linear, Linear
+	pma: true
+ShadyTwisted_1
+	bounds: 2, 808, 1065, 1209
+ShadyTwisted_2
+	bounds: 889, 373, 1128, 1271

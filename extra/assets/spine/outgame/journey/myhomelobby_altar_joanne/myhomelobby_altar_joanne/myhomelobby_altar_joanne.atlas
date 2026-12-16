@@ -1,0 +1,146 @@
+MyHomeLobby_Altar_Joanne.png
+	size: 1024, 1024
+	filter: Linear, Linear
+	pma: true
+Joanne_Beads
+	bounds: 2, 442, 255, 35
+	rotate: 90
+Joanne_Chain_1
+	bounds: 120, 486, 115, 103
+	offsets: 0, 0, 115, 140
+Joanne_Chain_10
+	bounds: 474, 702, 70, 51
+	offsets: 1, 1, 72, 53
+Joanne_Chain_11
+	bounds: 199, 416, 76, 22
+	offsets: 1, 1, 78, 24
+Joanne_Chain_12
+	bounds: 78, 568, 62, 32
+	offsets: 1, 1, 64, 34
+Joanne_Chain_13
+	bounds: 811, 473, 26, 64
+	offsets: 1, 1, 28, 66
+Joanne_Chain_14
+	bounds: 764, 482, 45, 55
+	offsets: 1, 1, 47, 57
+Joanne_Chain_15
+	bounds: 935, 631, 51, 65
+	offsets: 1, 1, 53, 67
+Joanne_Chain_16
+	bounds: 704, 634, 24, 62
+	offsets: 1, 1, 26, 64
+Joanne_Chain_17
+	bounds: 920, 794, 65, 31
+	offsets: 1, 1, 67, 33
+Joanne_Chain_18
+	bounds: 920, 827, 68, 62
+	offsets: 1, 1, 70, 64
+Joanne_Chain_19
+	bounds: 418, 463, 45, 54
+	offsets: 1, 1, 47, 56
+Joanne_Chain_2
+	bounds: 481, 414, 80, 24
+	offsets: 1, 1, 82, 26
+Joanne_Chain_20
+	bounds: 277, 419, 65, 19
+	offsets: 1, 1, 67, 21
+Joanne_Chain_21
+	bounds: 691, 971, 73, 51
+	offsets: 1, 1, 75, 53
+Joanne_Chain_22
+	bounds: 766, 539, 75, 37
+	offsets: 1, 1, 77, 39
+Joanne_Chain_23
+	bounds: 766, 995, 66, 27
+	offsets: 1, 1, 68, 29
+Joanne_Chain_24
+	bounds: 139, 408, 58, 30
+	offsets: 1, 1, 60, 32
+Joanne_Chain_25
+	bounds: 544, 559, 61, 30
+	offsets: 1, 1, 63, 32
+Joanne_Chain_26
+	bounds: 834, 1008, 17, 14
+	offsets: 1, 1, 19, 16
+Joanne_Chain_27
+	bounds: 1000, 997, 18, 25
+	offsets: 1, 1, 20, 27
+Joanne_Chain_28
+	bounds: 563, 414, 40, 54
+	offsets: 1, 1, 42, 56
+Joanne_Chain_29
+	bounds: 959, 545, 58, 50
+	offsets: 1, 1, 60, 52
+Joanne_Chain_3
+	bounds: 636, 517, 68, 36
+	offsets: 1, 1, 70, 38
+Joanne_Chain_30
+	bounds: 983, 410, 39, 54
+	offsets: 1, 1, 41, 56
+Joanne_Chain_31
+	bounds: 287, 646, 64, 50
+	offsets: 1, 1, 66, 52
+Joanne_Chain_32
+	bounds: 822, 425, 63, 34
+	offsets: 1, 1, 65, 36
+Joanne_Chain_33
+	bounds: 843, 491, 46, 54
+	offsets: 1, 1, 48, 56
+Joanne_Chain_4
+	bounds: 546, 692, 56, 61
+	offsets: 1, 1, 58, 63
+Joanne_Chain_5
+	bounds: 926, 407, 55, 31
+	offsets: 1, 1, 57, 33
+Joanne_Chain_6
+	bounds: 608, 555, 78, 41
+	offsets: 1, 1, 80, 43
+Joanne_Chain_7
+	bounds: 276, 444, 51, 28
+	offsets: 1, 1, 53, 30
+Joanne_Chain_8
+	bounds: 237, 516, 49, 55
+	offsets: 1, 1, 51, 57
+Joanne_Chain_9
+	bounds: 858, 792, 60, 49
+	offsets: 1, 1, 62, 51
+Joanne_Cloth
+	bounds: 2, 880, 687, 142
+Joanne_Cloth_B
+	bounds: 223, 698, 249, 55
+Joanne_GoldThread_1
+	bounds: 34, 420, 42, 257
+	rotate: 180
+Joanne_GoldThread_2
+	bounds: 699, 416, 32, 121
+	rotate: 90
+Joanne_GoldThread_3
+	bounds: 70, 383, 138, 99
+	rotate: 180
+Joanne_GoldThread_4
+	bounds: 189, 456, 138, 99
+	rotate: 180
+Joanne_GreenCloth_1
+	bounds: 329, 441, 435, 255
+Joanne_GreenCloth_2
+	bounds: 84, 440, 461, 119
+	rotate: 180
+Joanne_NavyCloth
+	bounds: 550, 422, 472, 124
+Joanne_WhiteCloth
+	bounds: 2, 755, 667, 123
+Joanne_Wing_B_L
+	bounds: 741, 531, 216, 165
+Joanne_Wing_B_R
+	bounds: 405, 519, 214, 160
+Joanne_Wing_L
+	bounds: 2, 572, 199, 326
+	rotate: 270
+Joanne_Wing_R
+	bounds: 660, 791, 231, 338
+	rotate: 270
+gold_1
+	bounds: 990, 597, 346, 32
+	rotate: 90
+gold_2
+	bounds: 616, 698, 371, 91

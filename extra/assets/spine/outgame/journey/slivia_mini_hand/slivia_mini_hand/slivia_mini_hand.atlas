@@ -1,0 +1,11 @@
+Slivia_Mini_Hand.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+Hand_1
+bounds:2,2,1172,1219
+offsets:1195,0,3202,2050
+rotate:180
+Hand_2
+bounds:2,789,1194,1251
+offsets:1173,0,3202,2050

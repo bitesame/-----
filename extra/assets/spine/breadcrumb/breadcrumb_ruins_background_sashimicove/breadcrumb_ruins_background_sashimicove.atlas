@@ -1,0 +1,16 @@
+BreadCrumb_Ruins_Background_SashimiCove.png
+size:3456,1248
+filter:Linear,Linear
+pma:true
+scale:0.6
+BackGround
+bounds:2,2,1921,1230
+Light_left_1
+bounds:2865,589,452,406
+Light_left_2
+bounds:1925,24,313,334
+Light_right_1
+bounds:1925,284,938,948
+offsets:0,0,938,999
+Light_right_2
+bounds:2865,4,584,584

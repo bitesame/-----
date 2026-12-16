@@ -117,7 +117,32 @@ def make_label(e, stem, group, skin_names, aside_names):
 
 
 # ------------------------------------------------------------------ 받아서 변환
+def from_disk(meta, now):
+    """이미 받아 둔 파일이 있으면 다시 받지 않고 목록 항목만 만듦."""
+    stem = meta["name"]
+    d = os.path.join(SITE, "assets", "spine", *meta["cat"].split("/"), stem)
+    a, g = os.path.join(d, stem + ".atlas"), os.path.join(d, stem + ".skel.gz")
+    if not (os.path.exists(a) and os.path.exists(g)):
+        return None
+    skel = gzip.decompress(open(g, "rb").read())
+    pages = [x.group(1) for x in U.PAGE_RE.finditer(open(a, encoding="utf-8").read())]
+    wl = [p for p in pages if os.path.exists(os.path.join(d, p[:-4] + ".ll.webp"))]
+    if not pages or any(p not in wl and not os.path.exists(os.path.join(d, p)) for p in pages):
+        return None
+    sig = hashlib.md5(skel).hexdigest()[:10]
+    out = dict(meta)
+    out.update({"version": skel[9:9 + skel[8] - 1].decode("ascii", "replace"), "pngs": pages, "missing": [], "sig": sig,
+                "gz": True, "thumb": False, "added": now, "v": "%s-%x" % (sig, now), "source": "journey.927927927.xyz"})
+    out.pop("unavailable", None); out.pop("reason", None)
+    if wl:
+        out["wl"] = wl
+    return out
+
+
 def import_one(e, meta, now):
+    local = from_disk(meta, now)
+    if local:
+        return local
     stem = meta["name"]
     fold = e["folderName"] + "/"
     skel = get(FILES + urllib.parse.quote(fold + e["skeletonFileName"]))

@@ -1,0 +1,16 @@
+CG_2026FoolDay.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+BG
+bounds:2,517,1022,550
+B_CrayonKnight
+bounds:2,2,735,513
+CrayonKnight
+bounds:1026,516,750,551
+blackbox
+bounds:739,284,372,230
+erpin
+bounds:739,85,205,197
+레이어 34 복사
+bounds:930,49,191,172

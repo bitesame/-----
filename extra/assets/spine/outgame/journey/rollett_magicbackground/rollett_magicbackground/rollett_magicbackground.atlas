@@ -1,0 +1,16 @@
+Rollett_MagicBackground.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+BG
+bounds:2,2,1602,1026
+Balloon_Shadow
+bounds:1606,185,264,84
+rotate:90
+Signboard_Shadow
+bounds:1655,187,210,99
+rotate:90
+Table_shadow
+bounds:1606,358,670,151
+offsets:7,0,677,151
+rotate:90

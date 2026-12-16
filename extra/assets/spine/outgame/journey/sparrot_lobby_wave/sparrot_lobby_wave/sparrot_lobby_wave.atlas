@@ -1,0 +1,16 @@
+Sparrot_Lobby_Wave.png
+size:1024,2048
+filter:Linear,Linear
+pma:true
+Dark_Rain
+bounds:2,1334,960,614
+NayMo
+bounds:251,86,50,50
+Wave_Boat_1
+bounds:251,2,1330,249
+offsets:295,335,1920,1229
+rotate:90
+Wave_Dark_Boat_2
+bounds:2,2,1330,249
+offsets:295,335,1920,1229
+rotate:90

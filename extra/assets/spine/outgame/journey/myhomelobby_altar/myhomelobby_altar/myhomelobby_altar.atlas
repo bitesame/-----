@@ -1,0 +1,86 @@
+MyHomeLobby_Altar.png
+	size: 1024, 1024
+	filter: Linear, Linear
+	pma: true
+Makasha_Bottom
+	bounds: 2, 850, 782, 106
+	offsets: 1, 1, 784, 108
+Makasha_Floor
+	bounds: 2, 538, 677, 89
+	offsets: 1, 1, 679, 91
+Makasha_Left_Stone_1
+	bounds: 402, 668, 51, 33
+	offsets: 14, 0, 65, 33
+Makasha_Left_Stone_2
+	bounds: 167, 464, 43, 31
+Makasha_Left_Stone_3
+	bounds: 681, 477, 112, 104
+	offsets: 1, 1, 114, 106
+Makasha_Right_Stone_1
+	bounds: 115, 631, 21, 21
+Makasha_Right_Stone_2
+	bounds: 399, 629, 56, 39
+Makasha_Right_Stone_3
+	bounds: 557, 474, 101, 62
+	offsets: 1, 1, 103, 64
+Makasha_Stone_1
+	bounds: 262, 629, 120, 138
+	rotate: 90
+Makasha_Stone_10
+	bounds: 534, 582, 359, 371
+	rotate: 180
+Makasha_Stone_10_2
+	bounds: 348, 453, 115, 83
+Makasha_Stone_10_3
+	bounds: 887, 832, 45, 55
+Makasha_Stone_11
+	bounds: 245, 475, 31, 29
+	offsets: 0, 0, 34, 36
+Makasha_Stone_12
+	bounds: 277, 481, 27, 23
+Makasha_Stone_13
+	bounds: 112, 463, 53, 41
+Makasha_Stone_14
+	bounds: 373, 712, 151, 136
+	offsets: 0, 0, 151, 137
+Makasha_Stone_14_2
+	bounds: 465, 453, 90, 83
+Makasha_Stone_15
+	bounds: 795, 455, 118, 88
+Makasha_Stone_16
+	bounds: 79, 632, 34, 29
+Makasha_Stone_17
+	bounds: 893, 889, 43, 52
+Makasha_Stone_18
+	bounds: 2, 646, 290, 111
+Makasha_Stone_18_2
+	bounds: 2, 468, 108, 36
+Makasha_Stone_2
+	bounds: 2, 642, 75, 43
+	offsets: 0, 6, 75, 49
+Makasha_Stone_3
+	bounds: 212, 475, 31, 29
+Makasha_Stone_4
+	bounds: 217, 628, 37, 33
+	offsets: 0, 0, 37, 38
+Makasha_Stone_5
+	bounds: 185, 629, 22, 22
+Makasha_Stone_6
+	bounds: 897, 486, 57, 55
+	rotate: 180
+Makasha_Stone_7
+	bounds: 816, 537, 119, 140
+	rotate: 270
+Makasha_Stone_7_2
+	bounds: 863, 658, 75, 55
+	rotate: 90
+Makasha_Stone_8
+	bounds: 898, 735, 53, 95
+Makasha_Stone_9
+	bounds: 920, 658, 31, 53
+gold_1
+	bounds: 2, 506, 344, 30
+	offsets: 1, 1, 346, 32
+gold_2
+	bounds: 2, 759, 369, 89
+	offsets: 1, 1, 371, 91

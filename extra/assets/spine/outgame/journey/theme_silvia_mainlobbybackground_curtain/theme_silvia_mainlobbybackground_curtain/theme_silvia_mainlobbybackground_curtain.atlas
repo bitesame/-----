@@ -1,0 +1,15 @@
+Theme_Silvia_MainLobbyBackground_Curtain.png
+size:2048,512
+filter:Linear,Linear
+pma:true
+BG_Curtain_L
+bounds:2,2,274,1236
+offsets:786,814,3202,2050
+rotate:270
+BG_Curtain_R
+bounds:2,184,297,1260
+offsets:0,790,3202,2050
+rotate:90
+BG_Curtain_Top
+bounds:1117,116,583,264
+offsets:339,1786,3202,2050
