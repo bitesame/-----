@@ -1,0 +1,17 @@
+SilphirAside.png
+size:512,512
+filter:Linear,Linear
+pma:true
+Ac_1
+bounds:2,90,319,273
+Ac_Body
+bounds:258,141,229,222
+rotate:180
+Ac_Jewel
+bounds:2,13,113,121
+rotate:180
+Ac_Wing_L
+bounds:237,47,207,96
+rotate:180
+Ac_Wing_R
+bounds:372,2,138,107

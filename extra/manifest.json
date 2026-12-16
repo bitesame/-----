@@ -534,9 +534,422 @@
 "wl": [
 "OricaSkin1.png"
 ]
+},
+{
+"cat": "outgame/aside/rohneaside",
+"name": "rohneaside",
+"group": "aside",
+"sub": "",
+"label": "그때의 돈가스 (로네)",
+"version": "4.1.08",
+"pngs": [
+"RohneAside.png"
+],
+"missing": [],
+"sig": "d146cef5ec",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "d146cef5ec-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"RohneAside.png"
+]
+},
+{
+"cat": "outgame/aside/silphiraside",
+"name": "silphiraside",
+"group": "aside",
+"sub": "",
+"label": "사파이어 훈장",
+"version": "4.1.08",
+"pngs": [
+"SilphirAside.png"
+],
+"missing": [],
+"sig": "9b8988cce9",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "9b8988cce9-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"SilphirAside.png"
+]
+},
+{
+"cat": "standing/niffel",
+"name": "niffel",
+"group": "npc",
+"sub": "",
+"label": "니펠(?)",
+"version": "4.1.08",
+"pngs": [
+"Niffel.png"
+],
+"missing": [],
+"sig": "03f725bb5c",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "03f725bb5c-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"Niffel.png"
+]
+},
+{
+"cat": "outgame/mainchapter/chapter_s4_1",
+"name": "chapter_s4_1",
+"group": "other",
+"sub": "메인 챕터",
+"label": "chapter_s4_1",
+"version": "4.1.08",
+"pngs": [
+"Chapter_S4_1.png"
+],
+"missing": [],
+"sig": "2a0749a4ca",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "2a0749a4ca-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"Chapter_S4_1.png"
+]
+},
+{
+"cat": "outgame/journey/useraniprofilespine21",
+"name": "useraniprofilespine21",
+"group": "other",
+"sub": "동적 프로필 / 글로벌",
+"label": "동적 프로필 21",
+"version": "4.1.08",
+"pngs": [
+"UserAniProfileSpine21.png"
+],
+"missing": [],
+"sig": "471143e91f",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "471143e91f-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"UserAniProfileSpine21.png"
+]
+},
+{
+"cat": "outgame/journey/useraniprofilespine27",
+"name": "useraniprofilespine27",
+"group": "other",
+"sub": "동적 프로필 / 글로벌",
+"label": "동적 프로필 27",
+"version": "4.1.08",
+"pngs": [
+"UserAniProfileSpine27.png"
+],
+"missing": [],
+"sig": "5ee8362768",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "5ee8362768-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"UserAniProfileSpine27.png"
+]
+},
+{
+"cat": "outgame/journey/useraniprofilespine29",
+"name": "useraniprofilespine29",
+"group": "other",
+"sub": "동적 프로필 / 글로벌",
+"label": "동적 프로필 29",
+"version": "4.1.08",
+"pngs": [
+"UserAniProfileSpine29.png"
+],
+"missing": [],
+"sig": "6be1c4bba8",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "6be1c4bba8-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"UserAniProfileSpine29.png"
+]
+},
+{
+"cat": "outgame/userprofile/useraniprofilespine35",
+"name": "useraniprofilespine35",
+"group": "other",
+"sub": "동적 프로필",
+"label": "동적 프로필 35",
+"version": "4.1.08",
+"pngs": [
+"UserAniProfileSpine35.png"
+],
+"missing": [],
+"sig": "bf3737bb2d",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "bf3737bb2d-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"UserAniProfileSpine35.png"
+]
+},
+{
+"cat": "outgame/journey/drones_areachallengehelper",
+"name": "drones_areachallengehelper",
+"group": "other",
+"sub": "소환물",
+"label": "DroneS AreaChallengeHelper",
+"version": "4.1.08",
+"pngs": [
+"DroneS_AreaChallengeHelper.png"
+],
+"missing": [],
+"sig": "4d114b8a01",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "4d114b8a01-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"DroneS_AreaChallengeHelper.png"
+]
+},
+{
+"cat": "outgame/journey/elena_udrone_sig",
+"name": "elena_udrone_sig",
+"group": "other",
+"sub": "소환물",
+"label": "Elena UDrone Sig",
+"version": "4.1.08",
+"pngs": [
+"Elena_UDrone_Sig.png"
+],
+"missing": [],
+"sig": "ada987b869",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "ada987b869-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"Elena_UDrone_Sig.png"
+]
+},
+{
+"cat": "outgame/journey/polan_canonskin4",
+"name": "polan_canonskin4",
+"group": "other",
+"sub": "소환물",
+"label": "Polan CanonSkin4",
+"version": "4.1.08",
+"pngs": [
+"Polan_CanonSkin4.png"
+],
+"missing": [],
+"sig": "ce6195e47c",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "ce6195e47c-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"Polan_CanonSkin4.png"
+]
+},
+{
+"cat": "outgame/nameplate/nameplateaffinitymaxspine",
+"name": "nameplateaffinitymaxspine",
+"group": "other",
+"sub": "명찰",
+"label": "nameplateaffinitymaxspine",
+"version": "4.1.24",
+"pngs": [
+"NamePlateAffinityMaxSpine.png",
+"NamePlate_Murphy.png"
+],
+"missing": [],
+"sig": "16c0635c3f",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "16c0635c3f-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"NamePlateAffinityMaxSpine.png",
+"NamePlate_Murphy.png"
+]
+},
+{
+"cat": "outgame/journey/nameplatespineglobal1",
+"name": "nameplatespineglobal1",
+"group": "other",
+"sub": "명찰 / 글로벌",
+"label": "명찰 글로벌 1",
+"version": "4.1.08",
+"pngs": [
+"NamePlateSpineGlobal1.png"
+],
+"missing": [],
+"sig": "283485fa70",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "283485fa70-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"NamePlateSpineGlobal1.png"
+]
+},
+{
+"cat": "outgame/journey/nameplatespineglobal10",
+"name": "nameplatespineglobal10",
+"group": "other",
+"sub": "명찰 / 글로벌",
+"label": "명찰 글로벌 10",
+"version": "4.1.08",
+"pngs": [
+"NamePlateSpineGlobal10.png"
+],
+"missing": [],
+"sig": "2096973fcf",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "2096973fcf-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"NamePlateSpineGlobal10.png"
+]
+},
+{
+"cat": "outgame/collections/dummyposterm48",
+"name": "dummyposterm48",
+"group": "furniture",
+"sub": "",
+"label": "DummyPosterM48",
+"version": "4.1.08",
+"pngs": [
+"DummyPosterM48.png"
+],
+"missing": [],
+"sig": "0f26c29127",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "0f26c29127-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"DummyPosterM48.png"
+]
+},
+{
+"cat": "outgame/collections/figurel107_spine",
+"name": "figurel107",
+"group": "furniture",
+"sub": "",
+"label": "Teatime Vivi Figure",
+"version": "4.1.24",
+"pngs": [
+"FigureL107.png"
+],
+"missing": [],
+"sig": "5d9bd52e9a",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "5d9bd52e9a-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"FigureL107.png"
+]
+},
+{
+"cat": "outgame/collections/figurel16",
+"name": "figurel16",
+"group": "furniture",
+"sub": "",
+"label": "신중한 리츠 피규어",
+"pngs": [],
+"missing": [],
+"unavailable": true,
+"reason": "받기 실패: json 형식 skel",
+"added": 1797417030
+},
+{
+"cat": "outgame/collections/figurel75",
+"name": "figurel75",
+"group": "furniture",
+"sub": "",
+"label": "재봉소의 재봉 지배자 피규어",
+"version": "4.1.08",
+"pngs": [
+"FigureL75.png"
+],
+"missing": [],
+"sig": "ab5a8a5cf4",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "ab5a8a5cf4-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"FigureL75.png"
+]
+},
+{
+"cat": "outgame/collections/figurel87",
+"name": "figurel87",
+"group": "furniture",
+"sub": "",
+"label": "수정구 속의 안식 피규어",
+"version": "4.1.08",
+"pngs": [
+"FigureL87.png"
+],
+"missing": [],
+"sig": "f254ef8ba7",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "f254ef8ba7-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"FigureL87.png"
+]
+},
+{
+"cat": "outgame/collections/figurexl62_spine",
+"name": "figurexl62",
+"group": "furniture",
+"sub": "",
+"label": "피규어 XL62",
+"version": "4.1.24",
+"pngs": [
+"FigureXL62.png"
+],
+"missing": [],
+"sig": "973e97d6f1",
+"gz": true,
+"thumb": false,
+"added": 1797417030,
+"v": "973e97d6f1-6b226846",
+"source": "journey.927927927.xyz",
+"wl": [
+"FigureXL62.png"
+]
 }
 ],
-"generated": 1797348446,
-"count": 23,
-"version": "a377dcb702d9"
+"generated": 1797417111,
+"count": 43,
+"version": "1e05630f67a8"
 }
