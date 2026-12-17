@@ -320,7 +320,7 @@ let zoom = 1, fit = 1, cx = 0, cy = 0, panx = 0, pany = 0;
 const F = {w:800, h:800};          // 카메라 프레임(= 내보내기 해상도)
 let PVW = 1000, PVH = 1000;        // 미리보기 캔버스 크기(작업 영역에 맞춰 자동 변경)
 const BOX = 0.9;                   // 작업 영역 중 프레임이 차지하는 최대 비율
-let exporting = false, ssN = 1;   // ssN: 내보내기 슈퍼샘플링 배율
+let exporting = false, ssN = 1, hiS = 1;   // hiS: 복사용 고해상도 배율   // ssN: 내보내기 슈퍼샘플링 배율
 const previewK = () => Math.min(PVW*BOX/F.w, PVH*BOX/F.h);   // 내보내기 1px당 미리보기 px (프레임 크기에 따라 자동)
 function applyCanvasSize(){
   const w = exporting ? F.w*ssN : PVW, h = exporting ? F.h*ssN : PVH;
@@ -491,7 +491,7 @@ function draw(){
   const c = R.camera;
   const u = fit / zoom;
   c.position.set(cx - panx*u, cy + pany*u, 0);
-  c.zoom = u / (exporting ? ssN : previewK());
+  c.zoom = u / (exporting ? ssN : previewK() * hiS);
   c.setViewport(cv.width, cv.height);
   c.update();
   const m = $('#pmaMode').value;
@@ -601,7 +601,15 @@ requestAnimationFrame(loop);
 
 /* ---------- 오른쪽 클릭: 화면의 캐릭터 부분만 잘라서 복사/저장 (투명 배경) ---------- */
 function cropCharacter(){
-  if (skel){ pose(); draw(); }   // 지금 화면을 다시 그린 직후에 읽음
+  // 화면 배율과 상관없이 원본 텍스처 해상도(1픽셀 = 1단위)에 가깝게 크게 다시 그려서 잘라냄
+  const maxPx = Math.min(gl.getParameter(gl.MAX_RENDERBUFFER_SIZE) || 4096, 8192);
+  const native = (fit / zoom) / previewK();
+  const S = Math.max(1, Math.min(native, maxPx / Math.max(PVW, PVH), Math.sqrt(4e7 / (PVW * PVH))));
+  hiS = S; cv.width = Math.round(PVW * S); cv.height = Math.round(PVH * S);
+  try { if (skel){ pose(); draw(); } return cropCanvas(); }
+  finally { hiS = 1; applyCanvasSize(); if (skel){ pose(); draw(); } }
+}
+function cropCanvas(){
   const w = cv.width, h = cv.height, c = document.createElement('canvas');
   c.width = w; c.height = h;
   const x = c.getContext('2d'); x.drawImage(cv, 0, 0);
