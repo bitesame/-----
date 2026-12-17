@@ -4859,9 +4859,59 @@
 "wl": [
 "SistSkin2.png"
 ]
+},
+{
+"group": "apostle",
+"sub": "",
+"cat": "standing/crepetasteful",
+"name": "crepetasteful",
+"label": "크레페(맛들림)",
+"version": "4.1.24",
+"pngs": [
+"CrepeTasteful.png"
+],
+"missing": [],
+"sig": "17879f5be9",
+"gz": true,
+"thumb": false,
+"added": 1797515274,
+"v": "17879f5be9-6b23e80a",
+"source": "사용자 제공 파일",
+"char": "crepetasteful",
+"charLabel": "크레페(맛들림)",
+"skinNo": 0,
+"skin": "기본",
+"wl": [
+"CrepeTasteful.png"
+]
+},
+{
+"group": "apostle",
+"sub": "",
+"cat": "standing/crepetastefulskin1",
+"name": "crepetastefulskin1",
+"label": "스킨 1 (크레페(맛들림))",
+"version": "4.1.24",
+"pngs": [
+"CrepeTastefulSkin1.png"
+],
+"missing": [],
+"sig": "6e7d2fd65c",
+"gz": true,
+"thumb": false,
+"added": 1797515278,
+"v": "6e7d2fd65c-6b23e80e",
+"source": "사용자 제공 파일",
+"char": "crepetasteful",
+"charLabel": "크레페(맛들림)",
+"skinNo": 1,
+"skin": "스킨 1",
+"wl": [
+"CrepeTastefulSkin1.png"
+]
 }
 ],
-"generated": 1797418325,
-"count": 223,
-"version": "74e5a18e91ec"
+"generated": 1797515278,
+"count": 225,
+"version": "90b148145eb3"
 }
