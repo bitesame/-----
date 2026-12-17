@@ -4909,9 +4909,147 @@
 "wl": [
 "CrepeTastefulSkin1.png"
 ]
+},
+{
+"cat": "ingame/hero/crepetasteful",
+"name": "crepetasteful",
+"group": "battle",
+"sub": "",
+"label": "크레페(맛들림)",
+"version": "4.1.08",
+"pngs": [
+"CrepeTasteful.png"
+],
+"missing": [],
+"sig": "0d730b45ce",
+"gz": true,
+"thumb": true,
+"added": 1797516836,
+"v": "0d730b45ce-6b23ee24",
+"source": "trickcalreviveviewer.site",
+"wl": [
+"CrepeTasteful.png"
+],
+"char": "crepetasteful",
+"skinNo": 0,
+"skin": "기본",
+"charLabel": "크레페(맛들림)"
+},
+{
+"cat": "ingame/hero/crepetastefulskin1",
+"name": "crepetastefulskin1",
+"group": "battle",
+"sub": "",
+"label": "스킨 1 (크레페(맛들림))",
+"version": "4.1.08",
+"pngs": [
+"CrepeTastefulSkin1.png"
+],
+"missing": [],
+"sig": "eacbc588fe",
+"gz": true,
+"thumb": true,
+"added": 1797516836,
+"v": "eacbc588fe-6b23ee24",
+"source": "trickcalreviveviewer.site",
+"wl": [
+"CrepeTastefulSkin1.png"
+],
+"char": "crepetasteful",
+"skinNo": 1,
+"skin": "스킨 1",
+"charLabel": "크레페(맛들림)"
+},
+{
+"cat": "outgame/aside/crepetastefulaside",
+"name": "crepetastefulaside",
+"group": "aside",
+"sub": "",
+"label": "어사이드 (크레페(맛들림))",
+"version": "4.1.24",
+"pngs": [
+"CrepeTastefulAside.png"
+],
+"missing": [],
+"sig": "ce823e57a7",
+"gz": true,
+"thumb": false,
+"added": 1797516836,
+"v": "ce823e57a7-6b23ee24",
+"source": "trickcalreviveviewer.site",
+"wl": [
+"CrepeTastefulAside.png"
+]
+},
+{
+"cat": "ingame/hero/cannaskin3",
+"name": "cannaskin3",
+"group": "battle",
+"sub": "",
+"label": "이웃집 밴드 리더 (칸나)",
+"version": "4.1.08",
+"pngs": [
+"CannaSkin3.png"
+],
+"missing": [],
+"sig": "346e905186",
+"gz": true,
+"thumb": true,
+"added": 1797516856,
+"v": "346e905186-6b23ee38",
+"source": "trickcalrevive-viewer",
+"wl": [
+"CannaSkin3.png"
+],
+"char": "canna",
+"skinNo": 3,
+"skin": "이웃집 밴드 리더",
+"charLabel": "칸나"
+},
+{
+"cat": "standing/matzaru",
+"name": "matzaru",
+"group": "npc",
+"sub": "",
+"label": "맛자루",
+"version": "4.1.08",
+"pngs": [
+"Matzaru.png"
+],
+"missing": [],
+"sig": "e2ba722124",
+"gz": true,
+"thumb": true,
+"added": 1797516856,
+"v": "e2ba722124-6b23ee38",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Matzaru.png"
+]
+},
+{
+"cat": "standing/storywasherobject",
+"name": "storywasherobject",
+"group": "npc",
+"sub": "",
+"label": "Story Washer Object",
+"version": "4.1.08",
+"pngs": [
+"StoryWasherObject.png"
+],
+"missing": [],
+"sig": "6d742559a7",
+"gz": true,
+"thumb": true,
+"added": 1797516856,
+"v": "6d742559a7-6b23ee38",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StoryWasherObject.png"
+]
 }
 ],
-"generated": 1797515278,
-"count": 225,
-"version": "90b148145eb3"
+"generated": 1797516856,
+"count": 231,
+"version": "559cc55f0dd1"
 }

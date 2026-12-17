@@ -15,7 +15,7 @@ import gzip, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, url
 from concurrent.futures import ThreadPoolExecutor
 
 SITE_BASE = os.environ.get("SITE_BASE", "https://trickcal-spine-studio.pages.dev/")
-VIEWER = os.environ.get("VIEWER", "https://trickcalrevive-viewer.pages.dev/")
+VIEWER = os.environ.get("VIEWER", "https://trickcalreviveviewer.site/")
 CDN = os.environ.get("VIEWER_CDN", "https://cdn.trickcalreviveviewer.site/")
 PROJECT = os.environ.get("CF_PROJECT", "trickcal-spine-studio")
 GH_PAGES = os.environ.get("GH_PAGES", "https://bitesame.github.io/-----/")
