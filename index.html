@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spine 스튜디오</title>
 <style>
-:root{--ink:#1c3a2b;--mute:#6b8577;--line:#cfe3d6;--mint:#e4f4ea;--leaf:#4fae70;--leaf-d:#388a56;--bg:#f2f9f4;--card:#fff;--chk:#e8f3ec;--chk2:#fff;--dropbg:rgba(242,249,244,.92);--hl:#fff4ea;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#dcebe2;--mute:#90a99b;--line:#2d4438;--mint:#1f3a2c;--leaf:#4fae70;--leaf-d:#7fd29b;--bg:#0e1712;--card:#15221b;--chk:#1c2b23;--chk2:#141f19;--dropbg:rgba(14,23,18,.92);--hl:#3a2a1c;color-scheme:dark}}
-:root[data-theme=dark]{--ink:#dcebe2;--mute:#90a99b;--line:#2d4438;--mint:#1f3a2c;--leaf:#4fae70;--leaf-d:#7fd29b;--bg:#0e1712;--card:#15221b;--chk:#1c2b23;--chk2:#141f19;--dropbg:rgba(14,23,18,.92);--hl:#3a2a1c;color-scheme:dark}
+:root{--ink:#1c3a2b;--mute:#6b8577;--line:#cfe3d6;--mint:#e4f4ea;--leaf:#4fae70;--leaf-d:#388a56;--bg:#f2f9f4;--card:#fff;--chk:#e8f3ec;--chk2:#fff;--dropbg:rgba(242,249,244,.92);--hl:#fff4ea;--on-leaf:#fff;--shade:rgba(28,58,43,.32);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#e8e8e8;--mute:#9a9a9a;--line:#383838;--mint:#2b2b2b;--leaf:#d6d6d6;--leaf-d:#ffffff;--bg:#111111;--card:#1b1b1b;--chk:#262626;--chk2:#1b1b1b;--dropbg:rgba(17,17,17,.92);--hl:#333333;--on-leaf:#111;--shade:rgba(0,0,0,.45);color-scheme:dark}}
+:root[data-theme=dark]{--ink:#e8e8e8;--mute:#9a9a9a;--line:#383838;--mint:#2b2b2b;--leaf:#d6d6d6;--leaf-d:#ffffff;--bg:#111111;--card:#1b1b1b;--chk:#262626;--chk2:#1b1b1b;--dropbg:rgba(17,17,17,.92);--hl:#333333;--on-leaf:#111;--shade:rgba(0,0,0,.45);color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;font:14px/1.5 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
 .app{display:grid;grid-template-columns:minmax(0,1fr) 10px var(--aw,340px);gap:0;padding:12px;height:100vh}
@@ -45,7 +45,7 @@ canvas.pick{cursor:crosshair}
 .lyr .lb{grid-column:1/-1;display:flex;gap:4px;justify-content:flex-end}
 .lyr .lb button{padding:2px 8px;min-width:34px}
 .edbox{display:grid;gap:8px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
-#frame{position:absolute;border:2px solid var(--leaf);box-shadow:0 0 0 200vmax rgba(28,58,43,.32);pointer-events:none}
+#frame{position:absolute;border:2px solid var(--leaf);box-shadow:0 0 0 200vmax var(--shade);pointer-events:none}
 #frame span{position:absolute;left:6px;top:6px;padding:0 8px;border-radius:8px;background:var(--card);opacity:.9;color:var(--ink);font-size:12px}
 #stage.exporting #frame{display:none}
 #stage.exporting canvas{opacity:.35}
@@ -62,7 +62,7 @@ button,select,input[type=number],input[type=search],input[type=text]{font:inheri
 button{cursor:pointer}
 button:hover{background:var(--mint)}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:1px}
-button.primary{background:var(--leaf);border-color:var(--leaf-d);color:#fff;font-weight:600}
+button.primary{background:var(--leaf);border-color:var(--leaf-d);color:var(--on-leaf);font-weight:600}
 button.primary:hover{background:var(--leaf-d)}
 button.round{width:40px;height:40px;border-radius:50%;padding:0}
 input[type=range]{accent-color:var(--leaf)}
@@ -82,6 +82,8 @@ aside{border:1px solid var(--line);border-radius:14px;background:var(--card);pad
 #asxBig{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;place-content:center;z-index:50;cursor:zoom-out}
 #asxBig.on{display:grid}#asxBig img{max-width:90vw;max-height:85vh;image-rendering:auto}
 #themeBtn,#togglePanel{white-space:nowrap}
+#ctxMenu{position:fixed;display:none;z-index:60;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px;box-shadow:0 6px 20px rgba(0,0,0,.25);flex-direction:column;gap:2px}
+#ctxMenu.on{display:flex}#ctxMenu button{border:0;text-align:left;padding:6px 12px;border-radius:7px;font-size:13px}
 #libList{display:grid;gap:4px;overflow:auto;flex:1 1 auto;min-height:120px}
 .li{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:var(--card);text-align:left}
 .li:hover{background:var(--mint)}.li.cur{background:var(--mint);border-color:var(--leaf)}
@@ -111,7 +113,7 @@ img.th-img{background:var(--bg)}
 .li .nothumb{width:40px;height:40px;border-radius:6px;background:var(--bg);flex:none;display:block}
 .li .add,.li .rm{flex:none;width:34px;height:34px;padding:0;border-radius:50%;font-weight:700}
 .li .rm{color:#c0392b;border-color:#f0c4bd}
-.li .on{background:var(--leaf);color:#fff;border-radius:8px;padding:0 6px;font-size:11px;margin-left:6px}
+.li .on{background:var(--leaf);color:var(--on-leaf);border-radius:8px;padding:0 6px;font-size:11px;margin-left:6px}
 #onScreen{border:1px solid var(--leaf);background:var(--mint);border-radius:12px;padding:8px;display:grid;gap:6px}
 #onScreen .row{justify-content:space-between}
 #onScreen button.mini{padding:2px 8px;font-size:12px}
@@ -596,6 +598,43 @@ function loop(t){
   $('#t0').textContent = fmt(at); $('#t1').textContent = fmt(d);
 }
 requestAnimationFrame(loop);
+
+/* ---------- 오른쪽 클릭: 화면의 캐릭터 부분만 잘라서 복사/저장 (투명 배경) ---------- */
+function cropCharacter(){
+  if (skel){ pose(); draw(); }   // 지금 화면을 다시 그린 직후에 읽음
+  const w = cv.width, h = cv.height, c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  const x = c.getContext('2d'); x.drawImage(cv, 0, 0);
+  const px = x.getImageData(0, 0, w, h).data;
+  let x0 = w, y0 = h, x1 = -1, y1 = -1;
+  for (let y = 0; y < h; y++){ const row = y * w * 4;
+    for (let i = 0; i < w; i++) if (px[row + i*4 + 3] > 8){ if (i < x0) x0 = i; if (i > x1) x1 = i; if (y < y0) y0 = y; y1 = y; } }
+  if (x1 < 0) return null;
+  const pad = 4; x0 = Math.max(0, x0 - pad); y0 = Math.max(0, y0 - pad); x1 = Math.min(w - 1, x1 + pad); y1 = Math.min(h - 1, y1 + pad);
+  const o = document.createElement('canvas'); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
+  o.getContext('2d').drawImage(c, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
+  return o;
+}
+addEventListener('DOMContentLoaded', function(){
+  const menu = $('#ctxMenu'), hide = () => menu.classList.remove('on');
+  $('#view').addEventListener('contextmenu', e => {
+    if (!skel) return;
+    e.preventDefault();
+    menu.style.left = Math.min(e.clientX, innerWidth - 200) + 'px'; menu.style.top = Math.min(e.clientY, innerHeight - 90) + 'px';
+    menu.classList.add('on');
+  });
+  addEventListener('pointerdown', e => { if (!menu.contains(e.target)) hide(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  menu.onclick = async e => {
+    const act = e.target.dataset.act; if (!act) return; hide();
+    const o = cropCharacter(); if (!o) return setStatus('화면에 캐릭터가 없습니다.');
+    const blob = await new Promise(r => o.toBlob(r, 'image/png'));
+    const name = (($('#title').textContent || 'character').trim().replace(/[\\/:*?"<>|]/g, '_')) + '.png';
+    if (act === 'save') return save(blob, name);
+    try { await navigator.clipboard.write([new ClipboardItem({'image/png': blob})]); setStatus(`캐릭터 이미지를 복사했습니다 (${o.width}×${o.height}, 투명 배경).`); }
+    catch (err) { save(blob, name); setStatus('이 브라우저는 이미지 복사를 막아서 PNG 파일로 저장했습니다.'); }
+  };
+});
 
 /* ---------- 파츠 썸네일 (화면에 보이는 줄만 그림) ---------- */
 const partThumbCache = new WeakMap();   // region -> 작은 캔버스
@@ -1967,6 +2006,7 @@ async function libAuto(){
 libLoad(); libAuto();
 </script>
 <div id="asxBig"><img alt=""></div>
+<div id="ctxMenu" role="menu"><button data-act="copy">캐릭터 이미지 복사</button><button data-act="save">캐릭터 이미지 저장 (PNG)</button></div>
 <script>
 // 밝게 / 어둡게 (처음에는 기기 설정을 따르고, 누르면 기억)
 (function(){
