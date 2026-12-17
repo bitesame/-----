@@ -1,0 +1,2327 @@
+{
+"icons": {
+"순수": "icons/pers_pure.webp",
+"냉정": "icons/pers_cool.webp",
+"광기": "icons/pers_mad.webp",
+"활발": "icons/pers_jolly.webp",
+"우울": "icons/pers_gloomy.webp",
+"공명": "icons/pers_resonance.webp",
+"요정": "icons/race_fairy.webp",
+"수인": "icons/race_furry.webp",
+"엘프": "icons/race_elf.webp",
+"정령": "icons/race_spirit.webp",
+"유령": "icons/race_ghost.webp",
+"용족": "icons/race_dragon.webp",
+"마녀": "icons/race_witch.webp",
+"미스틱": "icons/race_mystic.webp"
+},
+"pers": {
+"vivi": "순수",
+"erpinroyale": "순수",
+"ran": "순수",
+"sherum": "순수",
+"edrehab": "순수",
+"delia": "순수",
+"laika": "순수",
+"mayocool": "순수",
+"haley": "순수",
+"daya": "순수",
+"iris": "순수",
+"erpin": "순수",
+"kathy": "순수",
+"naia": "순수",
+"ayla": "순수",
+"opal": "순수",
+"mute": "순수",
+"sparrot": "순수",
+"kyarot": "순수",
+"rohne": "순수",
+"bigwood": "순수",
+"gabia": "순수",
+"mago": "순수",
+"speaki": "순수",
+"allet": "순수",
+"sari": "순수",
+"cuee": "순수",
+"ed": "냉정",
+"dianayester": "냉정",
+"aya": "냉정",
+"uimemory": "냉정",
+"ricota": "냉정",
+"velvet": "냉정",
+"barong": "냉정",
+"elena": "냉정",
+"jade": "냉정",
+"coffe": "냉정",
+"fricle": "냉정",
+"nicole": "냉정",
+"benibeni": "냉정",
+"sylla": "냉정",
+"eisia": "냉정",
+"inkle": "냉정",
+"guin": "냉정",
+"scizor": "냉정",
+"aragnia": "냉정",
+"kommyswim": "냉정",
+"meluna": "냉정",
+"amelia": "냉정",
+"picora": "냉정",
+"lethe": "냉정",
+"canta": "냉정",
+"espi": "냉정",
+"patula": "냉정",
+"lazy": "냉정",
+"silvia": "광기",
+"chloe": "광기",
+"renewaawaken": "광기",
+"tighero": "광기",
+"neti": "광기",
+"haleysane": "광기",
+"leets": "광기",
+"shady": "광기",
+"ronnie": "광기",
+"sist": "광기",
+"alice": "광기",
+"rollett": "광기",
+"rimchaos": "광기",
+"belita": "광기",
+"skea": "광기",
+"heidi": "광기",
+"ner": "광기",
+"dayapureshine": "광기",
+"diana": "광기",
+"arnet": "광기",
+"polan": "광기",
+"pira": "광기",
+"maestromk2": "광기",
+"ifrit": "광기",
+"mayo": "광기",
+"maison": "광기",
+"yumimi": "광기",
+"vela": "활발",
+"epica": "활발",
+"nerrage": "활발",
+"ui": "활발",
+"levigraduate": "활발",
+"rude": "활발",
+"miro": "활발",
+"selline": "활발",
+"tig": "활발",
+"rufo": "활발",
+"arco": "활발",
+"ashurmagi": "활발",
+"momo": "활발",
+"butter": "활발",
+"speakimaid": "활발",
+"canna": "활발",
+"dudu": "활발",
+"suro": "활발",
+"makasha": "활발",
+"shoupan": "활발",
+"shadytwisted": "활발",
+"beni": "활발",
+"marie": "활발",
+"jubee": "활발",
+"bana": "활발",
+"mynx": "활발",
+"taida": "활발",
+"carren": "활발",
+"yomi": "우울",
+"xxionx": "우울",
+"joanne": "우울",
+"lion": "우울",
+"snorky": "우울",
+"asana": "우울",
+"aurora": "우울",
+"kommy": "우울",
+"rim": "우울",
+"kidian": "우울",
+"rohnemayor": "우울",
+"blanchet": "우울",
+"shasha": "우울",
+"risty": "우울",
+"murphy": "우울",
+"ashur": "우울",
+"hilde": "우울",
+"kishya": "우울",
+"ameliar41": "우울",
+"orr": "우울",
+"posher": "우울",
+"levi": "우울",
+"silphir": "우울",
+"festa": "우울",
+"barie": "우울",
+"veroo": "우울",
+"chopi": "우울",
+"vividivine": "공명",
+"uros": "공명"
+},
+"aside": {
+"viviaside": {
+"owner": "비비",
+"name": "쇠사슬로 잠긴 상자",
+"icon": "aside/viviaside.webp",
+"imgs": [
+{
+"img": "aside3/viviaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/viviaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/viviaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ranaside": {
+"owner": "란",
+"name": "행복한 아기 늑대",
+"icon": "aside/ranaside.webp",
+"imgs": [
+{
+"img": "aside3/ranaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ranaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ranaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"sherumaside": {
+"owner": "셰럼",
+"name": "엘리아스 레코드",
+"icon": "aside/sherumaside.webp",
+"imgs": [
+{
+"img": "aside3/sherumaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/sherumaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/sherumaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"deliaaside": {
+"owner": "델리아",
+"name": "탐험대장 배지",
+"icon": "aside/deliaaside.webp",
+"imgs": [
+{
+"img": "aside3/deliaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/deliaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/deliaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"laikaaside": {
+"owner": "라이카",
+"name": "터보 엔진 배터리",
+"icon": "aside/laikaaside.webp",
+"imgs": [
+{
+"img": "aside3/laikaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/laikaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/laikaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"haleyaside": {
+"owner": "헤일리",
+"name": "우주 전함",
+"icon": "aside/haleyaside.webp",
+"imgs": [
+{
+"img": "aside3/haleyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/haleyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/haleyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"dayaaside": {
+"owner": "다야",
+"name": "다이아몬드 반지",
+"icon": "aside/dayaaside.webp",
+"imgs": [
+{
+"img": "aside3/dayaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/dayaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/dayaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"irisaside": {
+"owner": "아이리스",
+"name": "고대 엘프어 사전",
+"icon": "aside/irisaside.webp",
+"imgs": [
+{
+"img": "aside3/irisaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/irisaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/irisaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"erpinaside": {
+"owner": "에르핀",
+"name": "무한의 케이크",
+"icon": "aside/erpinaside.webp",
+"imgs": [
+{
+"img": "aside3/erpinaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/erpinaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/erpinaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"kathyaside": {
+"owner": "캐시",
+"name": "내면의 초자아",
+"icon": "aside/kathyaside.webp",
+"imgs": [
+{
+"img": "aside3/kathyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/kathyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/kathyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"naiaaside": {
+"owner": "나이아",
+"name": "잔소리의 용족 실피르",
+"icon": "aside/naiaaside.webp",
+"imgs": [
+{
+"img": "aside3/naiaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/naiaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/naiaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"aylaaside": {
+"owner": "아일라",
+"name": "꿀렁 해파리",
+"icon": "aside/aylaaside.webp",
+"imgs": [
+{
+"img": "aside3/aylaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/aylaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/aylaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"opalaside": {
+"owner": "오팔",
+"name": "이달의 용족",
+"icon": "aside/opalaside.webp",
+"imgs": [
+{
+"img": "aside3/opalaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/opalaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/opalaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"muteaside": {
+"owner": "뮤트",
+"name": "평화로운 한때",
+"icon": "aside/muteaside.webp",
+"imgs": [
+{
+"img": "aside3/muteaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/muteaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/muteaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"kyarotaside": {
+"owner": "캬롯",
+"name": "햇님이",
+"icon": "aside/kyarotaside.webp",
+"imgs": [
+{
+"img": "aside3/kyarotaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/kyarotaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/kyarotaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"bigwoodaside": {
+"owner": "빅우드",
+"name": "황금 사과",
+"icon": "aside/bigwoodaside.webp",
+"imgs": [
+{
+"img": "aside3/bigwoodaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/bigwoodaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/bigwoodaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"edaside": {
+"owner": "이드",
+"name": "이드 더 이터널 불릿",
+"icon": "aside/edaside.webp",
+"imgs": [
+{
+"img": "aside3/edaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/edaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/edaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ayaaside": {
+"owner": "아야",
+"name": "시련 속의 눈꽃",
+"icon": "aside/ayaaside.webp",
+"imgs": [
+{
+"img": "aside3/ayaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ayaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ayaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ricotaaside": {
+"owner": "리코타",
+"name": "불타는 파인애플 피자",
+"icon": "aside/ricotaaside.webp",
+"imgs": [
+{
+"img": "aside3/ricotaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ricotaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ricotaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"velvetaside": {
+"owner": "벨벳",
+"name": "마녀 여왕 벨벳",
+"icon": "aside/velvetaside.webp",
+"imgs": [
+{
+"img": "aside3/velvetaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/velvetaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/velvetaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"barongaside": {
+"owner": "바롱",
+"name": "사랑받는 유령 바롱",
+"icon": "aside/barongaside.webp",
+"imgs": [
+{
+"img": "aside3/barongaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/barongaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/barongaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"elenaaside": {
+"owner": "엘레나",
+"name": "느긋한 휴식 엘레나",
+"icon": "aside/elenaaside.webp",
+"imgs": [
+{
+"img": "aside3/elenaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/elenaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/elenaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"jadeaside": {
+"owner": "제이드",
+"name": "완벽",
+"icon": "aside/jadeaside.webp",
+"imgs": [
+{
+"img": "aside3/jadeaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/jadeaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/jadeaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"coffeaside": {
+"owner": "코페",
+"name": "완벽한 커피 한 잔",
+"icon": "aside/coffeaside.webp",
+"imgs": [
+{
+"img": "aside3/coffeaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/coffeaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/coffeaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"fricleaside": {
+"owner": "프리클",
+"name": "고위마녀 피코라",
+"icon": "aside/fricleaside.webp",
+"imgs": [
+{
+"img": "aside3/fricleaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/fricleaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/fricleaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"nicoleaside": {
+"owner": "니콜",
+"name": "니콜 시그니처 슬레이트",
+"icon": "aside/nicoleaside.webp",
+"imgs": [
+{
+"img": "aside3/nicoleaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/nicoleaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/nicoleaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"syllaaside": {
+"owner": "실라",
+"name": "추억 속의 정령들",
+"icon": "aside/syllaaside.webp",
+"imgs": [
+{
+"img": "aside3/syllaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/syllaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/syllaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"eisiaaside": {
+"owner": "아이시아",
+"name": "정복, 멜루나!",
+"icon": "aside/eisiaaside.webp",
+"imgs": [
+{
+"img": "aside3/eisiaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/eisiaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/eisiaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"inkleaside": {
+"owner": "잉클",
+"name": "미니 셰럼잉",
+"icon": "aside/inkleaside.webp",
+"imgs": [
+{
+"img": "aside3/inkleaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/inkleaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/inkleaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"guinaside": {
+"owner": "그윈",
+"name": "전설의 나침반",
+"icon": "aside/guinaside.webp",
+"imgs": [
+{
+"img": "aside3/guinaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/guinaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/guinaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"scizoraside": {
+"owner": "시저",
+"name": "빌런 코믹스 '더 시저'",
+"icon": "aside/scizoraside.webp",
+"imgs": [
+{
+"img": "aside3/scizoraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/scizoraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/scizoraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"melunaaside": {
+"owner": "멜루나",
+"name": "화성",
+"icon": "aside/melunaaside.webp",
+"imgs": [
+{
+"img": "aside3/melunaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/melunaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/melunaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ameliaaside": {
+"owner": "아멜리아",
+"name": "왕자 엘레나",
+"icon": "aside/ameliaaside.webp",
+"imgs": [
+{
+"img": "aside3/ameliaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ameliaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ameliaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"picoraaside": {
+"owner": "피코라",
+"name": "쇼핑이 제일 좋아",
+"icon": "aside/picoraaside.webp",
+"imgs": [
+{
+"img": "aside3/picoraaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/picoraaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/picoraaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"espiaside": {
+"owner": "에스피",
+"name": "꿈의 모래",
+"icon": "aside/espiaside.webp",
+"imgs": [
+{
+"img": "aside3/espiaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/espiaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/espiaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"silviaaside": {
+"owner": "실비아",
+"name": "어머니와 딸",
+"icon": "aside/silviaaside.webp",
+"imgs": [
+{
+"img": "aside3/silviaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/silviaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/silviaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"chloeaside": {
+"owner": "클로에",
+"name": "패션 커버 클로에",
+"icon": "aside/chloeaside.webp",
+"imgs": [
+{
+"img": "aside3/chloeaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/chloeaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/chloeaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"netiaside": {
+"owner": "네티",
+"name": "최신형 지형 스캐너",
+"icon": "aside/netiaside.webp",
+"imgs": [
+{
+"img": "aside3/netiaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/netiaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/netiaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"leetsaside": {
+"owner": "리츠",
+"name": "떠돌이 무사 리츠",
+"icon": "aside/leetsaside.webp",
+"imgs": [
+{
+"img": "aside3/leetsaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/leetsaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/leetsaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"shadyaside": {
+"owner": "셰이디",
+"name": "소악마 셰이디",
+"icon": "aside/shadyaside.webp",
+"imgs": [
+{
+"img": "aside3/shadyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/shadyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/shadyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ronnieaside": {
+"owner": "로니",
+"name": "황금손 배지",
+"icon": "aside/ronnieaside.webp",
+"imgs": [
+{
+"img": "aside3/ronnieaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ronnieaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ronnieaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"sistaside": {
+"owner": "시스트",
+"name": "명품백",
+"icon": "aside/sistaside.webp",
+"imgs": [
+{
+"img": "aside3/sistaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/sistaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/sistaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"aliceaside": {
+"owner": "앨리스",
+"name": "최고의 행운카드",
+"icon": "aside/aliceaside.webp",
+"imgs": [
+{
+"img": "aside3/aliceaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/aliceaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/aliceaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"belitaaside": {
+"owner": "벨리타",
+"name": "내 마음 속 동생",
+"icon": "aside/belitaaside.webp",
+"imgs": [
+{
+"img": "aside3/belitaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/belitaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/belitaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"skeaaside": {
+"owner": "스키아",
+"name": "길잡이 등불",
+"icon": "aside/skeaaside.webp",
+"imgs": [
+{
+"img": "aside3/skeaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/skeaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/skeaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"heidiaside": {
+"owner": "하이디",
+"name": "어디든 출입 가능 출입증",
+"icon": "aside/heidiaside.webp",
+"imgs": [
+{
+"img": "aside3/heidiaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/heidiaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/heidiaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"neraside": {
+"owner": "네르",
+"name": "성군 에르핀",
+"icon": "aside/neraside.webp",
+"imgs": [
+{
+"img": "aside3/neraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/neraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/neraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"dianaaside": {
+"owner": "디아나",
+"name": "꼬마 디아나",
+"icon": "aside/dianaaside.webp",
+"imgs": [
+{
+"img": "aside3/dianaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/dianaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/dianaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"arnetaside": {
+"owner": "아네트",
+"name": "아네트 특제 메달",
+"icon": "aside/arnetaside.webp",
+"imgs": [
+{
+"img": "aside3/arnetaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/arnetaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/arnetaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"crepetastefulaside": {
+"owner": "크레페(맛들림)",
+"name": "어사이드",
+"icon": "",
+"imgs": [
+{
+"img": "aside3/crepetastefulaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/crepetastefulaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/crepetastefulaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"polanaside": {
+"owner": "폴랑",
+"name": "내면의 소녀",
+"icon": "aside/polanaside.webp",
+"imgs": [
+{
+"img": "aside3/polanaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/polanaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/polanaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"piraaside": {
+"owner": "피라",
+"name": "블링블링 우정 목걸이",
+"icon": "aside/piraaside.webp",
+"imgs": [
+{
+"img": "aside3/piraaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/piraaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/piraaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"maestromk2aside": {
+"owner": "마에스트로 2호",
+"name": "최신형 그래픽 카드",
+"icon": "aside/maestromk2aside.webp",
+"imgs": [
+{
+"img": "aside3/maestromk2aside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/maestromk2aside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/maestromk2aside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"velaaside": {
+"owner": "벨라",
+"name": "다시금 타오르는 존재",
+"icon": "aside/velaaside.webp",
+"imgs": [
+{
+"img": "aside3/velaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/velaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/velaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"epicaaside": {
+"owner": "에피카",
+"name": "에피칸",
+"icon": "aside/epicaaside.webp",
+"imgs": [
+{
+"img": "aside3/epicaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/epicaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/epicaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"uiaside": {
+"owner": "우이",
+"name": "언해피 우이",
+"icon": "aside/uiaside.webp",
+"imgs": [
+{
+"img": "aside3/uiaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/uiaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/uiaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"rudeaside": {
+"owner": "루드",
+"name": "루비 아령",
+"icon": "aside/rudeaside.webp",
+"imgs": [
+{
+"img": "aside3/rudeaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/rudeaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/rudeaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"miroaside": {
+"owner": "미로",
+"name": "사이드 미로",
+"icon": "aside/miroaside.webp",
+"imgs": [
+{
+"img": "aside3/miroaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/miroaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/miroaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"tigaside": {
+"owner": "티그",
+"name": "공손한 디아나",
+"icon": "aside/tigaside.webp",
+"imgs": [
+{
+"img": "aside3/tigaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/tigaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/tigaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"rufoaside": {
+"owner": "루포",
+"name": "브레인 루포",
+"icon": "aside/rufoaside.webp",
+"imgs": [
+{
+"img": "aside3/rufoaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/rufoaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/rufoaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"arcoaside": {
+"owner": "아르코",
+"name": "무한 스피너",
+"icon": "aside/arcoaside.webp",
+"imgs": [
+{
+"img": "aside3/arcoaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/arcoaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/arcoaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"momoaside": {
+"owner": "모모",
+"name": "전설의 수리검",
+"icon": "aside/momoaside.webp",
+"imgs": [
+{
+"img": "aside3/momoaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/momoaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/momoaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"butteraside": {
+"owner": "버터",
+"name": "처음 사귄 친구",
+"icon": "aside/butteraside.webp",
+"imgs": [
+{
+"img": "aside3/butteraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/butteraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/butteraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"cannaaside": {
+"owner": "칸나",
+"name": "일광욕 칸나",
+"icon": "aside/cannaaside.webp",
+"imgs": [
+{
+"img": "aside3/cannaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/cannaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/cannaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"duduaside": {
+"owner": "두두",
+"name": "사망 곤룐",
+"icon": "aside/duduaside.webp",
+"imgs": [
+{
+"img": "aside3/duduaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/duduaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/duduaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"suroaside": {
+"owner": "슈로",
+"name": "독 없는 투구꽃",
+"icon": "aside/suroaside.webp",
+"imgs": [
+{
+"img": "aside3/suroaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/suroaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/suroaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"beniaside": {
+"owner": "베니",
+"name": "오랜 단짝 사료스탕스",
+"icon": "aside/beniaside.webp",
+"imgs": [
+{
+"img": "aside3/beniaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/beniaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/beniaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"yomiaside": {
+"owner": "요미",
+"name": "달바라기 꽃",
+"icon": "aside/yomiaside.webp",
+"imgs": [
+{
+"img": "aside3/yomiaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/yomiaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/yomiaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"xxionxaside": {
+"owner": "시온 더 다크불릿",
+"name": "재잘거리는 이드",
+"icon": "aside/xxionxaside.webp",
+"imgs": [
+{
+"img": "aside3/xxionxaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/xxionxaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/xxionxaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"joanneaside": {
+"owner": "죠안",
+"name": "주교의 경전",
+"icon": "aside/joanneaside.webp",
+"imgs": [
+{
+"img": "aside3/joanneaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/joanneaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/joanneaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"lionaside": {
+"owner": "리온",
+"name": "라이온 시그널",
+"icon": "aside/lionaside.webp",
+"imgs": [
+{
+"img": "aside3/lionaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/lionaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/lionaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"snorkyaside": {
+"owner": "스노키",
+"name": "빅보스 스노키",
+"icon": "aside/snorkyaside.webp",
+"imgs": [
+{
+"img": "aside3/snorkyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/snorkyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/snorkyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"asanaaside": {
+"owner": "아사나",
+"name": "한계를 뛰어넘는 육체",
+"icon": "aside/asanaaside.webp",
+"imgs": [
+{
+"img": "aside3/asanaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/asanaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/asanaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"auroraaside": {
+"owner": "오로라",
+"name": "천궁도",
+"icon": "aside/auroraaside.webp",
+"imgs": [
+{
+"img": "aside3/auroraaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/auroraaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/auroraaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"kommyaside": {
+"owner": "코미",
+"name": "버터와 즐거운 낮잠",
+"icon": "aside/kommyaside.webp",
+"imgs": [
+{
+"img": "aside3/kommyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/kommyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/kommyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"rimaside": {
+"owner": "림",
+"name": "파티 호스트 림",
+"icon": "aside/rimaside.webp",
+"imgs": [
+{
+"img": "aside3/rimaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/rimaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/rimaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"kidianaside": {
+"owner": "키디언",
+"name": "교주의 별자리",
+"icon": "aside/kidianaside.webp",
+"imgs": [
+{
+"img": "aside3/kidianaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/kidianaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/kidianaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"shashaaside": {
+"owner": "샤샤",
+"name": "물 면역 샤샤",
+"icon": "aside/shashaaside.webp",
+"imgs": [
+{
+"img": "aside3/shashaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/shashaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/shashaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ristyaside": {
+"owner": "리스티",
+"name": "오늘의 POTG",
+"icon": "aside/ristyaside.webp",
+"imgs": [
+{
+"img": "aside3/ristyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ristyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ristyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"murphyaside": {
+"owner": "머피",
+"name": "어디에서든 비상구",
+"icon": "aside/murphyaside.webp",
+"imgs": [
+{
+"img": "aside3/murphyaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/murphyaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/murphyaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ashuraside": {
+"owner": "에슈르",
+"name": "궁극의 그리모어",
+"icon": "aside/ashuraside.webp",
+"imgs": [
+{
+"img": "aside3/ashuraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ashuraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ashuraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"hildeaside": {
+"owner": "힐데",
+"name": "온천의 힐데",
+"icon": "aside/hildeaside.webp",
+"imgs": [
+{
+"img": "aside3/hildeaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/hildeaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/hildeaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"kishyaaside": {
+"owner": "키샤",
+"name": "하트 짱볼레이드",
+"icon": "aside/kishyaaside.webp",
+"imgs": [
+{
+"img": "aside3/kishyaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/kishyaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/kishyaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"orraside": {
+"owner": "오르",
+"name": "응원의 녹음기",
+"icon": "aside/orraside.webp",
+"imgs": [
+{
+"img": "aside3/orraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/orraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/orraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"posheraside": {
+"owner": "포셔",
+"name": "모두의 포션",
+"icon": "aside/posheraside.webp",
+"imgs": [
+{
+"img": "aside3/posheraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/posheraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/posheraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"festaaside": {
+"owner": "페스타",
+"name": "한정판 기타",
+"icon": "aside/festaaside.webp",
+"imgs": [
+{
+"img": "aside3/festaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/festaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/festaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"urosaside": {
+"owner": "우로스",
+"name": "슈로",
+"icon": "aside/urosaside.webp",
+"imgs": [
+{
+"img": "aside3/urosaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/urosaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/urosaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"erpinroyaleaside": {
+"owner": "에르핀(왕도)",
+"name": "축복의 왕관",
+"icon": "aside/erpinroyaleaside.webp",
+"imgs": [
+{
+"img": "aside3/erpinroyaleaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/erpinroyaleaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/erpinroyaleaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"edrehabaside": {
+"owner": "이드(재활)",
+"name": "엘생 네컷",
+"icon": "aside/edrehabaside.webp",
+"imgs": [
+{
+"img": "aside3/edrehabaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/edrehabaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/edrehabaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"mayocoolaside": {
+"owner": "마요(멋짐)",
+"name": "나만의 교주",
+"icon": "aside/mayocoolaside.webp",
+"imgs": [
+{
+"img": "aside3/mayocoolaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/mayocoolaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/mayocoolaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"sparrotaside": {
+"owner": "스패럿",
+"name": "대해적의 깃발",
+"icon": "aside/sparrotaside.webp",
+"imgs": [
+{
+"img": "aside3/sparrotaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/sparrotaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/sparrotaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"dianayesteraside": {
+"owner": "디아나(왕년)",
+"name": "나른한 삶",
+"icon": "aside/dianayesteraside.webp",
+"imgs": [
+{
+"img": "aside3/dianayesteraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/dianayesteraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/dianayesteraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"uimemoryaside": {
+"owner": "우이(기억)",
+"name": "행복한 에루",
+"icon": "aside/uimemoryaside.webp",
+"imgs": [
+{
+"img": "aside3/uimemoryaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/uimemoryaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/uimemoryaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"benibeniaside": {
+"owner": "베니(베니)",
+"name": "베니의 베니의 베니",
+"icon": "aside/benibeniaside.webp",
+"imgs": [
+{
+"img": "aside3/benibeniaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/benibeniaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/benibeniaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"aragniaaside": {
+"owner": "아라그니아",
+"name": "보석 산호",
+"icon": "aside/aragniaaside.webp",
+"imgs": [
+{
+"img": "aside3/aragniaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/aragniaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/aragniaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"kommyswimaside": {
+"owner": "코미(수영복)",
+"name": "마성의 주스",
+"icon": "aside/kommyswimaside.webp",
+"imgs": [
+{
+"img": "aside3/kommyswimaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/kommyswimaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/kommyswimaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"renewaawakenaside": {
+"owner": "리뉴아",
+"name": "고장난 둠스데이 클락",
+"icon": "aside/renewaawakenaside.webp",
+"imgs": [
+{
+"img": "aside3/renewaawakenaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/renewaawakenaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/renewaawakenaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"tigheroaside": {
+"owner": "티그(영웅)",
+"name": "영웅의 검",
+"icon": "aside/tigheroaside.webp",
+"imgs": [
+{
+"img": "aside3/tigheroaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/tigheroaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/tigheroaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"haleysaneaside": {
+"owner": "헤일리(멀쩡)",
+"name": "헤일리 다큐멘터리",
+"icon": "aside/haleysaneaside.webp",
+"imgs": [
+{
+"img": "aside3/haleysaneaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/haleysaneaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/haleysaneaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"rollettaside": {
+"owner": "롤렛",
+"name": "롤렛의 황금 티켓",
+"icon": "aside/rollettaside.webp",
+"imgs": [
+{
+"img": "aside3/rollettaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/rollettaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/rollettaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"rimchaosaside": {
+"owner": "림(혼돈)",
+"name": "소천사 림",
+"icon": "aside/rimchaosaside.webp",
+"imgs": [
+{
+"img": "aside3/rimchaosaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/rimchaosaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/rimchaosaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"dayapureshineaside": {
+"owner": "다야(퓨어샤인)",
+"name": "교주의 편지",
+"icon": "aside/dayapureshineaside.webp",
+"imgs": [
+{
+"img": "aside3/dayapureshineaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/dayapureshineaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/dayapureshineaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"nerrageaside": {
+"owner": "네르(빡침)",
+"name": "꼬마 여왕님",
+"icon": "aside/nerrageaside.webp",
+"imgs": [
+{
+"img": "aside3/nerrageaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/nerrageaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/nerrageaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"levigraduateaside": {
+"owner": "레비(졸업)",
+"name": "레비의 역사",
+"icon": "aside/levigraduateaside.webp",
+"imgs": [
+{
+"img": "aside3/levigraduateaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/levigraduateaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/levigraduateaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"sellineaside": {
+"owner": "셀리네",
+"name": "셀럽 셀리네",
+"icon": "aside/sellineaside.webp",
+"imgs": [
+{
+"img": "aside3/sellineaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/sellineaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/sellineaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ashurmagiaside": {
+"owner": "에슈르(마도)",
+"name": "대마법 연구 노트",
+"icon": "aside/ashurmagiaside.webp",
+"imgs": [
+{
+"img": "aside3/ashurmagiaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ashurmagiaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ashurmagiaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"speakimaidaside": {
+"owner": "스피키(메이드)",
+"name": "세상 깨끗한 호박",
+"icon": "aside/speakimaidaside.webp",
+"imgs": [
+{
+"img": "aside3/speakimaidaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/speakimaidaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/speakimaidaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"makashaaside": {
+"owner": "마카샤",
+"name": "날아다니는 절구통",
+"icon": "aside/makashaaside.webp",
+"imgs": [
+{
+"img": "aside3/makashaaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/makashaaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/makashaaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"shoupanaside": {
+"owner": "슈팡",
+"name": "로켓엔진 슈팡",
+"icon": "aside/shoupanaside.webp",
+"imgs": [
+{
+"img": "aside3/shoupanaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/shoupanaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/shoupanaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"shadytwistedaside": {
+"owner": "셰이디(역전)",
+"name": "유령 인형 샌드백",
+"icon": "aside/shadytwistedaside.webp",
+"imgs": [
+{
+"img": "aside3/shadytwistedaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/shadytwistedaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/shadytwistedaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"rohnemayoraside": {
+"owner": "로네(시장)",
+"name": "돈까스",
+"icon": "aside/rohnemayoraside.webp",
+"imgs": [
+{
+"img": "aside3/rohnemayoraside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/rohnemayoraside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/rohnemayoraside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"blanchetaside": {
+"owner": "블랑셰",
+"name": "백만송이 푸른장미",
+"icon": "aside/blanchetaside.webp",
+"imgs": [
+{
+"img": "aside3/blanchetaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/blanchetaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/blanchetaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"ameliar41aside": {
+"owner": "아멜리아(R41)",
+"name": "나의 엘레나",
+"icon": "aside/ameliar41aside.webp",
+"imgs": [
+{
+"img": "aside3/ameliar41aside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/ameliar41aside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/ameliar41aside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+},
+"vividivineaside": {
+"owner": "비비(신성)",
+"name": "사랑받은 새싹",
+"icon": "aside/vividivineaside.webp",
+"imgs": [
+{
+"img": "aside3/vividivineaside_1.webp",
+"name": "어사이드 이미지 1"
+},
+{
+"img": "aside3/vividivineaside_2.webp",
+"name": "어사이드 이미지 2"
+},
+{
+"img": "aside3/vividivineaside_3.webp",
+"name": "어사이드 이미지 3"
+}
+]
+}
+}
+}

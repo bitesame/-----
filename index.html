@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spine 스튜디오</title>
 <style>
-:root{--ink:#1c3a2b;--mute:#6b8577;--line:#cfe3d6;--mint:#e4f4ea;--leaf:#4fae70;--leaf-d:#388a56;--bg:#f2f9f4;--card:#fff}
+:root{--ink:#1c3a2b;--mute:#6b8577;--line:#cfe3d6;--mint:#e4f4ea;--leaf:#4fae70;--leaf-d:#388a56;--bg:#f2f9f4;--card:#fff;--chk:#e8f3ec;--chk2:#fff;--dropbg:rgba(242,249,244,.92);--hl:#fff4ea;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#dcebe2;--mute:#90a99b;--line:#2d4438;--mint:#1f3a2c;--leaf:#4fae70;--leaf-d:#7fd29b;--bg:#0e1712;--card:#15221b;--chk:#1c2b23;--chk2:#141f19;--dropbg:rgba(14,23,18,.92);--hl:#3a2a1c;color-scheme:dark}}
+:root[data-theme=dark]{--ink:#dcebe2;--mute:#90a99b;--line:#2d4438;--mint:#1f3a2c;--leaf:#4fae70;--leaf-d:#7fd29b;--bg:#0e1712;--card:#15221b;--chk:#1c2b23;--chk2:#141f19;--dropbg:rgba(14,23,18,.92);--hl:#3a2a1c;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;font:14px/1.5 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
 .app{display:grid;grid-template-columns:minmax(0,1fr) 10px var(--aw,340px);gap:0;padding:12px;height:100vh}
@@ -18,8 +20,8 @@ main{min-width:0;min-height:0;display:flex;flex-direction:column}
 #split:hover::after,#split.drag::after{background:var(--leaf)}
 h1{margin:0;font-size:22px}
 #sub{margin:2px 0 8px;color:var(--mute)}
-#stage{position:relative;flex:1 1 auto;min-height:280px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;touch-action:none}
-#stage.checker{background:conic-gradient(#e8f3ec 25%,#fff 0 50%,#e8f3ec 0 75%,#fff 0) 0 0/24px 24px}
+#stage{position:relative;flex:1 1 auto;min-height:280px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--chk2);touch-action:none}
+#stage.checker{background:conic-gradient(var(--chk) 25%,var(--chk2) 0 50%,var(--chk) 0 75%,var(--chk2) 0) 0 0/24px 24px}
 #stage.white{background:#fff}#stage.black{background:#111}#stage.green{background:#00b140}
 canvas{display:block;width:min(100%,68vh);height:auto;aspect-ratio:1;margin:auto;cursor:grab}
 canvas.pick{cursor:crosshair}
@@ -33,9 +35,9 @@ canvas.pick{cursor:crosshair}
 #partbox{position:absolute;display:none;border:2px solid #ff7a1a;border-radius:6px;box-shadow:0 0 0 2px rgba(255,255,255,.8),0 0 12px rgba(255,122,26,.7);pointer-events:none;animation:pb 0.6s ease-in-out infinite alternate}
 #partbox span{position:absolute;left:0;top:-20px;background:#ff7a1a;color:#fff;font-size:11px;padding:0 6px;border-radius:6px;white-space:nowrap}
 @keyframes pb{from{opacity:1}to{opacity:.35}}
-.slot{cursor:pointer}.slot.hl{border-color:#ff7a1a;background:#fff4ea;box-shadow:0 0 0 2px #ffd2b0}
+.slot{cursor:pointer}.slot.hl{border-color:#ff7a1a;background:var(--hl);box-shadow:0 0 0 2px #ffd2b0}
 #layerList{display:grid;gap:6px}
-.lyr{display:grid;grid-template-columns:44px 1fr;gap:6px 8px;padding:8px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:#fff}
+.lyr{display:grid;grid-template-columns:44px 1fr;gap:6px 8px;padding:8px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:var(--card)}
 .lyr.sel{background:var(--mint);border-color:var(--leaf)}
 .lyr.off .th,.lyr.off b{opacity:.45}
 .lyr .th{width:44px;height:44px;border-radius:8px;object-fit:contain;background:var(--bg);border:1px solid var(--line);display:grid;place-content:center;font-weight:700;color:var(--leaf-d)}
@@ -44,19 +46,19 @@ canvas.pick{cursor:crosshair}
 .lyr .lb button{padding:2px 8px;min-width:34px}
 .edbox{display:grid;gap:8px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
 #frame{position:absolute;border:2px solid var(--leaf);box-shadow:0 0 0 200vmax rgba(28,58,43,.32);pointer-events:none}
-#frame span{position:absolute;left:6px;top:6px;padding:0 8px;border-radius:8px;background:rgba(255,255,255,.88);color:var(--ink);font-size:12px}
+#frame span{position:absolute;left:6px;top:6px;padding:0 8px;border-radius:8px;background:var(--card);opacity:.9;color:var(--ink);font-size:12px}
 #stage.exporting #frame{display:none}
 #stage.exporting canvas{opacity:.35}
 button[aria-pressed=true]{background:var(--mint);border-color:var(--leaf);font-weight:700}
 button:disabled{opacity:.45;cursor:default}
-#drop{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:10px;background:rgba(242,249,244,.92)}
+#drop{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:10px;background:var(--dropbg)}
 #drop.hide{display:none}
 #stage.over{outline:3px dashed var(--leaf);outline-offset:-8px}
 .bar{flex:none;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);display:grid;gap:10px}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .row>*{flex:0 0 auto}
 .grow{flex:1 1 auto!important;min-width:120px}
-button,select,input[type=number],input[type=search],input[type=text]{font:inherit;color:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px}
+button,select,input[type=number],input[type=search],input[type=text]{font:inherit;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 12px}
 button{cursor:pointer}
 button:hover{background:var(--mint)}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--leaf);outline-offset:1px}
@@ -69,9 +71,19 @@ label.f select,label.f input{color:var(--ink);font-size:14px}
 aside{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px;display:flex;flex-direction:column;gap:12px;height:100%;min-height:0;overflow:hidden}
 .tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .libtabs{display:flex;flex-wrap:wrap;gap:6px}
-.libtabs button{padding:5px 10px}
+.libtabs{gap:4px}.libtabs button{padding:3px 9px;font-size:12px;border-radius:8px}
+.ico{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-right:3px}
+#libList .sec .ico{width:22px;height:22px;vertical-align:-6px}
+.asx{display:grid;gap:8px;padding:10px;border:1px solid var(--leaf);border-radius:12px;background:var(--mint)}
+.asx h3{margin:0;font-size:15px;display:flex;align-items:center;gap:8px}.asx h3 img{width:44px;height:44px;object-fit:contain}
+.asx .imgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.asx figure{margin:0;display:grid;gap:4px;justify-items:center;text-align:center;font-size:11px;color:var(--mute)}
+.asx figure img{width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;border-radius:10px;background:var(--card);cursor:zoom-in}
+#asxBig{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;place-content:center;z-index:50;cursor:zoom-out}
+#asxBig.on{display:grid}#asxBig img{max-width:90vw;max-height:85vh;image-rendering:auto}
+#themeBtn,#togglePanel{white-space:nowrap}
 #libList{display:grid;gap:4px;overflow:auto;flex:1 1 auto;min-height:120px}
-.li{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:#fff;text-align:left}
+.li{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:var(--card);text-align:left}
 .li:hover{background:var(--mint)}.li.cur{background:var(--mint);border-color:var(--leaf)}
 .li img{width:40px;height:40px;object-fit:contain;border-radius:6px;background:var(--bg);flex:none}
 .li small{color:var(--mute);display:block}
@@ -81,7 +93,7 @@ aside{border:1px solid var(--line);border-radius:14px;background:var(--card);pad
 #libList{align-content:start;align-items:start;grid-auto-rows:max-content}
 #libList .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));grid-auto-rows:94px;gap:6px;align-content:start}
 #libList .tile{height:94px;box-sizing:border-box;overflow:hidden;justify-content:flex-start}
-#libList .tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 2px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:11px;min-width:0}
+#libList .tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 2px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:11px;min-width:0}
 #libList .tile.cur{border-color:var(--leaf);background:var(--mint)}
 img.th-img.miss{visibility:hidden}
 img.th-img{background:var(--bg)}
@@ -108,7 +120,7 @@ img.th-img{background:var(--bg)}
 .skins button{padding:3px 8px;font-size:12px;border-radius:8px}
 #bgPrev{position:absolute;inset:0;display:none;place-content:center;background:rgba(20,40,30,.8);z-index:5}
 #bgPrev.on{display:grid}
-#bgPrev img{max-width:90%;max-height:78vh;margin:auto;display:block;background:conic-gradient(#e8f3ec 25%,#fff 0 50%,#e8f3ec 0 75%,#fff 0) 0 0/24px 24px}
+#bgPrev img{max-width:90%;max-height:78vh;margin:auto;display:block;background:conic-gradient(var(--chk) 25%,var(--chk2) 0 50%,var(--chk) 0 75%,var(--chk2) 0) 0 0/24px 24px}
 #bgPrev .row{justify-content:center;margin-top:8px}
 .tabs button{padding:7px 4px}
 .tabs button[aria-selected=true]{background:var(--mint);border-color:var(--leaf);font-weight:700}
@@ -117,7 +129,7 @@ img.th-img{background:var(--bg)}
 #slots{display:grid;gap:6px;overflow:auto;max-height:46vh}
 .slot{display:flex;gap:8px;align-items:center;padding:6px 8px;border:1px solid var(--line);border-radius:10px}
 .slot.off{opacity:.5;background:var(--bg)}
-.slot .pth{flex:none;width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:conic-gradient(#eef6f1 25%,#fff 0 50%,#eef6f1 0 75%,#fff 0) 0 0/10px 10px}
+.slot .pth{flex:none;width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:conic-gradient(var(--chk) 25%,var(--chk2) 0 50%,var(--chk) 0 75%,var(--chk2) 0) 0 0/10px 10px}
 .slot > div{min-width:0;flex:1;text-align:left}.slot b,.slot small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .slot small{color:var(--mute);display:block}
 #status{min-height:20px;color:var(--mute);font-size:12px}
@@ -131,7 +143,7 @@ img.th-img{background:var(--bg)}
   <div class="head">
     <div><h1 id="title">Spine 스튜디오</h1>
     <p id="sub">.skel(또는 .json) · .atlas · .png 파일을 불러오면 바로 미리보기가 시작됩니다</p></div>
-    <button id="togglePanel" title="오른쪽 패널 접기/펴기">패널 접기 ▸</button>
+    <div style="display:flex;gap:6px;flex:none"><button id="themeBtn" title="밝은 화면 / 어두운 화면">🌙 어둡게</button><button id="togglePanel" title="오른쪽 패널 접기/펴기">패널 접기 ▸</button></div>
   </div>
   <div id="stage" class="checker">
     <div id="view"><canvas id="bgc"></canvas><canvas id="cv" width="1000" height="1000"></canvas><canvas id="fgc"></canvas><div id="frame"><span id="frameLabel">800 x 800</span></div><div id="selbox"><i class="h"></i></div><div id="partbox"><span></span></div></div>
@@ -154,7 +166,7 @@ img.th-img{background:var(--bg)}
       <button class="round" id="next" title="다음 동작">⏭</button>
       <label class="f grow">동작<select id="anim"></select></label>
       <label class="f grow">외부 스킨<select id="skinA"></select></label>
-      <label class="f grow">내부 스킨<select id="skinB"></select></label>
+      <label class="f grow" style="display:none">내부 스킨<select id="skinB"></select></label>
     </div>
   </div>
 </main>
@@ -1460,7 +1472,10 @@ renderList(); syncEditor();
 const LIB = {items:[], group:'apostle', sub:'', q:'', onlyNew:false, cur:null, seen:0, ver:null, view:'all', vf:''};
 // 분류: journey.927927927.xyz Studio 기준 (+ 정적 배경)
 const GROUPS = [['apostle','사도'], ['battle','전투'], ['aside','어사이드'], ['mini','Mini'], ['npc','NPC'], ['pet','펫'],
-  ['monster','몬스터'], ['boss','보스'], ['furniture','가구'], ['other','기타'], ['background','배경']];
+  ['monster','몬스터'], ['boss','보스'], ['furniture','가구'], ['other','기타'], ['asideimg','어사이드 이미지'], ['background','배경']];
+// 나무위키에서 가져온 종족·성격 아이콘, 사도 성격, 어사이드 이미지 3장
+const NX = {icons:{}, pers:{}, aside:{}};
+const icoImg = n => NX.icons[n] ? `<img class="ico" src="extra/${NX.icons[n]}" alt="">` : '';
 const GLABEL = Object.fromEntries(GROUPS);
 const encPath = p => p.split('/').map(encodeURIComponent).join('/');
 const AB = (window.ASSET_BASE || '').replace(/\/?$/, (window.ASSET_BASE || '') ? '/' : '');   // 파일 서버 주소
@@ -1474,6 +1489,10 @@ try { LIB.seen = +localStorage.getItem('libSeen') || 0; } catch (e) {}
 async function libLoad(){
   try {
     const r = await fetch(AB + 'manifest.json?t=' + Date.now(), {cache:'no-store'});
+    try {
+      const nr = await fetch('extra/namu.json?t=' + Date.now(), {cache:'no-store'});
+      if (nr.ok) Object.assign(NX, await nr.json());
+    } catch (e) {}
     if (!r.ok) throw new Error(r.status);
     const m = await r.json();
     // 뷰어에서 자동으로 가져온 새 모델 (GitHub 저장소 extra/manifest.json) 을 합침
@@ -1530,13 +1549,14 @@ function libRender(){
   const gEl = $('#libGroups');
   gEl.innerHTML = '';
   for (const [k, label] of GROUPS){
-    const n = LIB.items.filter(i => i.group === k).length;
+    const n = k === 'asideimg' ? Object.keys(NX.aside).length : LIB.items.filter(i => i.group === k).length;
     if (!n && k !== LIB.group) continue;
     const b = document.createElement('button');
-    b.textContent = `${label} ${n}`; b.setAttribute('aria-pressed', k === LIB.group);
+    b.textContent = label; b.title = n + '개'; b.setAttribute('aria-pressed', k === LIB.group);
     b.onclick = () => { LIB.group = k; LIB.sub = ''; libRender(); };
     gEl.appendChild(b);
   }
+  if (LIB.group === 'asideimg') return asideImgRender();
   const inGroup = LIB.items.filter(i => i.group === LIB.group);
   const subs = [...new Set(inGroup.map(i => i.sub))].sort();
   const sEl = $('#libSub');
@@ -1563,13 +1583,15 @@ function libRender(){
     chars.sort((a, b) => a.label.localeCompare(b.label, 'ko'));
     // 보기 방식: 전체 / 종족별 / 성급별 / 역할별 (나무위키 분류)
     const meta = c => c.v[0];
-    const VIEW = {race: {key: 'race', order: ['요정','수인','엘프','정령','유령','용족','마녀','미스틱'], name: v => v},
+    for (const c of chars) if (!c.v[0].pers && NX.pers[c.k]) c.v.forEach(i => i.pers = NX.pers[c.k]);
+    const VIEW = {race: {key: 'race', order: ['요정','수인','엘프','정령','유령','용족','마녀','미스틱'], name: v => v, icon: true},
+                  pers: {key: 'pers', order: ['순수','냉정','광기','활발','우울','공명'], name: v => v, icon: true},
                   star: {key: 'star', order: [3, 2, 1], name: v => v + '성'},
                   role: {key: 'role', order: ['탱커','딜러','서포터'], name: v => v}};
     const vw = VIEW[LIB.view];
     const vbar = $('#libView'); vbar.style.display = '';
     vbar.innerHTML = '';
-    [['all','전체'], ['race','종족별'], ['star','성급별'], ['role','역할별']].forEach(([k, t]) => {
+    [['all','전체'], ['race','종족별'], ['pers','성격별'], ['star','성급별'], ['role','역할별']].forEach(([k, t]) => {
       const b = document.createElement('button'); b.textContent = t; b.setAttribute('aria-pressed', LIB.view === k);
       b.onclick = () => { LIB.view = k; LIB.vf = ''; libRender(); }; vbar.appendChild(b);
     });
@@ -1578,7 +1600,7 @@ function libRender(){
       [''].concat(vw.order).forEach(v => {
         const n = v === '' ? chars.length : chars.filter(c => meta(c)[vw.key] === v).length;
         if (v !== '' && !n) return;
-        const b = document.createElement('button'); b.textContent = (v === '' ? '모두' : vw.name(v)) + ' ' + n;
+        const b = document.createElement('button'); b.innerHTML = (v !== '' && vw.icon ? icoImg(v) : '') + (v === '' ? '모두' : vw.name(v)); b.title = n + '명';
         b.setAttribute('aria-pressed', String(LIB.vf === v)); b.onclick = () => { LIB.vf = v; libRender(); };
         chips.appendChild(b);
       });
@@ -1590,18 +1612,18 @@ function libRender(){
     const curC = chars.find(c => c.k === LIB.curChar);
     if (curC) L.appendChild(charCard(curC, true));
     // 묶음별 타일
-    const sections = vw ? vw.order.map(v => [vw.name(v), chars.filter(c => meta(c)[vw.key] === v)]).concat([['기타', chars.filter(c => !vw.order.includes(meta(c)[vw.key]))]])
+    const sections = vw ? vw.order.map(v => [(vw.icon ? icoImg(v) : '') + vw.name(v), chars.filter(c => meta(c)[vw.key] === v)]).concat([['기타', chars.filter(c => !vw.order.includes(meta(c)[vw.key]))]])
                         : [['', chars]];
     for (const [title, cs] of sections){
       if (!cs.length) continue;
-      if (title){ const h = document.createElement('div'); h.className = 'sec'; h.textContent = `${title} · ${cs.length}명`; L.appendChild(h); }
+      if (title){ const h = document.createElement('div'); h.className = 'sec'; h.innerHTML = `${title} · ${cs.length}명`; L.appendChild(h); }
       const g = document.createElement('div'); g.className = 'grid';
       for (const c of cs){
         const m = meta(c), t = document.createElement('button');
         const allNA = c.v.every(i => i.unavailable);
         t.className = 'tile' + (c.k === LIB.curChar ? ' cur' : '') + (allNA ? ' na' : '');
         const nOn = c.v.reduce((a, i) => a + onScreen(i).length, 0);
-        t.title = `${c.label}${m.race ? ` · ${m.race} · ${m.star}성 · ${m.role}` : ''}`;
+        t.title = `${c.label}${m.race ? ` · ${m.race}${m.pers ? ' · ' + m.pers : ''} · ${m.star}성 · ${m.role}` : ''}`;
         t.innerHTML = thumbImg(c.v[0]) +
           `<span class="tn">${esc(c.label)}</span>` + (m.star ? `<span class="ts">${'★'.repeat(m.star)}</span>` : '') + (nOn ? `<span class="on">${nOn}</span>` : '') + (allNA ? '<span class="nab">볼 수 없음</span>' : '');
         t.onclick = () => { LIB.curChar = c.k; libOpen(c.v[0]); L.scrollTop = 0; };
@@ -1627,12 +1649,40 @@ function libRender(){
     L.appendChild(d);
   }
 }
+// 어사이드 이미지 탭: 사도별로 어사이드 이미지 3장 (나무위키)
+function asideImgRender(){
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  $('#libSub').style.display = 'none'; $('#libView').style.display = 'none';
+  const L = $('#libList'); L.innerHTML = '';
+  const q = LIB.q.trim().toLowerCase();
+  let list = Object.entries(NX.aside).map(([k, a]) => Object.assign({k}, a))
+    .filter(a => !q || (a.owner + ' ' + a.name + ' ' + a.k).toLowerCase().includes(q))
+    .sort((a, b) => a.owner.localeCompare(b.owner, 'ko'));
+  $('#libCount').textContent = `사도 ${list.length}명`;
+  const cur = list.find(a => a.k === LIB.curAside);
+  if (cur){
+    const d = document.createElement('div'); d.className = 'asx';
+    d.innerHTML = `<h3>${cur.icon ? `<img src="extra/${cur.icon}" alt="">` : ''}<span>${esc(cur.owner)}<br><small style="font-weight:400;color:var(--mute)">${esc(cur.name)}</small></span></h3>` +
+      `<div class="imgs">${cur.imgs.map(x => `<figure><img src="extra/${x.img}" alt="${esc(x.name)}" loading="lazy"><figcaption>${esc(x.name)}</figcaption></figure>`).join('')}</div>`;
+    d.querySelectorAll('figure img').forEach(im => im.onclick = () => { const b = $('#asxBig'); b.querySelector('img').src = im.src; b.classList.add('on'); });
+    L.appendChild(d);
+  }
+  const g = document.createElement('div'); g.className = 'grid';
+  for (const a of list){
+    const t = document.createElement('button');
+    t.className = 'tile' + (a.k === LIB.curAside ? ' cur' : ''); t.title = a.name;
+    t.innerHTML = `<img loading="lazy" src="extra/${a.icon || (a.imgs[0] || {}).img}" alt=""><span class="tn">${esc(a.owner)}</span>`;
+    t.onclick = () => { LIB.curAside = a.k; asideImgRender(); L.scrollTop = 0; };
+    g.appendChild(t);
+  }
+  L.appendChild(g);
+}
 // 고른 사도의 상세 칸: 이름·종족·성급·역할 + 스킨 버튼 + 화면 추가/빼기
 function charCard(c){
   const esc = s => String(s).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
   const m = c.v[0], d = document.createElement('div');
   d.className = 'li cur card';
-  const tags = m.race ? `${m.race} · ${'★'.repeat(m.star || 0)} ${m.star}성 · ${m.role} · ${m.pos || ''}` : '';
+  const tags = m.race ? `${m.race}${m.pers ? ' · ' + m.pers : ''} · ${'★'.repeat(m.star || 0)} ${m.star}성 · ${m.role} · ${m.pos || ''}` : '';
   d.innerHTML = `<div style="display:flex;gap:8px;align-items:center">${thumbImg(m)}<div style="min-width:0"><b>${esc(c.label)}</b><small>${esc(tags)}${tags ? ' · ' : ''}스킨 ${c.v.length - 1}개</small></div></div>`;
   const box = document.createElement('div'); box.className = 'skins';
   for (const it of c.v){
@@ -1915,6 +1965,20 @@ async function libAuto(){
   } catch (e) { $('#libAuto').textContent = ''; }
 }
 libLoad(); libAuto();
+</script>
+<div id="asxBig"><img alt=""></div>
+<script>
+// 밝게 / 어둡게 (처음에는 기기 설정을 따르고, 누르면 기억)
+(function(){
+  const btn = document.getElementById('themeBtn'), root = document.documentElement;
+  let t = null; try { t = localStorage.getItem('theme'); } catch (e) {}
+  const isDark = () => (root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+  const show = () => { btn.textContent = isDark() ? '☀ 밝게' : '🌙 어둡게'; };
+  if (t) root.dataset.theme = t;
+  show();
+  btn.onclick = () => { const n = isDark() ? 'light' : 'dark'; root.dataset.theme = n; try { localStorage.setItem('theme', n); } catch (e) {} show(); };
+  document.getElementById('asxBig').onclick = e => e.currentTarget.classList.remove('on');
+})();
 </script>
 </body>
 </html>
