@@ -1,0 +1,454 @@
+{
+"aliceaside": {
+"img": "aside/aliceaside.webp",
+"label": "최고의 행운카드 (앨리스)"
+},
+"ameliaaside": {
+"img": "aside/ameliaaside.webp",
+"label": "왕자 엘레나 (아멜리아)"
+},
+"ameliar41aside": {
+"img": "aside/ameliar41aside.webp",
+"label": "나의 엘레나 (아멜리아(R41))"
+},
+"aragniaaside": {
+"img": "aside/aragniaaside.webp",
+"label": "보석 산호 (아라그니아)"
+},
+"arcoaside": {
+"img": "aside/arcoaside.webp",
+"label": "무한 스피너 (아르코)"
+},
+"arnetaside": {
+"img": "aside/arnetaside.webp",
+"label": "아네트 특제 메달 (아네트)"
+},
+"asanaaside": {
+"img": "aside/asanaaside.webp",
+"label": "한계를 뛰어넘는 육체 (아사나)"
+},
+"ashuraside": {
+"img": "aside/ashuraside.webp",
+"label": "궁극의 그리모어 (에슈르)"
+},
+"ashurmagiaside": {
+"img": "aside/ashurmagiaside.webp",
+"label": "대마법 연구 노트 (에슈르(마도))"
+},
+"auroraaside": {
+"img": "aside/auroraaside.webp",
+"label": "천궁도 (오로라)"
+},
+"ayaaside": {
+"img": "aside/ayaaside.webp",
+"label": "시련 속의 눈꽃 (아야)"
+},
+"aylaaside": {
+"img": "aside/aylaaside.webp",
+"label": "꿀렁 해파리 (아일라)"
+},
+"barongaside": {
+"img": "aside/barongaside.webp",
+"label": "사랑받는 유령 바롱 (바롱)"
+},
+"belitaaside": {
+"img": "aside/belitaaside.webp",
+"label": "내 마음 속 동생 (벨리타)"
+},
+"beniaside": {
+"img": "aside/beniaside.webp",
+"label": "오랜 단짝 사료스탕스 (베니)"
+},
+"benibeniaside": {
+"img": "aside/benibeniaside.webp",
+"label": "베니의 베니의 베니 (베니(베니))"
+},
+"bigwoodaside": {
+"img": "aside/bigwoodaside.webp",
+"label": "황금 사과 (빅우드)"
+},
+"blanchetaside": {
+"img": "aside/blanchetaside.webp",
+"label": "백만송이 푸른장미 (블랑셰)"
+},
+"butteraside": {
+"img": "aside/butteraside.webp",
+"label": "처음 사귄 친구 (버터)"
+},
+"cannaaside": {
+"img": "aside/cannaaside.webp",
+"label": "일광욕 칸나 (칸나)"
+},
+"chloeaside": {
+"img": "aside/chloeaside.webp",
+"label": "패션 커버 클로에 (클로에)"
+},
+"coffeaside": {
+"img": "aside/coffeaside.webp",
+"label": "완벽한 커피 한 잔 (코페)"
+},
+"dayaaside": {
+"img": "aside/dayaaside.webp",
+"label": "다이아몬드 반지 (다야)"
+},
+"dayapureshineaside": {
+"img": "aside/dayapureshineaside.webp",
+"label": "교주의 편지 (다야(퓨어샤인))"
+},
+"deliaaside": {
+"img": "aside/deliaaside.webp",
+"label": "탐험대장 배지 (델리아)"
+},
+"dianaaside": {
+"img": "aside/dianaaside.webp",
+"label": "꼬마 디아나 (디아나)"
+},
+"dianayesteraside": {
+"img": "aside/dianayesteraside.webp",
+"label": "나른한 삶 (디아나(왕년))"
+},
+"duduaside": {
+"img": "aside/duduaside.webp",
+"label": "사망 곤룐 (두두)"
+},
+"edaside": {
+"img": "aside/edaside.webp",
+"label": "이드 더 이터널 불릿 (이드)"
+},
+"edrehabaside": {
+"img": "aside/edrehabaside.webp",
+"label": "엘생 네컷 (이드(재활))"
+},
+"eisiaaside": {
+"img": "aside/eisiaaside.webp",
+"label": "정복, 멜루나! (아이시아)"
+},
+"elenaaside": {
+"img": "aside/elenaaside.webp",
+"label": "느긋한 휴식 엘레나 (엘레나)"
+},
+"epicaaside": {
+"img": "aside/epicaaside.webp",
+"label": "에피칸 (에피카)"
+},
+"erpinaside": {
+"img": "aside/erpinaside.webp",
+"label": "무한의 케이크 (에르핀)"
+},
+"erpinroyaleaside": {
+"img": "aside/erpinroyaleaside.webp",
+"label": "축복의 왕관 (에르핀(왕도))"
+},
+"espiaside": {
+"img": "aside/espiaside.webp",
+"label": "꿈의 모래 (에스피)"
+},
+"festaaside": {
+"img": "aside/festaaside.webp",
+"label": "한정판 기타 (페스타)"
+},
+"fricleaside": {
+"img": "aside/fricleaside.webp",
+"label": "고위마녀 피코라 (프리클)"
+},
+"guinaside": {
+"img": "aside/guinaside.webp",
+"label": "전설의 나침반 (그윈)"
+},
+"haleyaside": {
+"img": "aside/haleyaside.webp",
+"label": "우주 전함 (헤일리)"
+},
+"haleysaneaside": {
+"img": "aside/haleysaneaside.webp",
+"label": "헤일리 다큐멘터리 (헤일리(멀쩡))"
+},
+"heidiaside": {
+"img": "aside/heidiaside.webp",
+"label": "어디든 출입 가능 출입증 (하이디)"
+},
+"hildeaside": {
+"img": "aside/hildeaside.webp",
+"label": "온천의 힐데 (힐데)"
+},
+"inkleaside": {
+"img": "aside/inkleaside.webp",
+"label": "미니 셰럼잉 (잉클)"
+},
+"irisaside": {
+"img": "aside/irisaside.webp",
+"label": "고대 엘프어 사전 (아이리스)"
+},
+"jadeaside": {
+"img": "aside/jadeaside.webp",
+"label": "완벽 (제이드)"
+},
+"joanneaside": {
+"img": "aside/joanneaside.webp",
+"label": "주교의 경전 (죠안)"
+},
+"kathyaside": {
+"img": "aside/kathyaside.webp",
+"label": "내면의 초자아 (캐시)"
+},
+"kidianaside": {
+"img": "aside/kidianaside.webp",
+"label": "교주의 별자리 (키디언)"
+},
+"kishyaaside": {
+"img": "aside/kishyaaside.webp",
+"label": "하트 짱볼레이드 (키샤)"
+},
+"kommyaside": {
+"img": "aside/kommyaside.webp",
+"label": "버터와 즐거운 낮잠 (코미)"
+},
+"kommyswimaside": {
+"img": "aside/kommyswimaside.webp",
+"label": "마성의 주스 (코미(수영복))"
+},
+"kyarotaside": {
+"img": "aside/kyarotaside.webp",
+"label": "햇님이 (캬롯)"
+},
+"laikaaside": {
+"img": "aside/laikaaside.webp",
+"label": "터보 엔진 배터리 (라이카)"
+},
+"leetsaside": {
+"img": "aside/leetsaside.webp",
+"label": "떠돌이 무사 리츠 (리츠)"
+},
+"levigraduateaside": {
+"img": "aside/levigraduateaside.webp",
+"label": "레비의 역사 (레비(졸업))"
+},
+"lionaside": {
+"img": "aside/lionaside.webp",
+"label": "라이온 시그널 (리온)"
+},
+"maestromk2aside": {
+"img": "aside/maestromk2aside.webp",
+"label": "최신형 그래픽 카드 (마에스트로 2호)"
+},
+"makashaaside": {
+"img": "aside/makashaaside.webp",
+"label": "날아다니는 절구통 (마카샤)"
+},
+"mayocoolaside": {
+"img": "aside/mayocoolaside.webp",
+"label": "나만의 교주 (마요(멋짐))"
+},
+"melunaaside": {
+"img": "aside/melunaaside.webp",
+"label": "화성 (멜루나)"
+},
+"miroaside": {
+"img": "aside/miroaside.webp",
+"label": "사이드 미로 (미로)"
+},
+"momoaside": {
+"img": "aside/momoaside.webp",
+"label": "전설의 수리검 (모모)"
+},
+"murphyaside": {
+"img": "aside/murphyaside.webp",
+"label": "어디에서든 비상구 (머피)"
+},
+"muteaside": {
+"img": "aside/muteaside.webp",
+"label": "평화로운 한때 (뮤트)"
+},
+"naiaaside": {
+"img": "aside/naiaaside.webp",
+"label": "잔소리의 용족 실피르 (나이아)"
+},
+"neraside": {
+"img": "aside/neraside.webp",
+"label": "성군 에르핀 (네르)"
+},
+"nerrageaside": {
+"img": "aside/nerrageaside.webp",
+"label": "꼬마 여왕님 (네르(빡침))"
+},
+"netiaside": {
+"img": "aside/netiaside.webp",
+"label": "최신형 지형 스캐너 (네티)"
+},
+"nicoleaside": {
+"img": "aside/nicoleaside.webp",
+"label": "니콜 시그니처 슬레이트 (니콜)"
+},
+"opalaside": {
+"img": "aside/opalaside.webp",
+"label": "이달의 용족 (오팔)"
+},
+"orraside": {
+"img": "aside/orraside.webp",
+"label": "응원의 녹음기 (오르)"
+},
+"picoraaside": {
+"img": "aside/picoraaside.webp",
+"label": "쇼핑이 제일 좋아 (피코라)"
+},
+"piraaside": {
+"img": "aside/piraaside.webp",
+"label": "블링블링 우정 목걸이 (피라)"
+},
+"polanaside": {
+"img": "aside/polanaside.webp",
+"label": "내면의 소녀 (폴랑)"
+},
+"posheraside": {
+"img": "aside/posheraside.webp",
+"label": "모두의 포션 (포셔)"
+},
+"ranaside": {
+"img": "aside/ranaside.webp",
+"label": "행복한 아기 늑대 (란)"
+},
+"renewaawakenaside": {
+"img": "aside/renewaawakenaside.webp",
+"label": "고장난 둠스데이 클락 (리뉴아)"
+},
+"ricotaaside": {
+"img": "aside/ricotaaside.webp",
+"label": "불타는 파인애플 피자 (리코타)"
+},
+"rimaside": {
+"img": "aside/rimaside.webp",
+"label": "파티 호스트 림 (림)"
+},
+"rimchaosaside": {
+"img": "aside/rimchaosaside.webp",
+"label": "소천사 림 (림(혼돈))"
+},
+"ristyaside": {
+"img": "aside/ristyaside.webp",
+"label": "오늘의 POTG (리스티)"
+},
+"rohnemayoraside": {
+"img": "aside/rohnemayoraside.webp",
+"label": "돈까스 (로네(시장))"
+},
+"rollettaside": {
+"img": "aside/rollettaside.webp",
+"label": "롤렛의 황금 티켓 (롤렛)"
+},
+"ronnieaside": {
+"img": "aside/ronnieaside.webp",
+"label": "황금손 배지 (로니)"
+},
+"rudeaside": {
+"img": "aside/rudeaside.webp",
+"label": "루비 아령 (루드)"
+},
+"rufoaside": {
+"img": "aside/rufoaside.webp",
+"label": "브레인 루포 (루포)"
+},
+"scizoraside": {
+"img": "aside/scizoraside.webp",
+"label": "빌런 코믹스 '더 시저' (시저)"
+},
+"sellineaside": {
+"img": "aside/sellineaside.webp",
+"label": "셀럽 셀리네 (셀리네)"
+},
+"shadyaside": {
+"img": "aside/shadyaside.webp",
+"label": "소악마 셰이디 (셰이디)"
+},
+"shadytwistedaside": {
+"img": "aside/shadytwistedaside.webp",
+"label": "유령 인형 샌드백 (셰이디(역전))"
+},
+"shashaaside": {
+"img": "aside/shashaaside.webp",
+"label": "물 면역 샤샤 (샤샤)"
+},
+"sherumaside": {
+"img": "aside/sherumaside.webp",
+"label": "엘리아스 레코드 (셰럼)"
+},
+"shoupanaside": {
+"img": "aside/shoupanaside.webp",
+"label": "로켓엔진 슈팡 (슈팡)"
+},
+"silviaaside": {
+"img": "aside/silviaaside.webp",
+"label": "어머니와 딸 (실비아)"
+},
+"sistaside": {
+"img": "aside/sistaside.webp",
+"label": "명품백 (시스트)"
+},
+"skeaaside": {
+"img": "aside/skeaaside.webp",
+"label": "길잡이 등불 (스키아)"
+},
+"snorkyaside": {
+"img": "aside/snorkyaside.webp",
+"label": "빅보스 스노키 (스노키)"
+},
+"sparrotaside": {
+"img": "aside/sparrotaside.webp",
+"label": "대해적의 깃발 (스패럿)"
+},
+"speakimaidaside": {
+"img": "aside/speakimaidaside.webp",
+"label": "세상 깨끗한 호박 (스피키(메이드))"
+},
+"suroaside": {
+"img": "aside/suroaside.webp",
+"label": "독 없는 투구꽃 (슈로)"
+},
+"syllaaside": {
+"img": "aside/syllaaside.webp",
+"label": "추억 속의 정령들 (실라)"
+},
+"tigaside": {
+"img": "aside/tigaside.webp",
+"label": "공손한 디아나 (티그)"
+},
+"tigheroaside": {
+"img": "aside/tigheroaside.webp",
+"label": "영웅의 검 (티그(영웅))"
+},
+"uiaside": {
+"img": "aside/uiaside.webp",
+"label": "언해피 우이 (우이)"
+},
+"uimemoryaside": {
+"img": "aside/uimemoryaside.webp",
+"label": "행복한 에루 (우이(기억))"
+},
+"urosaside": {
+"img": "aside/urosaside.webp",
+"label": "슈로 (우로스)"
+},
+"velaaside": {
+"img": "aside/velaaside.webp",
+"label": "다시금 타오르는 존재 (벨라)"
+},
+"velvetaside": {
+"img": "aside/velvetaside.webp",
+"label": "마녀 여왕 벨벳 (벨벳)"
+},
+"viviaside": {
+"img": "aside/viviaside.webp",
+"label": "쇠사슬로 잠긴 상자 (비비)"
+},
+"vividivineaside": {
+"img": "aside/vividivineaside.webp",
+"label": "사랑받은 새싹 (비비(신성))"
+},
+"xxionxaside": {
+"img": "aside/xxionxaside.webp",
+"label": "재잘거리는 이드 (시온 더 다크불릿)"
+},
+"yomiaside": {
+"img": "aside/yomiaside.webp",
+"label": "달바라기 꽃 (요미)"
+}
+}

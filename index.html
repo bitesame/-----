@@ -1486,6 +1486,20 @@ async function libLoad(){
         m.version = m.version + '+' + (x.version || ''); m.generated = Math.max(m.generated || 0, x.generated || 0);
       }
     } catch (e) {}
+    // 어사이드 이미지·이름·설명 (나무위키) → 어사이드 목록의 썸네일로 사용
+    try {
+      const ar = await fetch('extra/aside_icons.json?t=' + Date.now(), {cache:'no-store'});
+      if (ar.ok){
+        const ai = await ar.json();
+        for (const it of m.items){
+          const a = it.group === 'aside' && ai[it.name];
+          if (!a) continue;
+          it.icon = 'extra/' + a.img; it.adesc = a.desc || '';
+          if (a.label) it.label = a.label;
+        }
+        m.version += '+a' + Object.keys(ai).length;
+      }
+    } catch (e) {}
     const changed = LIB.ver && LIB.ver !== m.version;
     if (LIB.ver === m.version && LIB.gen === m.generated && LIB.items.length) return false;   // 바뀐 게 없으면 목록을 다시 그리지 않음
     LIB.items = m.items; LIB.ver = m.version; LIB.gen = m.generated;
@@ -1608,6 +1622,7 @@ function libRender(){
       (it.group !== 'background'
         ? (onScreen(it).length ? `<button class="rm" title="화면에서 빼기">−</button>` : '') + '<button class="add" title="지금 화면에 함께 추가">＋</button>'
         : '');
+    if (it.adesc) d.title = it.adesc;
     d.onclick = e => { if (e.target.closest('.add')) libAdd(it); else if (e.target.closest('.rm')) libRemove(it); else libOpen(it); };
     L.appendChild(d);
   }
@@ -1713,7 +1728,7 @@ function renderOnScreen(){
 }
 /* ---------- 목록 썸네일 (모델을 작게 렌더해 서버에 저장) ---------- */
 const THUMB_REV = 'idle1n';   // 썸네일 만드는 방식이 바뀌면 이 값을 바꿔 브라우저 캐시를 새로 받게 함
-const spThumb = it => baseOf(it) + 'assets/thumbs/spine/' + encPath(it.cat) + '/' + encodeURIComponent(it.name + '.png') + '?v=' + (it.v || 0) + '_' + THUMB_REV + (it.tv ? '_' + it.tv : '');
+const spThumb = it => it.icon ? it.icon : baseOf(it) + 'assets/thumbs/spine/' + encPath(it.cat) + '/' + encodeURIComponent(it.name + '.png') + '?v=' + (it.v || 0) + '_' + THUMB_REV + (it.tv ? '_' + it.tv : '');
 // 썸네일 <img>: 아직 없으면 빈 칸으로 두었다가, 만들어지면(또는 주기적으로) 다시 시도
 const NA_MSG = '게임 업데이트로 이 모델의 atlas 가 암호화되어 아직 볼 수 없습니다. 게임 쪽에서 풀리면 자동으로 들어옵니다.';
 // 볼 수 없는 이유 문구
