@@ -40,6 +40,9 @@ jobs:
           FORCE: ${{ (inputs.force || github.event_name == 'push') && '1' || '' }}
         run: python updater/update_from_viewer.py
 
+      - name: 영어판 전투 모델 가져오기
+        run: python updater/import_en.py
+
       - name: 커밋
         run: |
           git add -A extra updater/state.json
