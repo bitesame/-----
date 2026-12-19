@@ -79,6 +79,7 @@ aside{border:1px solid var(--line);border-radius:14px;background:var(--card);pad
 .asx .imgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .asx figure{margin:0;display:grid;gap:4px;justify-items:center;text-align:center;font-size:11px;color:var(--mute)}
 .asx figure img{width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;border-radius:10px;background:var(--card);cursor:zoom-in}
+.asx .lim{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:8px}
 #asxBig{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;place-content:center;z-index:50;cursor:zoom-out}
 #asxBig.on{display:grid}#asxBig img{max-width:90vw;max-height:85vh;image-rendering:auto}
 #themeBtn,#togglePanel{white-space:nowrap}
@@ -1539,6 +1540,9 @@ async function libLoad(){
     try {
       const nr = await fetch('extra/namu.json?t=' + Date.now(), {cache:'no-store'});
       if (nr.ok) Object.assign(NX, await nr.json());
+      // 어사이드 떡상(레벨 확장) 전/후 이미지 (게임 파일에서 추출)
+      const lr = await fetch('extra/aside_limit.json?t=' + Date.now(), {cache:'no-store'});
+      if (lr.ok) for (const [k, v] of Object.entries(await lr.json())) if (NX.aside[k]) NX.aside[k].limit = v;
     } catch (e) {}
     if (!r.ok) throw new Error(r.status);
     const m = await r.json();
@@ -1710,7 +1714,8 @@ function asideImgRender(){
   if (cur){
     const d = document.createElement('div'); d.className = 'asx';
     d.innerHTML = `<h3>${cur.icon ? `<img src="extra/${cur.icon}" alt="">` : ''}<span>${esc(cur.owner)}<br><small style="font-weight:400;color:var(--mute)">${esc(cur.name)}</small></span></h3>` +
-      `<div class="imgs">${cur.imgs.map(x => `<figure><img src="extra/${x.img}" alt="${esc(x.name)}" loading="lazy"><figcaption>${esc(x.name)}</figcaption></figure>`).join('')}</div>`;
+      `<div class="imgs">${cur.imgs.map(x => `<figure><img src="extra/${x.img}" alt="${esc(x.name)}" loading="lazy"><figcaption>${esc(x.name)}</figcaption></figure>`).join('')}</div>` +
+      (cur.limit ? `<div class="lim"><figure><img src="extra/${cur.limit.before}" alt="떡상 전"><figcaption>떡상 전</figcaption></figure><b aria-hidden="true">→</b><figure><img src="extra/${cur.limit.after}" alt="떡상 후"><figcaption>떡상 후</figcaption></figure></div>` : '');
     d.querySelectorAll('figure img').forEach(im => im.onclick = () => { const b = $('#asxBig'); b.querySelector('img').src = im.src; b.classList.add('on'); });
     L.appendChild(d);
   }
