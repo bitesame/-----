@@ -7119,9 +7119,301 @@
 "wl": [
 "CrepeTastefulSkin1.png"
 ]
+},
+{
+"cat": "standing/barongskin4",
+"name": "barongskin4",
+"group": "apostle",
+"sub": "",
+"label": "스킨 4 (바롱)",
+"version": "4.1.08",
+"pngs": [
+"BarongSkin4.png"
+],
+"missing": [],
+"sig": "d6e5c11ed9",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "d6e5c11ed9-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"BarongSkin4.png"
+],
+"char": "barong",
+"skinNo": 4,
+"skin": "스킨 4",
+"charLabel": "바롱"
+},
+{
+"cat": "ingame/hero/barongskin4",
+"name": "barongskin4",
+"group": "battle",
+"sub": "",
+"label": "스킨 4 (바롱)",
+"version": "4.1.08",
+"pngs": [
+"BarongSkin4.png"
+],
+"missing": [],
+"sig": "1994a1f6fb",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "1994a1f6fb-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"BarongSkin4.png"
+],
+"char": "barong",
+"skinNo": 4,
+"skin": "스킨 4",
+"charLabel": "바롱"
+},
+{
+"cat": "standing/chloeskin6",
+"name": "chloeskin6",
+"group": "apostle",
+"sub": "",
+"label": "포근포근 크리스마스 (클로에)",
+"version": "4.1.08",
+"pngs": [
+"ChloeSkin6.png"
+],
+"missing": [],
+"sig": "1f4dacc583",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "1f4dacc583-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ChloeSkin6.png"
+],
+"char": "chloe",
+"skinNo": 6,
+"skin": "포근포근 크리스마스",
+"charLabel": "클로에"
+},
+{
+"cat": "ingame/hero/chloeskin6",
+"name": "chloeskin6",
+"group": "battle",
+"sub": "",
+"label": "포근포근 크리스마스 (클로에)",
+"version": "4.1.08",
+"pngs": [
+"ChloeSkin6.png"
+],
+"missing": [],
+"sig": "a828b85d74",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "a828b85d74-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ChloeSkin6.png"
+],
+"char": "chloe",
+"skinNo": 6,
+"skin": "포근포근 크리스마스",
+"charLabel": "클로에"
+},
+{
+"cat": "standing/miroskin3",
+"name": "miroskin3",
+"group": "apostle",
+"sub": "",
+"label": "스킨 3 (미로)",
+"version": "4.1.08",
+"pngs": [
+"MiroSkin3.png"
+],
+"missing": [],
+"sig": "7f1c5b848a",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "7f1c5b848a-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"MiroSkin3.png"
+],
+"char": "miro",
+"skinNo": 3,
+"skin": "스킨 3",
+"charLabel": "미로"
+},
+{
+"cat": "ingame/hero/miroskin3",
+"name": "miroskin3",
+"group": "battle",
+"sub": "",
+"label": "스킨 3 (미로)",
+"version": "4.1.08",
+"pngs": [
+"MiroSkin3.png"
+],
+"missing": [],
+"sig": "438fd76510",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "438fd76510-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"MiroSkin3.png"
+],
+"char": "miro",
+"skinNo": 3,
+"skin": "스킨 3",
+"charLabel": "미로"
+},
+{
+"cat": "standing/rohnemayorskin3",
+"name": "rohnemayorskin3",
+"group": "apostle",
+"sub": "",
+"label": "스킨 3 (로네(시장))",
+"version": "4.1.08",
+"pngs": [
+"RohneMayorSkin3.png"
+],
+"missing": [],
+"sig": "3c501a18b9",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "3c501a18b9-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"RohneMayorSkin3.png"
+],
+"char": "rohnemayor",
+"skinNo": 3,
+"skin": "스킨 3",
+"charLabel": "로네(시장)"
+},
+{
+"cat": "ingame/hero/rohnemayorskin3",
+"name": "rohnemayorskin3",
+"group": "battle",
+"sub": "",
+"label": "스킨 3 (로네(시장))",
+"version": "4.1.08",
+"pngs": [
+"RohneMayorSkin3.png"
+],
+"missing": [],
+"sig": "d0cbc5eb9f",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "d0cbc5eb9f-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"RohneMayorSkin3.png"
+],
+"char": "rohnemayor",
+"skinNo": 3,
+"skin": "스킨 3",
+"charLabel": "로네(시장)"
+},
+{
+"cat": "standing/sparrotskin2",
+"name": "sparrotskin2",
+"group": "apostle",
+"sub": "",
+"label": "굴뚝 위에 깜짝 손님 (스패럿)",
+"version": "4.1.08",
+"pngs": [
+"SparrotSkin2.png"
+],
+"missing": [],
+"sig": "949a523b27",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "949a523b27-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"SparrotSkin2.png"
+],
+"char": "sparrot",
+"skinNo": 2,
+"skin": "굴뚝 위에 깜짝 손님",
+"charLabel": "스패럿"
+},
+{
+"cat": "ingame/hero/sparrotskin2",
+"name": "sparrotskin2",
+"group": "battle",
+"sub": "",
+"label": "굴뚝 위에 깜짝 손님 (스패럿)",
+"version": "4.1.08",
+"pngs": [
+"SparrotSkin2.png"
+],
+"missing": [],
+"sig": "a95af3dd89",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "a95af3dd89-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"SparrotSkin2.png"
+],
+"char": "sparrot",
+"skinNo": 2,
+"skin": "굴뚝 위에 깜짝 손님",
+"charLabel": "스패럿"
+},
+{
+"cat": "outgame/viewer/miromirrorskin3",
+"name": "miromirrorskin3",
+"group": "other",
+"sub": "새로 추가됨",
+"label": "미로 거울 스킨 3",
+"version": "4.1.08",
+"pngs": [
+"MiroMirrorSkin3.png"
+],
+"missing": [],
+"sig": "6724f0f035",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "6724f0f035-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"MiroMirrorSkin3.png"
+]
+},
+{
+"cat": "standing/younguinew",
+"name": "younguinew",
+"group": "npc",
+"sub": "",
+"label": "어린 우이 (신규)",
+"version": "4.1.08",
+"pngs": [
+"YoungUiNew.png"
+],
+"missing": [],
+"sig": "178cb12473",
+"gz": true,
+"thumb": true,
+"added": 1798131613,
+"v": "178cb12473-6b2d4f9d",
+"source": "trickcalrevive-viewer",
+"wl": [
+"YoungUiNew.png"
+]
 }
 ],
-"generated": 1798095331,
-"count": 298,
-"version": "0b0d4524eeb2"
+"generated": 1798131652,
+"count": 310,
+"version": "14a5376d1338"
 }

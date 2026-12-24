@@ -1,0 +1,729 @@
+SparrotSkin2.png
+	size: 2048, 780
+	filter: Linear, Linear
+	pma: true
+Ball_L
+	bounds: 573, 115, 73, 65
+Ball_L_1
+	bounds: 1198, 20, 43, 26
+Ball_R
+	bounds: 1977, 107, 69, 64
+	offsets: 0, 1, 69, 65
+Ball_R_1
+	bounds: 1740, 751, 33, 27
+Blush
+	bounds: 68, 68, 55, 43
+Chimney_Snow_1
+	bounds: 745, 482, 302, 67
+Chimney_Snow_2
+	bounds: 2004, 245, 42, 72
+Chimney_Snow_3
+	bounds: 1753, 32, 57, 50
+Chimney_Snow_4
+	bounds: 1716, 57, 33, 60
+	rotate: 90
+Cracker_1
+	bounds: 1360, 196, 75, 46
+	offsets: 0, 0, 76, 46
+Cracker_1_Line_Broken
+	bounds: 1372, 2, 73, 45
+	rotate: 180
+Cracker_1_Line_Broken_1
+	bounds: 1246, 430, 24, 25
+Cracker_1_Line_Broken_2
+	bounds: 910, 25, 53, 25
+Cracker_2
+	bounds: 1819, 20, 55, 34
+	offsets: 0, 0, 55, 37
+Cracker_2_Line_Broken
+	bounds: 1728, 610, 8, 11
+Cracker_3_Line_Broken
+	bounds: 1728, 610, 8, 11
+Cracker_3
+	bounds: 754, 551, 29, 31
+Cracker_Line_Fine
+	bounds: 1209, 749, 15, 9
+Dark
+	bounds: 151, 108, 63, 50
+EyeBody_L_Angry
+	bounds: 777, 66, 55, 42
+EyeBody_L_Blank
+	bounds: 971, 44, 50, 37
+EyeBody_L_Cry
+	bounds: 1317, 63, 48, 40
+EyeBody_L_Dance
+	bounds: 1111, 42, 48, 38
+	rotate: 90
+EyeBody_L_Sad
+	bounds: 1111, 42, 48, 38
+	rotate: 90
+EyeBody_L_Dance_Star
+	bounds: 1861, 116, 27, 26
+EyeBody_L_Dance_Star_White
+	bounds: 1861, 162, 27, 26
+EyeBody_R_Angry
+	bounds: 760, 37, 57, 27
+EyeBody_R_Blank
+	bounds: 180, 26, 45, 32
+EyeBody_R_Cry
+	bounds: 1876, 33, 47, 37
+	rotate: 90
+EyeBody_R_Dance
+	bounds: 1151, 30, 45, 38
+EyeBody_R_Sad
+	bounds: 1151, 30, 45, 38
+EyeBody_R_Dance_Star
+	bounds: 107, 253, 27, 26
+EyeBody_R_Dance_Star_White
+	bounds: 248, 298, 27, 26
+EyeBody_R_Idle
+	bounds: 638, 24, 44, 32
+EyeBrow_L_Angry
+	bounds: 259, 326, 27, 30
+EyeBrow_L_Happy
+	bounds: 1348, 21, 32, 21
+EyeBrow_L_Sad
+	bounds: 79, 21, 27, 20
+EyeBrow_L_SoSo
+	bounds: 1643, 229, 30, 19
+EyeBrow_R_Angry
+	bounds: 50, 21, 27, 20
+EyeBrow_R_Happy
+	bounds: 1497, 372, 26, 25
+EyeBrow_R_Sad
+	bounds: 1938, 205, 22, 25
+EyeBrow_R_SoSo
+	bounds: 435, 22, 27, 20
+EyeCore_L_Idle
+	bounds: 1816, 436, 31, 25
+EyeCore_R_Idle
+	bounds: 410, 339, 26, 19
+EyeLashe_L_1_1_Idle
+	bounds: 38, 400, 86, 39
+	offsets: 0, 0, 86, 46
+EyeLashe_L_1_2_Idle
+	bounds: 918, 555, 23, 15
+EyeLashe_L_1_3_Idle
+	bounds: 934, 628, 20, 24
+	offsets: 0, 1, 20, 25
+EyeLashe_L_1_Blank
+	bounds: 1046, 58, 63, 32
+EyeLashe_L_1_Close
+	bounds: 915, 121, 77, 45
+EyeLashe_L_1_Dance
+	bounds: 1699, 26, 44, 29
+EyeLashe_L_1_Frown
+	bounds: 458, 74, 56, 44
+EyeLashe_L_1_Happy
+	bounds: 971, 83, 73, 34
+EyeLashe_L_1_Sad
+	bounds: 1066, 92, 88, 30
+EyeLashe_L_1_Smile
+	bounds: 1780, 89, 75, 37
+EyeLashe_L_2_Idle
+	bounds: 748, 638, 52, 14
+EyeLashe_L_2_Sad
+	bounds: 1132, 764, 47, 14
+EyeLashe_L_3_Idle
+	bounds: 2, 608, 27, 25
+EyeLashe_L_4_Idle
+	bounds: 907, 644, 13, 8
+EyeLashe_R_1_1_Idle
+	bounds: 1546, 22, 78, 21
+	offsets: 0, 5, 78, 30
+EyeLashe_R_1_2_Idle
+	bounds: 1632, 766, 23, 12
+EyeLashe_R_1_3_Idle
+	bounds: 984, 761, 15, 17
+EyeLashe_R_1_Blank
+	bounds: 513, 632, 55, 20
+EyeLashe_R_1_Close
+	bounds: 50, 43, 72, 23
+EyeLashe_R_1_Dance
+	bounds: 806, 323, 30, 37
+EyeLashe_R_1_Frown
+	bounds: 193, 60, 52, 40
+EyeLashe_R_1_Happy
+	bounds: 125, 72, 66, 34
+EyeLashe_R_1_Sad
+	bounds: 953, 440, 74, 40
+EyeLashe_R_1_Smile
+	bounds: 1367, 44, 68, 24
+EyeLashe_R_2_Idle
+	bounds: 1029, 462, 39, 18
+EyeLashe_R_2_Sad
+	bounds: 1483, 616, 37, 19
+EyeLashe_R_3_Idle
+	bounds: 42, 761, 39, 17
+EyeLashe_R_4_Idle
+	bounds: 1685, 615, 10, 9
+EyeLid_L_Angry
+	bounds: 1221, 560, 18, 17
+EyeLid_L_Close
+	bounds: 1605, 762, 25, 16
+EyeLid_L_Happy
+	bounds: 991, 554, 16, 16
+EyeLid_L_Idle
+	bounds: 1750, 553, 23, 19
+EyeLid_L_Sad
+	bounds: 1636, 593, 24, 16
+EyeLid_L_Smile
+	bounds: 1181, 760, 35, 18
+EyeLid_R_Angry
+	bounds: 1663, 496, 23, 9
+EyeLid_R_Happy
+	bounds: 1967, 719, 24, 8
+EyeLid_R_Sad
+	bounds: 482, 644, 27, 8
+EyeLid_R_Smile
+	bounds: 1881, 768, 33, 10
+EyeLight_L_2
+	bounds: 1113, 767, 14, 11
+EyeLight_L_Dance
+	bounds: 1844, 566, 16, 12
+EyeLight_L_Idle
+	bounds: 1556, 741, 13, 10
+EyeLight_R_2
+	bounds: 570, 641, 13, 11
+EyeLight_R_Dance
+	bounds: 352, 510, 18, 13
+EyeLight_R_Idle
+	bounds: 2032, 718, 12, 9
+Eyebody_L_Idle
+	bounds: 2, 41, 46, 40
+Eyelid_R_Close
+	bounds: 802, 644, 26, 8
+Eyelid_R_Idle
+	bounds: 1256, 770, 32, 8
+Hand_L_FourBack
+	bounds: 990, 168, 85, 53
+Hand_L_Idle
+	bounds: 994, 119, 70, 47
+Hand_L_Pick
+	bounds: 1346, 105, 59, 55
+Hand_R_Angry
+	bounds: 1077, 128, 53, 75
+Hand_R_Angry_2
+	bounds: 1726, 147, 66, 64
+Hand_R_Angry_2_Cover
+	bounds: 916, 52, 53, 37
+Hand_R_Chin
+	bounds: 683, 158, 61, 69
+Hand_R_Cracker_Down
+	bounds: 174, 160, 67, 69
+Hand_R_Cracker_Up
+	bounds: 1650, 26, 47, 33
+	offsets: 19, 16, 66, 59
+Hand_R_Fist
+	bounds: 1794, 128, 60, 65
+	rotate: 90
+Hand_R_Four
+	bounds: 1643, 169, 81, 57
+Hand_R_Four_B
+	bounds: 1272, 435, 81, 57
+Hand_R_Idle
+	bounds: 852, 133, 61, 65
+Hand_R_Joint
+	bounds: 216, 102, 56, 56
+Hand_R_Shrug
+	bounds: 1116, 205, 81, 69
+	rotate: 90
+Hand_R_V
+	bounds: 89, 113, 60, 60
+Head_Color
+	bounds: 1737, 566, 212, 197
+	offsets: 21, 10, 286, 232
+	rotate: 270
+Head_Line
+	bounds: 358, 453, 219, 199
+	offsets: 21, 8, 286, 232
+Mouth_Angry
+	bounds: 2, 83, 64, 39
+Mouth_Angry_2
+	bounds: 700, 62, 58, 37
+Mouth_Close
+	bounds: 1304, 417, 34, 16
+Mouth_Eat
+	bounds: 1658, 378, 36, 17
+Mouth_Fool
+	bounds: 1700, 374, 48, 24
+Mouth_Happy
+	bounds: 125, 37, 53, 33
+Mouth_Happy_2
+	bounds: 464, 35, 49, 37
+Mouth_Happy_3
+	bounds: 1599, 38, 49, 37
+Mouth_Ilde
+	bounds: 700, 27, 44, 33
+Mouth_O
+	bounds: 1261, 197, 39, 27
+Mouth_Piece_Eat
+	bounds: 651, 506, 15, 14
+Mouth_Sad
+	bounds: 1528, 292, 44, 23
+Mouth_Smile
+	bounds: 965, 20, 35, 22
+Mouth_w
+	bounds: 839, 461, 42, 19
+Neck
+	bounds: 848, 551, 34, 21
+	offsets: 2, 0, 36, 21
+Panic
+	bounds: 1209, 95, 51, 59
+Parrot_1_Beak_1
+	bounds: 2026, 321, 20, 25
+Parrot_1_Beak_2
+	bounds: 337, 17, 21, 27
+Parrot_1_Eye_Brow_L_Angry
+	bounds: 1935, 637, 9, 12
+Parrot_1_Eye_Brow_L_Idle
+	bounds: 951, 618, 9, 10
+Parrot_1_Eye_Brow_R_Angry
+	bounds: 1280, 623, 8, 12
+Parrot_1_Eye_Brow_R_Idle
+	bounds: 376, 749, 8, 9
+Parrot_1_Eye_L_Engry
+	bounds: 954, 731, 14, 17
+Parrot_1_Eye_L_Idle
+	bounds: 523, 499, 11, 15
+Parrot_1_Eye_L_Sad
+	bounds: 341, 588, 15, 18
+Parrot_1_Eye_L_Surprise
+	bounds: 367, 760, 17, 18
+Parrot_1_Eye_R_Engry
+	bounds: 329, 495, 10, 16
+Parrot_1_Eye_R_Idle
+	bounds: 2037, 615, 9, 15
+Parrot_1_Eye_R_Sad
+	bounds: 1441, 508, 11, 19
+Parrot_1_Eye_R_Surprise
+	bounds: 1726, 644, 10, 17
+Parrot_1_Head
+	bounds: 516, 51, 53, 55
+	rotate: 270
+Parrot_1_Head_White
+	bounds: 1993, 54, 53, 55
+	rotate: 180
+Parrot_2_Beak_1
+	bounds: 1934, 651, 20, 31
+Parrot_2_Beak_2
+	bounds: 1441, 529, 16, 25
+Parrot_2_Eye_Brow_Angry
+	bounds: 830, 643, 10, 9
+Parrot_2_Eye_Brow_Idle
+	bounds: 1727, 770, 10, 8
+Parrot_2_Eye_Engry
+	bounds: 1275, 545, 13, 13
+Parrot_2_Eye_Idle
+	bounds: 1752, 740, 12, 10
+Parrot_2_Eye_Sad
+	bounds: 254, 523, 17, 15
+Parrot_2_Eye_Surprise
+	bounds: 1804, 521, 15, 14
+Parrot_2_Head
+	bounds: 1441, 614, 40, 43
+	offsets: 0, 3, 56, 46
+Parrot_2_Head_White
+	bounds: 819, 17, 52, 46
+	offsets: 0, 0, 56, 46
+Parrot_2_Tongue
+	bounds: 538, 616, 23, 14
+S2_Arm_L_1
+	bounds: 272, 130, 84, 84
+S2_Arm_L_2
+	bounds: 2, 124, 81, 85
+	rotate: 90
+S2_Arm_L_Joint_1
+	bounds: 403, 80, 53, 53
+S2_Arm_R_1
+	bounds: 472, 114, 78, 76
+	rotate: 180
+S2_Arm_R_2
+	bounds: 273, 504, 96, 80
+S2_Bag_B_1
+	bounds: 277, 355, 178, 152
+S2_Bag_B_1_Fold
+	bounds: 536, 392, 161, 152
+	rotate: 180
+S2_Bag_B_2
+	bounds: 2, 499, 383, 279
+S2_Bag_F_B
+	bounds: 1432, 77, 59, 77
+S2_Bag_F_F
+	bounds: 1370, 70, 44, 82
+	rotate: 90
+S2_Belt
+	bounds: 852, 91, 117, 28
+S2_Body
+	bounds: 1645, 383, 137, 169
+	rotate: 90
+S2_Chimney
+	bounds: 1290, 494, 284, 149
+	rotate: 90
+S2_Clothes_Outer_1
+	bounds: 1546, 128, 118, 39
+S2_Clothes_Outer_Ac_L
+	bounds: 716, 253, 33, 27
+S2_Clothes_Outer_Ac_R
+	bounds: 227, 22, 33, 21
+S2_Clothes_Outer_L_B
+	bounds: 573, 52, 64, 32
+S2_Clothes_Outer_L_F_1
+	bounds: 834, 60, 78, 30
+S2_Clothes_Outer_L_F_2
+	bounds: 1469, 186, 40, 41
+S2_Clothes_Outer_R
+	bounds: 1350, 337, 43, 52
+	rotate: 90
+S2_Collar_L
+	bounds: 1536, 40, 60, 49
+S2_Collar_R
+	bounds: 1662, 576, 37, 41
+S2_Elbow_L_Joint
+	bounds: 1666, 110, 57, 57
+S2_Elbow_R_Joint
+	bounds: 661, 101, 57, 55
+S2_Hair_B
+	bounds: 954, 545, 334, 233
+S2_Hair_B_L_1
+	bounds: 1811, 463, 235, 267
+S2_Hair_B_L_1_S_1
+	bounds: 1801, 45, 84, 58
+	rotate: 180
+S2_Hair_B_L_1_S_2
+	bounds: 247, 32, 52, 95
+	rotate: 90
+S2_Hair_B_L_2
+	bounds: 393, 309, 149, 146
+	rotate: 180
+S2_Hair_B_L_Ac_C
+	bounds: 1926, 706, 19, 24
+S2_Hair_B_L_Ac_L
+	bounds: 439, 213, 27, 26
+S2_Hair_B_L_Ac_R
+	bounds: 1355, 457, 30, 35
+S2_Hair_B_R_1
+	bounds: 261, 198, 102, 95
+S2_Hair_B_R_2
+	bounds: 1275, 345, 148, 200
+	rotate: 90
+S2_Hair_B_R_2_S_1
+	bounds: 2, 419, 93, 114
+S2_Hair_B_R_2_S_2
+	bounds: 178, 366, 37, 52
+S2_Hair_B_R_3
+	bounds: 1767, 259, 135, 83
+	rotate: 180
+S2_Hair_F_1_B
+	bounds: 2, 274, 87, 132
+	rotate: 270
+S2_Hair_F_1_F
+	bounds: 546, 86, 56, 114
+	rotate: 270
+S2_Hair_F_2
+	bounds: 1886, 139, 51, 123
+	rotate: 180
+S2_Hair_F_3
+	bounds: 1427, 209, 80, 145
+	rotate: 90
+S2_Hair_F_4
+	bounds: 1003, 298, 132, 101
+	rotate: 270
+S2_Hair_S_L_B
+	bounds: 1936, 400, 110, 168
+	rotate: 180
+S2_Hair_S_L_F_1
+	bounds: 1500, 139, 66, 98
+S2_Hair_S_L_F_2
+	bounds: 2, 328, 137, 168
+	rotate: 90
+S2_Hair_S_L_F_3
+	bounds: 544, 311, 102, 156
+	rotate: 90
+S2_Hair_S_R_B_1
+	bounds: 1132, 119, 76, 84
+	rotate: 180
+S2_Hair_S_R_B_2
+	bounds: 1104, 288, 95, 83
+S2_Hair_S_R_B_Ac_C
+	bounds: 593, 247, 20, 24
+S2_Hair_S_R_B_Ac_L
+	bounds: 1929, 388, 34, 33
+S2_Hair_S_R_B_Ac_R
+	bounds: 2018, 574, 28, 37
+S2_Hair_S_R_F_1
+	bounds: 1697, 509, 109, 132
+S2_Hair_S_R_F_2
+	bounds: 397, 135, 80, 101
+	rotate: 180
+S2_Hair_S_R_F_2_B
+	bounds: 1496, 310, 105, 160
+	rotate: 90
+S2_Hand_L_Joint
+	bounds: 720, 101, 55, 55
+S2_Hand_R_Idle_Fingers
+	bounds: 645, 58, 41, 53
+	rotate: 90
+S2_Hand_R_Idle_Palm
+	bounds: 343, 48, 60, 58
+	rotate: 270
+S2_Hand_R_Idle_Thumb_B
+	bounds: 425, 360, 25, 35
+S2_Hand_R_Idle_Thumb_F
+	bounds: 954, 750, 28, 28
+S2_Hat_1_B
+	bounds: 1441, 506, 306, 106
+	offsets: 256, 631, 982, 1122
+S2_Hat_1_F
+	bounds: 1030, 371, 290, 90
+	offsets: 257, 659, 982, 1122
+S2_Hat_2
+	bounds: 1208, 295, 295, 113
+	offsets: 329, 656, 982, 1122
+S2_Hat_2_Ac_1
+	bounds: 1262, 68, 53, 46
+S2_Hat_2_Ac_2
+	bounds: 1776, 190, 122, 67
+S2_Hat_3_B
+	bounds: 1441, 605, 312, 173
+	offsets: 350, 633, 982, 1122
+S2_Hat_3_F
+	bounds: 29, 417, 302, 121
+	offsets: 309, 712, 982, 1122
+S2_Hat_4
+	bounds: 333, 175, 79, 88
+	offsets: 522, 781, 982, 1122
+	rotate: 90
+S2_Head_Shadow_1
+	bounds: 1457, 397, 202, 137
+	offsets: 0, 0, 222, 140
+S2_Horn_L
+	bounds: 1771, 324, 155, 163
+	offsets: 504, 762, 982, 1122
+	rotate: 90
+S2_Horn_L_Tape
+	bounds: 1779, 536, 65, 43
+	offsets: 498, 767, 982, 1122
+S2_Horn_R
+	bounds: 843, 326, 154, 164
+	offsets: 210, 718, 982, 1122
+	rotate: 90
+S2_Knee_L
+	bounds: 2, 750, 38, 28
+S2_Knee_L_Spread
+	bounds: 1235, 344, 38, 29
+S2_Knee_R
+	bounds: 137, 307, 40, 30
+S2_Leg_L_1
+	bounds: 828, 200, 92, 89
+S2_Leg_L_1_Joint
+	bounds: 949, 243, 82, 82
+S2_Leg_L_1_Spread
+	bounds: 1306, 208, 98, 94
+	rotate: 180
+S2_Leg_L_2
+	bounds: 1903, 227, 92, 98
+	rotate: 270
+S2_Leg_L_2_Joint
+	bounds: 918, 171, 70, 70
+S2_Leg_L_2_Spread
+	bounds: 1399, 253, 99, 101
+	rotate: 270
+S2_Leg_L_2_Spread_Joint
+	bounds: 100, 175, 72, 72
+S2_Leg_R_1
+	bounds: 1033, 223, 73, 81
+	rotate: 90
+S2_Leg_R_1_Joint
+	bounds: 1574, 250, 82, 82
+S2_Leg_R_2
+	bounds: 1658, 297, 75, 115
+	rotate: 90
+S2_Leg_R_2_Joint
+	bounds: 1568, 175, 73, 73
+S2_P1_Body
+	bounds: 1275, 116, 71, 69
+	offsets: 0, 0, 72, 69
+	rotate: 270
+S2_P1_Head
+	bounds: 2, 534, 55, 66
+S2_P1_Horn_L
+	bounds: 1208, 48, 42, 45
+S2_P1_Horn_R
+	bounds: 1252, 28, 38, 41
+	rotate: 90
+S2_P1_Wing_L_1
+	bounds: 1241, 558, 47, 58
+	rotate: 180
+S2_P1_Wing_L_2
+	bounds: 1887, 90, 61, 88
+	rotate: 90
+S2_P1_Wing_R_1
+	bounds: 779, 434, 46, 60
+	rotate: 90
+S2_P1_Wing_R_2
+	bounds: 247, 68, 87, 52
+S2_P2_Body
+	bounds: 1598, 77, 67, 51
+S2_P2_Body_F
+	bounds: 460, 454, 32, 26
+	offsets: 0, 0, 33, 26
+S2_P2_Head
+	bounds: 1295, 14, 47, 51
+	rotate: 90
+S2_P2_Horn_L
+	bounds: 1951, 28, 40, 41
+	rotate: 90
+S2_P2_Horn_R
+	bounds: 1556, 753, 47, 25
+S2_P2_Wing_L
+	bounds: 490, 414, 44, 90
+S2_P2_Wing_R
+	bounds: 667, 483, 77, 39
+S2_Ribbon_Ac
+	bounds: 243, 168, 40, 40
+S2_Ribbon_B_L
+	bounds: 1049, 471, 47, 74
+S2_Ribbon_B_R
+	bounds: 1915, 66, 54, 71
+	rotate: 90
+S2_Ribbon_F_L
+	bounds: 400, 40, 38, 62
+	rotate: 90
+S2_Ribbon_F_R
+	bounds: 936, 557, 53, 57
+S2_Roof
+	bounds: 386, 654, 566, 124
+S2_Shoe_L
+	bounds: 2, 205, 99, 67
+S2_Shoe_L_Spread
+	bounds: 1677, 227, 99, 69
+S2_Shoe_R
+	bounds: 1195, 226, 95, 70
+	rotate: 180
+S2_Shoulder_L
+	bounds: 1505, 28, 40, 56
+	offsets: 8, 0, 48, 56
+S2_Shoulder_R_Joint
+	bounds: 1725, 92, 53, 53
+S2_Skirt_Inner_F_Idle
+	bounds: 1071, 428, 217, 129
+S2_Skirt_Inner_Spread
+	bounds: 562, 521, 226, 131
+S2_Skirt_Outer_1_Idle
+	bounds: 750, 164, 71, 100
+	rotate: 90
+S2_Skirt_Outer_1_Idle_F
+	bounds: 335, 93, 67, 81
+	offsets: 0, 0, 71, 100
+S2_Skirt_Outer_2_Idle
+	bounds: 135, 231, 73, 114
+	rotate: 90
+S2_Skirt_Outer_3_Idle
+	bounds: 575, 157, 85, 106
+	rotate: 90
+S2_Skirt_Outer_4_Idle
+	bounds: 1439, 33, 65, 48
+S2_Skirt_Outer_4_Idle_F
+	bounds: 360, 16, 54, 40
+	offsets: 0, 0, 65, 48
+S2_Skirt_Outer_Spread_1
+	bounds: 1441, 711, 67, 113
+	rotate: 270
+S2_Skirt_Outer_Spread_2
+	bounds: 364, 239, 68, 114
+	rotate: 90
+S2_Skirt_Outer_Spread_3
+	bounds: 468, 169, 85, 107
+	rotate: 270
+S2_Skirt_Outer_Spread_4
+	bounds: 1939, 156, 85, 107
+	rotate: 90
+S2_Sleeve_L
+	bounds: 498, 235, 93, 93
+	rotate: 180
+S2_Sleeve_L_Idle
+	bounds: 690, 280, 110, 93
+S2_Sleeve_R
+	bounds: 612, 232, 102, 94
+	rotate: 180
+S2_Sleeve_R_Idle
+	bounds: 838, 281, 106, 109
+	rotate: 90
+S2_Tail_1
+	bounds: 701, 229, 147, 92
+S2_Tail_2
+	bounds: 253, 269, 165, 108
+	rotate: 180
+S2_Tail_3
+	bounds: 1177, 156, 70, 97
+	rotate: 270
+S2_Tail_Ac_1
+	bounds: 355, 570, 13, 13
+S2_Tail_Ac_2
+	bounds: 2, 736, 12, 12
+S2_Tail_Ac_4
+	bounds: 508, 22, 128, 27
+S2_Tail_Ac_5
+	bounds: 922, 254, 23, 25
+S2_Wing_L_1
+	bounds: 785, 551, 161, 101
+S2_Wing_L_2
+	bounds: 697, 360, 177, 120
+S2_Wing_L_Ac_1
+	bounds: 1023, 26, 30, 46
+	rotate: 90
+S2_Wing_L_Ac_2
+	bounds: 1915, 18, 30, 46
+S2_Wing_L_Ac_3
+	bounds: 1156, 70, 50, 47
+S2_Wing_L_Ac_4
+	bounds: 1666, 61, 48, 47
+S2_Wing_L_Ac_5
+	bounds: 1419, 76, 178, 98
+S2_Wing_R_1
+	bounds: 179, 306, 126, 120
+	rotate: 270
+S2_Wing_R_2
+	bounds: 1877, 308, 160, 86
+S2_Wing_R_Ac_1
+	bounds: 1922, 732, 30, 46
+S2_Wing_R_Ac_2
+	bounds: 1994, 16, 34, 36
+S2_Wing_R_Ac_3
+	bounds: 1071, 20, 34, 36
+S2_Wing_R_Ac_4
+	bounds: 1304, 162, 212, 79
+	rotate: 180
+Snow_fx
+	bounds: 1447, 18, 23, 21
+Steam
+	bounds: 792, 110, 58, 56
+Sweat_1
+	bounds: 577, 546, 14, 21
+Sweat_2
+	bounds: 1929, 685, 15, 19
+Sweat_3
+	bounds: 897, 553, 19, 16
+Tail
+	bounds: 1223, 704, 74, 65
+	rotate: 90
+Tear_L_1
+	bounds: 1831, 303, 25, 19
+Tear_L_2
+	bounds: 1107, 19, 23, 21
+Tear_L_2_Full
+	bounds: 586, 288, 23, 21
+Tear_R_1
+	bounds: 1201, 297, 23, 21
+Tear_R_2
+	bounds: 1406, 360, 20, 21
+Tear_R_2_Full
+	bounds: 1098, 522, 20, 21
+Tongue
+	bounds: 56, 531, 26, 35
+Twinkle_1
+	bounds: 1960, 729, 49, 82
+	rotate: 90
+Twinkle_2
+	bounds: 872, 20, 36, 38
