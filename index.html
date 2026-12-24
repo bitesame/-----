@@ -363,6 +363,13 @@ async function loadImg(file){
   return await new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error('이미지를 읽을 수 없습니다: ' + file.name)); i.src = url; });
 }
 
+// 텍스처가 atlas 에 적힌 크기와 다르면(예: 절반 크기로 줄여 배포된 파일) 메시가 깨지므로 atlas 크기에 맞춰 늘림
+async function fitPage(bmp, p){
+  if (!p.width || !p.height || (bmp.width === p.width && bmp.height === p.height)) return bmp;
+  const c = document.createElement('canvas'); c.width = p.width; c.height = p.height;
+  const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(bmp, 0, 0, p.width, p.height);
+  try { return await createImageBitmap(c, {premultiplyAlpha: 'none', colorSpaceConversion: 'none'}); } catch (e) { return c; }
+}
 /* ---------- 불러오기 ---------- */
 // skel + atlas + 이미지 파일 → SkeletonData (텍스처는 병렬 디코딩)
 async function buildSkeletonData(sk, at, imgs){
@@ -371,7 +378,7 @@ async function buildSkeletonData(sk, at, imgs){
   const bmps = await Promise.all(atlas.pages.map(p => {
     const im = imgs.find(x => x.name === p.name) || imgs.find(x => x.name.toLowerCase() === p.name.toLowerCase());
     if (!im) throw new Error('atlas가 요구하는 이미지가 없습니다: ' + p.name);
-    return loadImg(im);
+    return loadImg(im).then(b => fitPage(b, p));
   }));
   atlas.pages.forEach((p, i) => {
     const bmp = bmps[i], mip = isGL2 || (isPot(bmp.width) && isPot(bmp.height));
