@@ -1681,7 +1681,7 @@ function libRender(){
         const allNA = c.v.every(i => i.unavailable);
         t.className = 'tile' + (c.k === LIB.curChar ? ' cur' : '') + (allNA ? ' na' : '');
         const nOn = c.v.reduce((a, i) => a + onScreen(i).length, 0);
-        t.title = `${c.label}${m.race ? ` · ${m.race}${m.pers ? ' · ' + m.pers : ''} · ${m.star}성 · ${m.role}` : ''}`;
+        t.title = [c.label, m.race, m.pers, m.star ? m.star + '성' : '', m.role].filter(Boolean).join(' · ');
         t.innerHTML = thumbImg(c.v[0]) +
           `<span class="tn">${esc(c.label)}</span>` + (m.star ? `<span class="ts">${'★'.repeat(m.star)}</span>` : '') + (nOn ? `<span class="on">${nOn}</span>` : '') + (allNA ? '<span class="nab">볼 수 없음</span>' : '');
         t.onclick = () => { LIB.curChar = c.k; libOpen(c.v[0]); L.scrollTop = 0; };
@@ -1741,7 +1741,7 @@ function charCard(c){
   const esc = s => String(s).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
   const m = c.v[0], d = document.createElement('div');
   d.className = 'li cur card';
-  const tags = m.race ? `${m.race}${m.pers ? ' · ' + m.pers : ''} · ${'★'.repeat(m.star || 0)} ${m.star}성 · ${m.role} · ${m.pos || ''}` : '';
+  const tags = [m.race, m.pers, m.star ? '★'.repeat(m.star) + ' ' + m.star + '성' : '', m.role, m.pos].filter(Boolean).join(' · ');
   d.innerHTML = `<div style="display:flex;gap:8px;align-items:center">${thumbImg(m)}<div style="min-width:0"><b>${esc(c.label)}</b><small>${esc(tags)}${tags ? ' · ' : ''}스킨 ${c.v.length - 1}개</small></div></div>`;
   const box = document.createElement('div'); box.className = 'skins';
   for (const it of c.v){
