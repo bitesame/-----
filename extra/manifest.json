@@ -410,27 +410,6 @@
 "charLabel": "리코타"
 },
 {
-"cat": "standing/arel",
-"name": "arel",
-"group": "npc",
-"sub": "",
-"label": "Arel",
-"version": "4.1.08",
-"pngs": [
-"Arel.png"
-],
-"missing": [],
-"sig": "76a42b88b8",
-"gz": true,
-"thumb": true,
-"added": 1796986509,
-"v": "76a42b88b8-6b1bd68d",
-"source": "trickcalrevive-viewer",
-"wl": [
-"Arel.png"
-]
-},
-{
 "cat": "outgame/viewer/anchor",
 "name": "anchor",
 "group": "other",
@@ -935,18 +914,6 @@
 "wl": [
 "FigureXL62.png"
 ]
-},
-{
-"cat": "outgame/collections/figurel16",
-"name": "figurel16",
-"group": "furniture",
-"sub": "",
-"label": "신중한 리츠 피규어",
-"pngs": [],
-"missing": [],
-"unavailable": true,
-"reason": "받기 실패: json 형식 skel",
-"added": 1797418323
 },
 {
 "cat": "outgame/garden",
@@ -7411,9 +7378,700 @@
 "wl": [
 "YoungUiNew.png"
 ]
+},
+{
+"cat": "ingame/hero/arel",
+"name": "arel",
+"group": "battle",
+"sub": "",
+"label": "아렐",
+"version": "4.1.08",
+"pngs": [
+"Arel.png"
+],
+"missing": [],
+"sig": "07c262de8d",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "07c262de8d-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Arel.png"
+],
+"char": "arel",
+"skinNo": 0,
+"skin": "기본",
+"charLabel": "아렐"
+},
+{
+"cat": "standing/arelskin1",
+"name": "arelskin1",
+"group": "apostle",
+"sub": "",
+"label": "스킨 1 (아렐)",
+"version": "4.1.08",
+"pngs": [
+"ArelSkin1.png"
+],
+"missing": [],
+"sig": "cc9912f7f6",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "cc9912f7f6-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ArelSkin1.png"
+],
+"char": "arel",
+"skinNo": 1,
+"skin": "스킨 1",
+"charLabel": "아렐"
+},
+{
+"cat": "ingame/hero/arelskin1",
+"name": "arelskin1",
+"group": "battle",
+"sub": "",
+"label": "스킨 1 (아렐)",
+"version": "4.1.08",
+"pngs": [
+"ArelSkin1.png"
+],
+"missing": [],
+"sig": "8aa8fa79c3",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "8aa8fa79c3-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ArelSkin1.png"
+],
+"char": "arel",
+"skinNo": 1,
+"skin": "스킨 1",
+"charLabel": "아렐"
+},
+{
+"cat": "standing/arelskin2",
+"name": "arelskin2",
+"group": "apostle",
+"sub": "",
+"label": "스킨 2 (아렐)",
+"version": "4.1.08",
+"pngs": [
+"ArelSkin2.png"
+],
+"missing": [],
+"sig": "91fa666a04",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "91fa666a04-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ArelSkin2.png"
+],
+"char": "arel",
+"skinNo": 2,
+"skin": "스킨 2",
+"charLabel": "아렐"
+},
+{
+"cat": "ingame/hero/arelskin2",
+"name": "arelskin2",
+"group": "battle",
+"sub": "",
+"label": "스킨 2 (아렐)",
+"version": "4.1.08",
+"pngs": [
+"ArelSkin2.png"
+],
+"missing": [],
+"sig": "6f7d54c960",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "6f7d54c960-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ArelSkin2.png"
+],
+"char": "arel",
+"skinNo": 2,
+"skin": "스킨 2",
+"charLabel": "아렐"
+},
+{
+"cat": "standing/crepeskin4",
+"name": "crepeskin4",
+"group": "npc",
+"sub": "",
+"label": "스킨 4 (크레페)",
+"version": "4.1.24",
+"pngs": [
+"CrepeSkin4.png"
+],
+"missing": [],
+"sig": "bc9694375e",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "bc9694375e-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"CrepeSkin4.png"
+]
+},
+{
+"cat": "ingame/hero/kidianskin3",
+"name": "kidianskin3",
+"group": "battle",
+"sub": "",
+"label": "준비 완료, 별빛 탐험대 (키디언)",
+"version": "4.1.08",
+"pngs": [
+"KidianSkin3.png"
+],
+"missing": [],
+"sig": "0531365c04",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "0531365c04-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"KidianSkin3.png"
+],
+"char": "kidian",
+"skinNo": 3,
+"skin": "준비 완료, 별빛 탐험대",
+"charLabel": "키디언"
+},
+{
+"cat": "outgame/pet/pet_gaeran",
+"name": "pet_gaeran",
+"group": "pet",
+"sub": "",
+"label": "계란",
+"version": "4.1.08",
+"pngs": [
+"Pet_Gaeran.png"
+],
+"missing": [],
+"sig": "e9df42e847",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "e9df42e847-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Pet_Gaeran.png"
+]
+},
+{
+"cat": "outgame/pet/pet_mininiffel",
+"name": "pet_mininiffel",
+"group": "pet",
+"sub": "",
+"label": "미니 니펠",
+"version": "4.1.08",
+"pngs": [
+"Pet_MiniNiffel.png"
+],
+"missing": [],
+"sig": "7147f60361",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "7147f60361-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Pet_MiniNiffel.png"
+]
+},
+{
+"cat": "outgame/pet/pet_miniyomi",
+"name": "pet_miniyomi",
+"group": "pet",
+"sub": "",
+"label": "미니 요미",
+"version": "4.1.08",
+"pngs": [
+"Pet_MiniYomi.png"
+],
+"missing": [],
+"sig": "49f9bbd7c7",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "49f9bbd7c7-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Pet_MiniYomi.png"
+]
+},
+{
+"cat": "standing/lumi",
+"name": "lumi",
+"group": "npc",
+"sub": "",
+"label": "루미",
+"version": "4.1.08",
+"pngs": [
+"Lumi.png"
+],
+"missing": [],
+"sig": "7c3f657ecb",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "7c3f657ecb-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Lumi.png"
+]
+},
+{
+"cat": "standing/starlitshade",
+"name": "starlitshade",
+"group": "npc",
+"sub": "",
+"label": "별빛 그림자",
+"version": "4.1.08",
+"pngs": [
+"StarlitShade.png"
+],
+"missing": [],
+"sig": "3ef37d02fd",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "3ef37d02fd-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarlitShade.png"
+]
+},
+{
+"cat": "standing/el_mobx1",
+"name": "el_mobx1",
+"group": "npc",
+"sub": "",
+"label": "엘 모브 1",
+"version": "4.1.08",
+"pngs": [
+"El_Mobx1.png"
+],
+"missing": [],
+"sig": "a420db8c4b",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "a420db8c4b-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"El_Mobx1.png"
+]
+},
+{
+"cat": "standing/el_mobx3",
+"name": "el_mobx3",
+"group": "npc",
+"sub": "",
+"label": "엘 모브 3",
+"version": "4.1.08",
+"pngs": [
+"El_Mobx3.png"
+],
+"missing": [],
+"sig": "4fd0d150f7",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "4fd0d150f7-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"El_Mobx3.png"
+]
+},
+{
+"cat": "standing/starimextra1",
+"name": "starimextra1",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 1",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra1.png"
+],
+"missing": [],
+"sig": "4917fb6721",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "4917fb6721-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra1.png"
+]
+},
+{
+"cat": "standing/starimextra2",
+"name": "starimextra2",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 2",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra2.png"
+],
+"missing": [],
+"sig": "14ba556254",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "14ba556254-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra2.png"
+]
+},
+{
+"cat": "standing/starimextra3",
+"name": "starimextra3",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 3",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra3.png"
+],
+"missing": [],
+"sig": "6d0675b21a",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "6d0675b21a-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra3.png"
+]
+},
+{
+"cat": "standing/starimextra4",
+"name": "starimextra4",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 4",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra4.png"
+],
+"missing": [],
+"sig": "745192d4b8",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "745192d4b8-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra4.png"
+]
+},
+{
+"cat": "standing/starimextra5",
+"name": "starimextra5",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 5",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra5.png"
+],
+"missing": [],
+"sig": "b3ba9f7352",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "b3ba9f7352-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra5.png"
+]
+},
+{
+"cat": "standing/starimextra6",
+"name": "starimextra6",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 6",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra6.png"
+],
+"missing": [],
+"sig": "2e32194273",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "2e32194273-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra6.png"
+]
+},
+{
+"cat": "standing/starimextra7",
+"name": "starimextra7",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 7",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra7.png"
+],
+"missing": [],
+"sig": "f520d1aeb8",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "f520d1aeb8-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra7.png"
+]
+},
+{
+"cat": "standing/starimextra8",
+"name": "starimextra8",
+"group": "npc",
+"sub": "",
+"label": "스타림 주민 8",
+"version": "4.1.08",
+"pngs": [
+"StarimExtra8.png"
+],
+"missing": [],
+"sig": "d6780b2632",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "d6780b2632-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"StarimExtra8.png"
+]
+},
+{
+"cat": "outgame/aside/arelaside",
+"name": "arelaside",
+"group": "aside",
+"sub": "",
+"label": "아렐 어사이드 (아렐)",
+"version": "4.1.08",
+"pngs": [
+"ArelAside.png"
+],
+"missing": [],
+"sig": "d37307b3a2",
+"gz": true,
+"thumb": true,
+"added": 1798708140,
+"v": "d37307b3a2-6b361bac",
+"source": "trickcalrevive-viewer",
+"wl": [
+"ArelAside.png"
+]
+},
+{
+"cat": "outgame/collections/figurel109_spine",
+"name": "figurel109",
+"group": "furniture",
+"sub": "",
+"label": "Teatime Vivi Figure",
+"version": "4.1.24",
+"pngs": [
+"FigureL109.png"
+],
+"missing": [],
+"sig": "08c985d3f7",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "08c985d3f7-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"FigureL109.png"
+]
+},
+{
+"cat": "outgame/collections/figurel16",
+"name": "figurel16",
+"group": "furniture",
+"sub": "",
+"label": "신중한 리츠 피규어",
+"pngs": [],
+"missing": [],
+"unavailable": true,
+"reason": "받기 실패: json 형식 skel",
+"added": 1798708220
+},
+{
+"cat": "outgame/theme_theater/dialoguecut",
+"name": "cg_event82",
+"group": "other",
+"sub": "이벤트 CG",
+"label": "이벤트 CG 82",
+"version": "4.1.08",
+"pngs": [
+"CG_Event82.png"
+],
+"missing": [],
+"sig": "c2da13f0a9",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "c2da13f0a9-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"CG_Event82.png"
+]
+},
+{
+"cat": "outgame/journey/breadcrumblab_door",
+"name": "breadcrumblab_door",
+"group": "other",
+"sub": "이벤트 부품",
+"label": "빵부스러기 연구소 문",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumbLab_Door.png"
+],
+"missing": [],
+"sig": "a19bb9e288",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "a19bb9e288-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumbLab_Door.png"
+]
+},
+{
+"cat": "outgame/journey/breadcrumblab_hero",
+"name": "breadcrumblab_hero",
+"group": "other",
+"sub": "이벤트 부품",
+"label": "빵부스러기 연구소 사도",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumbLab_Hero.png"
+],
+"missing": [],
+"sig": "2fcedf6027",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "2fcedf6027-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumbLab_Hero.png"
+]
+},
+{
+"cat": "outgame/journey/breadcrumblab_lab",
+"name": "breadcrumblab_lab",
+"group": "other",
+"sub": "이벤트 부품",
+"label": "빵부스러기 연구소",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumbLab_Lab.png"
+],
+"missing": [],
+"sig": "08225bec00",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "08225bec00-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumbLab_Lab.png"
+]
+},
+{
+"cat": "outgame/journey/breadcrumblab_mob",
+"name": "breadcrumblab_mob",
+"group": "other",
+"sub": "이벤트 부품",
+"label": "빵부스러기 연구소 몬스터",
+"version": "4.1.08",
+"pngs": [
+"BreadCrumbLab_Mob.png"
+],
+"missing": [],
+"sig": "e1b4fac078",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "e1b4fac078-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"BreadCrumbLab_Mob.png"
+]
+},
+{
+"cat": "outgame/journey/title_background",
+"name": "title_background",
+"group": "other",
+"sub": "이벤트 부품",
+"label": "타이틀 배경",
+"version": "4.1.08",
+"pngs": [
+"Title_Background.png"
+],
+"missing": [],
+"sig": "698ca072d3",
+"gz": true,
+"thumb": false,
+"added": 1798708220,
+"v": "698ca072d3-6b361bfc",
+"source": "journey.927927927.xyz",
+"wl": [
+"Title_Background.png"
+]
+},
+{
+"cat": "standing/arel",
+"name": "arel",
+"group": "apostle",
+"sub": "",
+"label": "아렐",
+"version": "4.1.08",
+"pngs": [
+"Arel.png"
+],
+"missing": [],
+"sig": "62684e1c70",
+"gz": true,
+"thumb": true,
+"added": 1798708320,
+"v": "62684e1c70-6b361c60",
+"source": "trickcalrevive-viewer",
+"wl": [
+"Arel.png"
+],
+"char": "arel",
+"skinNo": 0,
+"skin": "기본",
+"charLabel": "아렐"
 }
 ],
-"generated": 1798681375,
-"count": 310,
-"version": "14a5376d1338"
+"generated": 1798708323,
+"count": 340,
+"version": "fb8e2b94bd0d"
 }

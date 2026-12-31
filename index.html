@@ -1558,7 +1558,7 @@ async function libLoad(){
       const xr = await fetch('extra/manifest.json?t=' + Date.now(), {cache:'no-store'});
       if (xr.ok){
         const x = await xr.json(), key = i => i.cat + '|' + i.name;
-        const xs = new Map((x.items || []).map(i => [key(i), Object.assign({}, i, {base: 'extra/'})]));
+        const xs = new Map((x.items || []).map(i => [key(i), Object.assign({}, i, {base: i.mainFiles ? null : 'extra/'})   /* mainFiles: 목록 정보만 바꾸고 파일은 원래 서버 것 */]));
         m.items = m.items.filter(i => !xs.has(key(i))).concat([...xs.values()]);
         m.version = m.version + '+' + (x.version || ''); m.generated = Math.max(m.generated || 0, x.generated || 0);
       }
