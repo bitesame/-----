@@ -941,7 +941,8 @@
   "aurora": "오로라",
   "vividivine": "비비(신성)",
   "murphy": "머피",
-  "murphyaside": "어디에서든 비상구 (머피)"
+  "murphyaside": "어디에서든 비상구 (머피)",
+  "arel": "아르엘"
  },
  "skins": {
   "alice": {
@@ -1448,6 +1449,10 @@
   },
   "murphy": {
    "Skin1": "안전제일 트레이닝"
+  },
+  "arel": {
+   "Skin1": "새침데기 미술부장",
+   "Skin2": "소원을 싣는 별빛"
   }
  },
  "apostle_meta": {
@@ -2272,6 +2277,9 @@
    "star": 3,
    "role": "딜러",
    "pos": "중열"
+  },
+  "arel": {
+   "race": "미스틱"
   }
  }
 }

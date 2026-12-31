@@ -7384,7 +7384,7 @@
 "name": "arel",
 "group": "battle",
 "sub": "",
-"label": "아렐",
+"label": "아르엘",
 "version": "4.1.08",
 "pngs": [
 "Arel.png"
@@ -7402,14 +7402,16 @@
 "char": "arel",
 "skinNo": 0,
 "skin": "기본",
-"charLabel": "아렐"
+"charLabel": "아르엘",
+"race": "미스틱",
+"pers": "우울"
 },
 {
 "cat": "standing/arelskin1",
 "name": "arelskin1",
 "group": "apostle",
 "sub": "",
-"label": "스킨 1 (아렐)",
+"label": "새침데기 미술부장 (아르엘)",
 "version": "4.1.08",
 "pngs": [
 "ArelSkin1.png"
@@ -7426,15 +7428,17 @@
 ],
 "char": "arel",
 "skinNo": 1,
-"skin": "스킨 1",
-"charLabel": "아렐"
+"skin": "새침데기 미술부장",
+"charLabel": "아르엘",
+"race": "미스틱",
+"pers": "우울"
 },
 {
 "cat": "ingame/hero/arelskin1",
 "name": "arelskin1",
 "group": "battle",
 "sub": "",
-"label": "스킨 1 (아렐)",
+"label": "새침데기 미술부장 (아르엘)",
 "version": "4.1.08",
 "pngs": [
 "ArelSkin1.png"
@@ -7451,15 +7455,17 @@
 ],
 "char": "arel",
 "skinNo": 1,
-"skin": "스킨 1",
-"charLabel": "아렐"
+"skin": "새침데기 미술부장",
+"charLabel": "아르엘",
+"race": "미스틱",
+"pers": "우울"
 },
 {
 "cat": "standing/arelskin2",
 "name": "arelskin2",
 "group": "apostle",
 "sub": "",
-"label": "스킨 2 (아렐)",
+"label": "소원을 싣는 별빛 (아르엘)",
 "version": "4.1.08",
 "pngs": [
 "ArelSkin2.png"
@@ -7476,15 +7482,17 @@
 ],
 "char": "arel",
 "skinNo": 2,
-"skin": "스킨 2",
-"charLabel": "아렐"
+"skin": "소원을 싣는 별빛",
+"charLabel": "아르엘",
+"race": "미스틱",
+"pers": "우울"
 },
 {
 "cat": "ingame/hero/arelskin2",
 "name": "arelskin2",
 "group": "battle",
 "sub": "",
-"label": "스킨 2 (아렐)",
+"label": "소원을 싣는 별빛 (아르엘)",
 "version": "4.1.08",
 "pngs": [
 "ArelSkin2.png"
@@ -7501,8 +7509,10 @@
 ],
 "char": "arel",
 "skinNo": 2,
-"skin": "스킨 2",
-"charLabel": "아렐"
+"skin": "소원을 싣는 별빛",
+"charLabel": "아르엘",
+"race": "미스틱",
+"pers": "우울"
 },
 {
 "cat": "standing/crepeskin4",
@@ -7870,7 +7880,7 @@
 "name": "arelaside",
 "group": "aside",
 "sub": "",
-"label": "아렐 어사이드 (아렐)",
+"label": "아르엘 어사이드",
 "version": "4.1.08",
 "pngs": [
 "ArelAside.png"
@@ -8050,7 +8060,7 @@
 "name": "arel",
 "group": "apostle",
 "sub": "",
-"label": "아렐",
+"label": "아르엘",
 "version": "4.1.08",
 "pngs": [
 "Arel.png"
@@ -8068,7 +8078,9 @@
 "char": "arel",
 "skinNo": 0,
 "skin": "기본",
-"charLabel": "아렐"
+"charLabel": "아르엘",
+"race": "미스틱",
+"pers": "우울"
 }
 ],
 "generated": 1798708323,
